@@ -1,4 +1,31 @@
 # Digital twin reconstruction with Project Aria Glasses
+This repository contains the reconstruction pipeline of the semester thesis *Digital Twin Generation for Real-to-Sim Transfer*. The thesis asks whether an accurate simulation environment for NVIDIA Isaac Sim can be created mainly from calibrated camera recordings, instead of expensive laser scanners. The target is a robot with an RGB-D camera and an optional LiDAR, so the simulation has to render realistic RGB images as well as dense depth, and it needs a surface for collision detection.
+
+No single scene representation does all of this, so the pipeline builds two that share one metric world frame:
+- a **Gaussian splatting model** (3DGRUT) for photorealistic RGB rendering
+- a **triangle mesh** for depth rendering and collisions, obtained by TSDF fusion of metric depth maps predicted by Depth Anything 3 (DA3)
+
+The input is a recording from the Gen 1 Project Aria Glasses. Their Machine Perception Services (MPS) provide metric camera poses, calibration and a semi-dense point cloud, so the reconstruction has a metric scale without manual alignment.
+
+## Pipeline overview
+```mermaid
+flowchart LR
+    A[Aria recording .vrs<br>+ MPS poses and points] --> B[preprocess_data.py<br>undistorted images,<br>COLMAP prior model]
+    B --> C[run_colmap_sfm.py<br>RGB features, triangulation<br>with fixed MPS poses]
+    C --> D[3DGRUT train.py<br>3DGUT + MCMC + PPISP]
+    C --> E[run_da3_inference.py<br>pose-conditioned metric depth,<br>sliding window]
+    E --> F[run_tsdf_fusion.py<br>Open3D TSDF fusion,<br>marching cubes]
+    D --> G[ply_to_usd.py<br>combined .usda scene<br>for Isaac Sim]
+    F --> G
+```
+1. **[Export to COLMAP](#export-an-aria-recording-to-colmap)**: undistort the RGB images to a pinhole camera and write a COLMAP model with the MPS poses and point cloud.
+2. **[SfM with known poses](#colmap-sfm-with-known-poses)**: extract and match features in the RGB images and triangulate them with the MPS poses kept fixed (the MPS points come from the grayscale cameras and have no RGB observations).
+3. **[RGB branch](#gaussian-splatting-with-3dgrut-3dgut--mcmc--ppisp)**: train 3DGRUT (3DGUT renderer, MCMC densification, PPISP exposure and colour correction) and export a NuRec USDZ.
+4. **[Mesh branch](#tsdf-fusion-with-da3--open3d)**: predict metric depth and confidence with DA3 conditioned on the known poses, filter it by confidence and fuse it into a mesh.
+5. **[Scene assembly](#5-optional-convert-ply-mesh-to-usdz-or-usda-file-for-isaac-sim)**: convert the mesh to USD and combine it with the Gaussian scene in one `.usda` file for Isaac Sim.
+
+The [evaluation/](evaluation) directory contains the quantitative evaluation of the pipeline components on ScanNet++ (Gaussian splatting methods, DA3 depth and TSDF fusion backends); see [evaluation/README.md](evaluation/README.md).
+
 ## Installation
 All scripts run in a single conda environment, `aria`:
 ```bash
