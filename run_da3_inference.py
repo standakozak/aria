@@ -1,7 +1,7 @@
 """Run pose-conditioned Depth Anything 3 inference over a COLMAP scene in windows.
 
 Each completed window is exported as per-frame NPZ files compatible with
-``fuse_da3_vdb.py``. Inference is submitted to a running DA3 backend.
+``run_tsdf_fusion.py``. Inference is submitted to a running DA3 backend.
 """
 
 from __future__ import annotations
@@ -202,7 +202,7 @@ def main():
         end = min(start + args.window_size, len(images))
         print(f"Window {window_no}/{len(starts)}: frames {start + 1}-{end} of {len(images)}")
         # Per-window temporary backend exports are removed after conversion, so
-        # fuse_da3_vdb.py only sees the final one-file-per-frame NPZ collection.
+        # run_tsdf_fusion.py only sees the final one-file-per-frame NPZ collection.
         window_name = f".da3_window_{os.getpid()}_{window_no:05d}"
         window_relative = backend_export_root / window_name
         window_dir = Path.cwd() / window_relative

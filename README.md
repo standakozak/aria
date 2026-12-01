@@ -1,17 +1,15 @@
 # Digital twin reconstruction with Project Aria Glasses
 ## Installation
-Two conda environments are needed, because VDBFusion only provides wheels for Python <= 3.10 with numpy 1.x, while the conda-forge COLMAP 4.2.1 build requires Python >= 3.11:
+All scripts run in a single conda environment, `aria`:
 ```bash
-conda env create -f environment.yml             # "aria": COLMAP 4.2.1 (CUDA), projectaria-tools, Depth Anything 3, usd-core
-conda env create -f environment-vdbfusion.yml   # "aria-vdbfusion": VDBFusion, Open3D
-./install_3dgrut.sh                             # adds NVIDIA 3DGRUT (cloned to ../3dgrut) to "aria"
+conda env create -f environment.yml   # "aria": COLMAP 4.2.1 (CUDA), projectaria-tools, Depth Anything 3, Open3D 0.19, usd-core
+./install_3dgrut.sh                   # adds NVIDIA 3DGRUT (cloned to ../3dgrut) to "aria"
 ```
-| Script | Environment |
-|---|---|
-| `preprocess_data.py`, `run_colmap_sfm.py`, `run_da3_inference.py`, `da3 backend`, `ply_to_usd.py`, 3DGRUT `train.py` | `aria` |
-| `run_tsdf_fusion.py` | `aria-vdbfusion` |
+This covers `preprocess_data.py`, `run_colmap_sfm.py`, `run_da3_inference.py`, `da3 backend`, `run_tsdf_fusion.py`, `ply_to_usd.py` and 3DGRUT `train.py`.
 
-Both files use only the conda-forge channel. If conda stops with `CondaToSNonInteractiveError` because `defaults` is listed in your `.condarc`, accept the Anaconda Terms of Service (`conda tos accept`) or remove the channel (`conda config --remove channels defaults`).
+Open3D is pinned to 0.19.0: the Linux pip wheels include CUDA (used by the default TSDF backend), and in Open3D 0.20.0 the legacy `ScalableTSDFVolume` (CPU backend) returns empty meshes. If an existing `aria` environment has a newer Open3D (Depth Anything 3 pulls in the latest version), run `pip install open3d==0.19.0`.
+
+`environment.yml` uses only the conda-forge channel. If conda stops with `CondaToSNonInteractiveError` because `defaults` is listed in your `.condarc`, accept the Anaconda Terms of Service (`conda tos accept`) or remove the channel (`conda config --remove channels defaults`).
 
 `install_3dgrut.sh` installs 3DGRUT with PPISP, fused-ssim and slangc, but without Kaolin (only needed for the playground) and tiny-cuda-nn (only needed for NHT). It also adds conda activation hooks that set `CUDA_HOME=/usr` (CUDA 12.8 from Lambda Stack, `/usr/local/cuda` is 11.7), `CC`/`CXX` to GCC 11 (the default GCC 9 fails with the GCC 11 C++ headers) and `TORCH_CUDA_ARCH_LIST=8.9`, which 3DGRUT uses to compile its CUDA kernels on the first run. Override these variables when running the script on another machine.
 
@@ -89,9 +87,9 @@ The standalone exporter also exports the test cameras (`camera_0_val`) in additi
 
 On the first run, 3DGRUT compiles its CUDA kernels (a few minutes), later runs use the cache in `~/.cache/torch_extensions`.
 
-## TSDF fusion with DA3 + VDBFusion
+## TSDF fusion with DA3 + Open3D
 ### 1. Environments
-[Depth Anything v3](https://github.com/ByteDance-Seed/Depth-Anything-3.git) is installed in the `aria` environment and [VDBFusion](https://github.com/PRBonn/vdbfusion.git) in the `aria-vdbfusion` environment (see [Installation](#installation)). Run steps 2 and 3 with `conda activate aria` and step 4 with `conda activate aria-vdbfusion`.
+[Depth Anything v3](https://github.com/ByteDance-Seed/Depth-Anything-3.git) and [Open3D](https://www.open3d.org/) are installed in the `aria` environment (see [Installation](#installation)). Run all steps with `conda activate aria`.
 ### 2. (optional) Start DA3 backend acceleration:
 ```powershell
 da3 backend --host 0.0.0.0 \
@@ -125,6 +123,7 @@ python run_tsdf_fusion.py \
 --voxel-size 0.04
 ```
 Important hyperparameters: 
+- `backend`: Open3D TSDF backend. `cuda` uses the GPU (`VoxelBlockGrid`, tensor API), `cpu` the CPU (`ScalableTSDFVolume`, legacy API). The default `auto` uses `cuda` if Open3D finds a CUDA device and `cpu` otherwise.
 - `confidence-threshold`: minimum depth confidence to be used in TSDF fusion.
 - `debug`: visualize confidence-based depth filtering for a few frames. This helps tuning the `confidence-threshold` parameter.
 - `voxel-size`: voxel dimensions in the resulting mesh
@@ -132,7 +131,9 @@ Important hyperparameters:
 
 See all parameters by running `python run_tsdf_fusion.py --help`
 
-The script reads the camera intrinsics, extrinsics and image dimensions from the COLMAP dataset and transforms the intrinsics to 504x504 resolution (used by DA3). Then, it performs TSDF integration and mesh extraction.
+The script reads the camera intrinsics, extrinsics and image dimensions from the COLMAP dataset and transforms the intrinsics to 504x504 resolution (used by DA3). Then, it performs TSDF integration and mesh extraction with Open3D. Pixels outside `[min-depth, max-depth]` or below the confidence threshold are not integrated. The mesh is written to `<input>/tsdf_mesh.ply` unless `--output` is given.
+
+Both backends reach a mesh accuracy comparable to [VDBFusion](https://github.com/PRBonn/vdbfusion.git), which was used before, but they integrate a frame in milliseconds instead of seconds. On a 290-frame DA3 reconstruction at 4 cm voxels, fusion takes about 3 s with `cuda`, 7 s with `cpu` and 80 s with VDBFusion (RTX 4090). The `cuda` backend needs about 2 GB of GPU memory.
 ### 5. (optional) Convert .ply mesh to .usdz or .usda file for Isaac Sim
 **Installation**: The *usd-core* Python library is included in the `aria` environment. Alternatively, you can run the script with the NVIDIA Isaac Sim interpreter (usually under /home/username/isaacsim/python.sh)
 ```powershell

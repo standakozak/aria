@@ -1,4 +1,8 @@
-"""Fuse Depth Anything 3 depth maps with VDBFusion and export a triangle PLY.
+"""Fuse Depth Anything 3 depth maps with Open3D TSDF fusion and export a triangle PLY.
+
+Two Open3D backends are available and give comparable meshes:
+    cuda    Open3D VoxelBlockGrid (tensor API) on the GPU (default when CUDA is available)
+    cpu     Open3D ScalableTSDFVolume (legacy API) on the CPU
 
 For standalone .npy depth maps, camera poses/intrinsics are read from COLMAP
 images.txt and cameras.txt. DA3/COLMAP extrinsics are world-to-camera.
@@ -12,8 +16,6 @@ from pathlib import Path
 
 import numpy as np
 import open3d as o3d
-
-import vdbfusion
 
 DEFAULT_INPUT = Path(
     "Depth-Anything-3/workspace/gallery/my_group/project"
@@ -35,7 +37,7 @@ def arguments():
         "--output",
         type=Path,
         default=None,
-        help="Output mesh PLY (default: <input>/vdbfusion_mesh.ply)",
+        help="Output mesh PLY (default: <input>/tsdf_mesh.ply)",
     )
     p.add_argument(
         "--images-txt",
@@ -54,6 +56,13 @@ def arguments():
         type=Path,
         default=None,
         help="Original COLMAP image directory (default: inferred next to sparse/)",
+    )
+    p.add_argument(
+        "--backend",
+        choices=("auto", "cuda", "cpu"),
+        default="auto",
+        help="Open3D TSDF backend: cuda (VoxelBlockGrid), cpu (ScalableTSDFVolume), "
+        "or auto (cuda if available, else cpu)",
     )
     p.add_argument(
         "--voxel-size",
@@ -75,7 +84,12 @@ def arguments():
     )
     p.add_argument("--min-depth", type=float, default=0.1)
     p.add_argument("--max-depth", type=float, default=10.0)
-    p.add_argument("--stride", type=int, default=2, help="Integrate every Nth pixel")
+    p.add_argument(
+        "--stride",
+        type=int,
+        default=1,
+        help="Integrate every Nth pixel (depth maps are subsampled before fusion)",
+    )
     p.add_argument(
         "--confidence-percentile",
         type=float,
@@ -303,6 +317,100 @@ def load_npz_frames(files):
                 )
 
 
+# A voxel needs at least one observation to be meshed. Same threshold as in the
+# backend evaluation; the legacy CPU volume meshes every observed voxel anyway.
+MIN_WEIGHT = 0.5
+
+
+class Open3DCPUVolume:
+    """Open3D ScalableTSDFVolume (legacy API, CPU)."""
+
+    name = "Open3D ScalableTSDFVolume (CPU)"
+
+    def __init__(self, voxel_size, sdf_trunc, max_depth):
+        integration = o3d.pipelines.integration
+        self.max_depth = max_depth
+        self.volume = integration.ScalableTSDFVolume(
+            voxel_length=voxel_size,
+            sdf_trunc=sdf_trunc,
+            color_type=integration.TSDFVolumeColorType.NoColor,
+        )
+
+    def integrate(self, depth, K, w2c):
+        h, w = depth.shape
+        intrinsic = o3d.camera.PinholeCameraIntrinsic(
+            w, h, K[0, 0], K[1, 1], K[0, 2], K[1, 2]
+        )
+        # The legacy API only integrates RGB-D images; colour is not used (NoColor).
+        rgbd = o3d.geometry.RGBDImage.create_from_color_and_depth(
+            o3d.geometry.Image(np.zeros((h, w, 3), np.uint8)),
+            o3d.geometry.Image(depth),
+            depth_scale=1.0,
+            depth_trunc=self.max_depth,
+            convert_rgb_to_intensity=False,
+        )
+        self.volume.integrate(rgbd, intrinsic, w2c)
+
+    def extract_triangle_mesh(self):
+        return self.volume.extract_triangle_mesh()
+
+
+class Open3DCUDAVolume:
+    """Open3D VoxelBlockGrid (tensor API, CUDA)."""
+
+    name = "Open3D VoxelBlockGrid (CUDA)"
+
+    def __init__(self, voxel_size, sdf_trunc, max_depth):
+        self.device = o3d.core.Device("CUDA:0")
+        self.max_depth = max_depth
+        self.trunc_multiplier = sdf_trunc / voxel_size
+        # block_count is the initial hash map capacity; it grows when needed.
+        self.grid = o3d.t.geometry.VoxelBlockGrid(
+            attr_names=("tsdf", "weight"),
+            attr_dtypes=(o3d.core.float32, o3d.core.float32),
+            attr_channels=((1), (1)),
+            voxel_size=voxel_size,
+            block_resolution=16,
+            block_count=50000,
+            device=self.device,
+        )
+
+    def integrate(self, depth, K, w2c):
+        intrinsic = o3d.core.Tensor(K, o3d.core.float64)
+        extrinsic = o3d.core.Tensor(w2c, o3d.core.float64)
+        depth = o3d.t.geometry.Image(o3d.core.Tensor(depth)).to(self.device)
+        kwargs = dict(
+            depth_scale=1.0,
+            depth_max=self.max_depth,
+            trunc_voxel_multiplier=self.trunc_multiplier,
+        )
+        coords = self.grid.compute_unique_block_coordinates(
+            depth, intrinsic, extrinsic, **kwargs
+        )
+        self.grid.integrate(coords, depth, intrinsic, extrinsic, **kwargs)
+
+    def extract_triangle_mesh(self):
+        return self.grid.extract_triangle_mesh(weight_threshold=MIN_WEIGHT).to_legacy()
+
+
+def create_volume(backend, voxel_size, sdf_trunc, max_depth):
+    cuda_available = o3d.core.cuda.is_available()
+    if backend == "cuda" and not cuda_available:
+        raise SystemExit(
+            "--backend cuda requested, but this Open3D build has no CUDA device; "
+            "use --backend cpu"
+        )
+    if backend == "cuda" or (backend == "auto" and cuda_available):
+        return Open3DCUDAVolume(voxel_size, sdf_trunc, max_depth)
+    version = tuple(int(v) for v in re.findall(r"\d+", o3d.__version__)[:2])
+    if version >= (0, 20):
+        raise SystemExit(
+            f"The CPU backend needs Open3D 0.19 (ScalableTSDFVolume returns empty meshes "
+            f"in Open3D {o3d.__version__}); run pip install open3d==0.19.0"
+        )
+    return Open3DCPUVolume(voxel_size, sdf_trunc, max_depth)
+
+
 def main():
     a = arguments()
     if min(a.voxel_size, a.sdf_trunc, a.depth_scale, a.stride) <= 0:
@@ -330,7 +438,8 @@ def main():
         images_dir = a.images_dir or (sparse_dir.parent / "images")
         frames = load_npy_frames(root, cameras_txt, images_txt, images_dir)
     print("Depth maps loaded")
-    volume = vdbfusion.VDBVolume(a.voxel_size, a.sdf_trunc, space_carving=True)
+    volume = create_volume(a.backend, a.voxel_size, a.sdf_trunc, a.max_depth)
+    print(f"TSDF backend: {volume.name}")
     integrated = 0
     debug_visualized = 0
     for depth, w2c, K, conf, label in frames:
@@ -343,22 +452,17 @@ def main():
             raise ValueError(
                 f"{label}: expected a single 2D depth map, got {depth.shape}"
             )
-        h, w = depth.shape
-        yy, xx = np.mgrid[0 : h : a.stride, 0 : w : a.stride]
         z = depth[:: a.stride, :: a.stride]
         valid = np.isfinite(z) & (z >= a.min_depth) & (z <= a.max_depth)
         confidence_threshold = None
         if conf is not None:
             c = np.asarray(conf).squeeze()[:: a.stride, :: a.stride]
             finite = c[np.isfinite(c)]
-
-            if a.confidence_percentile > 0:
-                confidence_threshold = np.percentile(finite, a.confidence_percentile)
             if a.confidence_threshold > 0:
                 confidence_threshold = a.confidence_threshold
-
-            if finite.size:
-                confidence_threshold = a.confidence_threshold
+            elif a.confidence_percentile > 0 and finite.size:
+                confidence_threshold = np.percentile(finite, a.confidence_percentile)
+            if confidence_threshold is not None:
                 valid &= np.isfinite(c) & (c >= confidence_threshold)
         if a.debug and conf is not None and debug_visualized < 50:
             save_debug_visualization(
@@ -366,14 +470,17 @@ def main():
             )
             debug_visualized += 1
         if not valid.any():
+            # Open3D CUDA aborts on depth maps without any valid pixel.
             print(f"Skip {label}: no valid depth samples")
             continue
-        K = np.asarray(K, dtype=np.float64).reshape(3, 3)
-        # OpenCV camera coordinates: +x right, +y down, +z forward.
-        points_cam = np.stack(
-            ((xx - K[0, 2]) * z / K[0, 0], (yy - K[1, 2]) * z / K[1, 1], z), axis=-1
-        )[valid]
-        w2c = np.asarray(w2c)
+        # Invalid pixels (outside the depth range, low confidence) are ignored by Open3D.
+        z = np.ascontiguousarray(np.where(valid, z, 0), dtype=np.float32)
+        # Subsampling by the stride scales the intrinsics. Like the depth loaders,
+        # Open3D puts pixel centres at integer coordinates.
+        K = np.asarray(K, dtype=np.float64).reshape(3, 3).copy()
+        K[:2, :] /= a.stride
+        K[2, :] = (0, 0, 1)
+        w2c = np.asarray(w2c, dtype=np.float64)
         if w2c.shape == (3, 4):
             M = np.eye(4)
             M[:3, :] = w2c
@@ -382,31 +489,25 @@ def main():
             raise ValueError(
                 f"{label}: expected 3x4 or 4x4 world-to-camera pose; got {w2c.shape}"
             )
-        c2w = np.linalg.inv(w2c)
-        points_world = points_cam @ c2w[:3, :3].T + c2w[:3, 3]
-        volume.integrate(
-            np.ascontiguousarray(points_world, dtype=np.float64),
-            c2w[:3, 3].astype(np.float64),
-        )
+        volume.integrate(z, K, w2c)
         integrated += 1
-        print(f"Integrated {label}: {len(points_world):,} points ({integrated} frames)")
+        print(
+            f"Integrated {label}: {int(valid.sum()):,} depth samples ({integrated} frames)"
+        )
     if not integrated:
         raise SystemExit("No valid depth frames were integrated")
-    vertices, triangles = volume.extract_triangle_mesh()
-    if len(vertices) == 0 or len(triangles) == 0:
+    mesh = volume.extract_triangle_mesh()
+    if len(mesh.vertices) == 0 or len(mesh.triangles) == 0:
         raise SystemExit(
-            "VDBFusion returned an empty mesh; verify depth units, poses and depth limits"
+            "TSDF fusion returned an empty mesh; verify depth units, poses and depth limits"
         )
-    mesh = o3d.geometry.TriangleMesh(
-        o3d.utility.Vector3dVector(vertices), o3d.utility.Vector3iVector(triangles)
-    )
     mesh.compute_vertex_normals()
-    output = (a.output or root / "vdbfusion_mesh.ply").expanduser().resolve()
+    output = (a.output or root / "tsdf_mesh.ply").expanduser().resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
     if not o3d.io.write_triangle_mesh(str(output), mesh):
         raise SystemExit(f"Could not write mesh: {output}")
     print(
-        f"Saved {len(vertices):,} vertices and {len(triangles):,} triangles to {output}"
+        f"Saved {len(mesh.vertices):,} vertices and {len(mesh.triangles):,} triangles to {output}"
     )
 
 
