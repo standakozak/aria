@@ -1,0 +1,29 @@
+# Gaussian Opacity Fields; the CUDA extensions and tetra-triangulation are built by install_gof.sh.
+# Python 3.10 because tetra-triangulation fetches pybind11 2.9.2.
+# conda env create -f evaluation/envs/environment-gof.yml && evaluation/envs/install_gof.sh
+name: eval-gof
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - cmake>=3.24
+  - make
+  - gmp
+  - cgal-cpp
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.8.0
+      - torchvision==0.23.0
+      - numpy<2
+      - ninja
+      - open3d==0.20.0
+      - plyfile
+      - GPUtil
+      - opencv-python<4.11  # newer releases require numpy 2
+      - lpips
+      - trimesh
+      - einops
+      - tqdm
+      - matplotlib  # used by utils/vis_utils.py but not in requirements.txt

@@ -1,0 +1,5 @@
+results/
+__pycache__/
+results_test/
+results_batch_*.log
+results_fusion.log

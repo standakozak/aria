@@ -1,0 +1,53 @@
+# Shared parameters of the ScanNet++ evaluation (EVALUATION_PLAN.md). Every script reads this file.
+
+paths:
+  raw_root: /home/stani/projects/scannet/scannetpp          # original ScanNet++ scenes
+  data_root: /home/stani/projects/scannet/scannetpp_eval    # prepared scenes (prepare_scannetpp.py)
+  results_root: /home/stani/projects/aria/evaluation/results
+  splits_dir: /home/stani/projects/aria/evaluation/splits
+  grut_dir: /home/stani/projects/3dgrut
+  gsplat_dir: /home/stani/projects/gsplat
+  gof_dir: /home/stani/projects/gaussian-opacity-fields
+
+envs:            # conda environments of the methods (run_method.py)
+  3dgrut: aria
+  2dgs: eval-2dgs
+  gof: eval-gof
+
+scenes: all   # or a list of scene ids
+
+data:
+  source_subdir: merge_dslr_iphone
+  colmap_model: colmap/sparse_render_rgb   # contains iphone/* (used) and render_rgb/* (mesh renders, dropped)
+  gt_mesh: scans/mesh_aligned_0.05.ply
+  gt_depth_dir: render_depth               # uint16 mm, rendered with the pinhole camera (see reports/data_check.json)
+  gt_depth_scale: 1000.0                   # raw units per metre
+  crop_px: 24            # removed on every side after undistortion (full resolution); max invalid border is 16 px
+  downscale: 2           # 1920x1440 -> crop 1872x1392 -> 936x696
+  image_format: png      # lossless, so the training input equals the evaluation ground truth
+  min_point_views: 2     # keep SfM points seen by at least this many iPhone images
+
+split:
+  test_every: 8          # sorted image names, index % 8 == 0 -> test (3DGRUT, gsplat and GOF convention)
+
+training:
+  iterations: 30000
+  sh_degree: 3
+  background: [0, 0, 0]
+  seed: 42
+  min_alpha: 0.5   # exported depth is invalid where the accumulated opacity is below this
+  ppisp_distillation_steps: 5000   # PPISP controller distillation (part of the iterations, 3DGRUT default)
+
+fusion:
+  voxel_sizes: [0.02, 0.04]         # metres, all depth sources
+  sdf_trunc_factor: 4.0             # sdf_trunc = factor * voxel size
+  min_depth: 0.1
+  max_depth: 10.0                   # ground-truth depth reaches ~10 m (99.9th percentile 9.2 m)
+  stride: 1
+  min_component_area_m2: 0.05       # clean-up after marching cubes: remove components smaller than ~22x22 cm
+  voxel_sizes_gt_only: [0.01]       # 1 cm only for the ground-truth depth (time budget, EVALUATION_PLAN.md §11)
+  da3_conf_threshold: 6.0           # da3_conf source: DA3 confidence threshold (README of run_tsdf_fusion.py)
+
+mesh_eval:
+  n_points: 1000000
+  thresholds: [0.02, 0.05]

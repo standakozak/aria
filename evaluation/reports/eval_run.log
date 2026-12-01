@@ -1,0 +1,142 @@
+09c1414f1b  2dgs                      PSNR  26.42  SSIM 0.8922  LPIPS-R18 1.3479  LPIPS-Alex 0.1617  cc-PSNR  26.74
+09c1414f1b  3dgrt                     PSNR  27.58  SSIM 0.9036  LPIPS-R18 1.2385  LPIPS-Alex 0.1240  cc-PSNR  28.36
+09c1414f1b  3dgrt_mcmc                PSNR  27.40  SSIM 0.9090  LPIPS-R18 1.2152  LPIPS-Alex 0.1273  cc-PSNR  28.56
+09c1414f1b  3dgut                     PSNR  29.21  SSIM 0.9224  LPIPS-R18 0.8974  LPIPS-Alex 0.0963  cc-PSNR  29.56
+09c1414f1b  3dgut_mcmc                PSNR  29.27  SSIM 0.9220  LPIPS-R18 0.9188  LPIPS-Alex 0.1093  cc-PSNR  29.65
+09c1414f1b  3dgut_mcmc_ppisp          PSNR  28.84  SSIM 0.9196  LPIPS-R18 0.9466  LPIPS-Alex 0.1148  cc-PSNR  29.48
+09c1414f1b  3dgut_mcmc_ppisp:noppisp  PSNR  22.95  SSIM 0.8984  LPIPS-R18 0.9939  LPIPS-Alex 0.1272  cc-PSNR  28.54
+09c1414f1b  3dgut_ppisp               PSNR  29.25  SSIM 0.9223  LPIPS-R18 0.8902  LPIPS-Alex 0.0996  cc-PSNR  29.88
+09c1414f1b  3dgut_ppisp:noppisp       PSNR  20.82  SSIM 0.8742  LPIPS-R18 0.9752  LPIPS-Alex 0.1241  cc-PSNR  27.92
+09c1414f1b  gof                       PSNR  28.02  SSIM 0.9091  LPIPS-R18 1.0259  LPIPS-Alex 0.1219  cc-PSNR  28.42
+21d970d8de  2dgs                      PSNR  21.91  SSIM 0.8156  LPIPS-R18 2.1070  LPIPS-Alex 0.3421  cc-PSNR  22.43
+21d970d8de  3dgrt                     PSNR  27.74  SSIM 0.8969  LPIPS-R18 1.4151  LPIPS-Alex 0.1442  cc-PSNR  28.35
+21d970d8de  3dgrt_mcmc                PSNR  28.02  SSIM 0.9127  LPIPS-R18 1.2457  LPIPS-Alex 0.1258  cc-PSNR  28.87
+21d970d8de  3dgut                     PSNR  28.78  SSIM 0.9149  LPIPS-R18 1.0174  LPIPS-Alex 0.1195  cc-PSNR  29.22
+21d970d8de  3dgut_mcmc                PSNR  29.34  SSIM 0.9200  LPIPS-R18 0.9483  LPIPS-Alex 0.1203  cc-PSNR  29.70
+21d970d8de  3dgut_mcmc_ppisp          PSNR  28.77  SSIM 0.9168  LPIPS-R18 0.9856  LPIPS-Alex 0.1281  cc-PSNR  29.34
+21d970d8de  3dgut_mcmc_ppisp:noppisp  PSNR  22.65  SSIM 0.8967  LPIPS-R18 1.0281  LPIPS-Alex 0.1416  cc-PSNR  28.41
+21d970d8de  3dgut_ppisp               PSNR  28.86  SSIM 0.9153  LPIPS-R18 1.0050  LPIPS-Alex 0.1197  cc-PSNR  29.43
+21d970d8de  3dgut_ppisp:noppisp       PSNR  16.73  SSIM 0.7994  LPIPS-R18 1.1680  LPIPS-Alex 0.1744  cc-PSNR  26.05
+21d970d8de  gof                       PSNR  28.48  SSIM 0.9097  LPIPS-R18 1.0454  LPIPS-Alex 0.1233  cc-PSNR  28.82
+286b55a2bf  2dgs                      PSNR  25.96  SSIM 0.8886  LPIPS-R18 1.6962  LPIPS-Alex 0.2244  cc-PSNR  26.59
+286b55a2bf  3dgrt                     PSNR  28.45  SSIM 0.9072  LPIPS-R18 1.5255  LPIPS-Alex 0.1644  cc-PSNR  30.00
+286b55a2bf  3dgrt_mcmc                PSNR  28.97  SSIM 0.9248  LPIPS-R18 1.2842  LPIPS-Alex 0.1399  cc-PSNR  30.89
+286b55a2bf  3dgut_mcmc                PSNR  32.09  SSIM 0.9394  LPIPS-R18 0.9441  LPIPS-Alex 0.1124  cc-PSNR  32.72
+286b55a2bf  3dgut_mcmc_ppisp          PSNR  31.30  SSIM 0.9392  LPIPS-R18 0.9149  LPIPS-Alex 0.1135  cc-PSNR  32.74
+286b55a2bf  3dgut_mcmc_ppisp:noppisp  PSNR  20.93  SSIM 0.8924  LPIPS-R18 1.0400  LPIPS-Alex 0.1478  cc-PSNR  29.90
+286b55a2bf  3dgut_ppisp               PSNR  31.30  SSIM 0.9353  LPIPS-R18 0.9689  LPIPS-Alex 0.1134  cc-PSNR  32.61
+286b55a2bf  3dgut_ppisp:noppisp       PSNR  20.23  SSIM 0.8735  LPIPS-R18 1.1048  LPIPS-Alex 0.1532  cc-PSNR  29.26
+40aec5fffa  2dgs                      PSNR  27.55  SSIM 0.9105  LPIPS-R18 1.4892  LPIPS-Alex 0.1881  cc-PSNR  28.52
+40aec5fffa  3dgrt                     PSNR  28.04  SSIM 0.9111  LPIPS-R18 1.5582  LPIPS-Alex 0.1593  cc-PSNR  29.23
+40aec5fffa  3dgrt_mcmc                PSNR  27.89  SSIM 0.9292  LPIPS-R18 1.2875  LPIPS-Alex 0.1301  cc-PSNR  29.73
+40aec5fffa  3dgut                     PSNR  29.43  SSIM 0.9258  LPIPS-R18 1.2090  LPIPS-Alex 0.1423  cc-PSNR  30.31
+40aec5fffa  3dgut_mcmc                PSNR  29.87  SSIM 0.9358  LPIPS-R18 1.0340  LPIPS-Alex 0.1227  cc-PSNR  30.86
+40aec5fffa  3dgut_mcmc_ppisp          PSNR  29.08  SSIM 0.9341  LPIPS-R18 0.9923  LPIPS-Alex 0.1253  cc-PSNR  30.98
+40aec5fffa  3dgut_mcmc_ppisp:noppisp  PSNR  23.17  SSIM 0.9211  LPIPS-R18 1.0275  LPIPS-Alex 0.1437  cc-PSNR  30.08
+40aec5fffa  3dgut_ppisp               PSNR  29.07  SSIM 0.9295  LPIPS-R18 1.0838  LPIPS-Alex 0.1324  cc-PSNR  31.31
+40aec5fffa  3dgut_ppisp:noppisp       PSNR  17.50  SSIM 0.8527  LPIPS-R18 1.2142  LPIPS-Alex 0.1864  cc-PSNR  28.33
+40aec5fffa  gof                       PSNR  27.90  SSIM 0.9121  LPIPS-R18 1.3465  LPIPS-Alex 0.1737  cc-PSNR  28.86
+5f99900f09  2dgs                      PSNR  25.08  SSIM 0.8173  LPIPS-R18 1.6657  LPIPS-Alex 0.2543  cc-PSNR  25.45
+5f99900f09  3dgrt                     PSNR  25.87  SSIM 0.8305  LPIPS-R18 1.6094  LPIPS-Alex 0.2275  cc-PSNR  26.71
+5f99900f09  3dgrt_mcmc                PSNR  25.71  SSIM 0.8452  LPIPS-R18 1.4887  LPIPS-Alex 0.2120  cc-PSNR  26.93
+5f99900f09  3dgut                     PSNR  27.44  SSIM 0.8483  LPIPS-R18 1.2616  LPIPS-Alex 0.1896  cc-PSNR  27.87
+5f99900f09  3dgut_mcmc                PSNR  27.92  SSIM 0.8599  LPIPS-R18 1.2057  LPIPS-Alex 0.1854  cc-PSNR  28.39
+5f99900f09  3dgut_mcmc_ppisp          PSNR  28.08  SSIM 0.8612  LPIPS-R18 1.1537  LPIPS-Alex 0.1831  cc-PSNR  29.02
+5f99900f09  3dgut_mcmc_ppisp:noppisp  PSNR  22.66  SSIM 0.8440  LPIPS-R18 1.2064  LPIPS-Alex 0.2017  cc-PSNR  28.24
+5f99900f09  3dgut_ppisp               PSNR  27.94  SSIM 0.8552  LPIPS-R18 1.1709  LPIPS-Alex 0.1812  cc-PSNR  28.94
+5f99900f09  3dgut_ppisp:noppisp       PSNR  21.24  SSIM 0.8257  LPIPS-R18 1.2408  LPIPS-Alex 0.2063  cc-PSNR  27.84
+5f99900f09  gof                       PSNR  26.70  SSIM 0.8426  LPIPS-R18 1.3532  LPIPS-Alex 0.2107  cc-PSNR  27.24
+7831862f02  2dgs                      PSNR  23.31  SSIM 0.8251  LPIPS-R18 1.8066  LPIPS-Alex 0.2768  cc-PSNR  23.99
+7831862f02  3dgrt                     PSNR  26.26  SSIM 0.8647  LPIPS-R18 1.4523  LPIPS-Alex 0.1778  cc-PSNR  27.17
+7831862f02  3dgrt_mcmc                PSNR  25.82  SSIM 0.8801  LPIPS-R18 1.2876  LPIPS-Alex 0.1586  cc-PSNR  27.32
+7831862f02  3dgut                     PSNR  27.77  SSIM 0.8859  LPIPS-R18 1.1256  LPIPS-Alex 0.1442  cc-PSNR  28.40
+7831862f02  3dgut_mcmc                PSNR  27.72  SSIM 0.8915  LPIPS-R18 1.0790  LPIPS-Alex 0.1439  cc-PSNR  28.62
+7831862f02  3dgut_mcmc_ppisp          PSNR  28.22  SSIM 0.8960  LPIPS-R18 0.9945  LPIPS-Alex 0.1347  cc-PSNR  29.78
+7831862f02  3dgut_mcmc_ppisp:noppisp  PSNR  22.74  SSIM 0.8758  LPIPS-R18 1.0417  LPIPS-Alex 0.1525  cc-PSNR  28.63
+7831862f02  3dgut_ppisp               PSNR  27.85  SSIM 0.8939  LPIPS-R18 0.9992  LPIPS-Alex 0.1327  cc-PSNR  30.07
+7831862f02  3dgut_ppisp:noppisp       PSNR  22.08  SSIM 0.8730  LPIPS-R18 1.0532  LPIPS-Alex 0.1517  cc-PSNR  28.76
+7831862f02  gof                       PSNR  26.65  SSIM 0.8643  LPIPS-R18 1.2774  LPIPS-Alex 0.1764  cc-PSNR  27.49
+9071e139d9  2dgs                      PSNR  23.54  SSIM 0.8772  LPIPS-R18 1.3465  LPIPS-Alex 0.1759  cc-PSNR  23.92
+9071e139d9  3dgrt                     PSNR  24.37  SSIM 0.8960  LPIPS-R18 1.0480  LPIPS-Alex 0.1199  cc-PSNR  25.06
+9071e139d9  3dgrt_mcmc                PSNR  24.71  SSIM 0.9084  LPIPS-R18 0.9771  LPIPS-Alex 0.1081  cc-PSNR  25.65
+9071e139d9  3dgut                     PSNR  25.78  SSIM 0.9144  LPIPS-R18 0.8031  LPIPS-Alex 0.0958  cc-PSNR  26.30
+9071e139d9  3dgut_mcmc                PSNR  26.47  SSIM 0.9224  LPIPS-R18 0.7986  LPIPS-Alex 0.0988  cc-PSNR  26.86
+9071e139d9  3dgut_mcmc_ppisp          PSNR  26.37  SSIM 0.9243  LPIPS-R18 0.7660  LPIPS-Alex 0.0962  cc-PSNR  27.14
+9071e139d9  3dgut_mcmc_ppisp:noppisp  PSNR  22.75  SSIM 0.9104  LPIPS-R18 0.8121  LPIPS-Alex 0.1084  cc-PSNR  26.44
+9071e139d9  3dgut_ppisp               PSNR  26.23  SSIM 0.9226  LPIPS-R18 0.7249  LPIPS-Alex 0.0875  cc-PSNR  26.97
+9071e139d9  3dgut_ppisp:noppisp       PSNR  22.23  SSIM 0.9051  LPIPS-R18 0.7838  LPIPS-Alex 0.1026  cc-PSNR  26.12
+9071e139d9  gof                       PSNR  24.41  SSIM 0.8966  LPIPS-R18 0.9867  LPIPS-Alex 0.1256  cc-PSNR  24.89
+c5439f4607  2dgs                      PSNR  29.46  SSIM 0.9222  LPIPS-R18 1.0031  LPIPS-Alex 0.1230  cc-PSNR  29.75
+c5439f4607  3dgrt                     PSNR  30.06  SSIM 0.9355  LPIPS-R18 0.8619  LPIPS-Alex 0.0734  cc-PSNR  30.88
+c5439f4607  3dgrt_mcmc                PSNR  29.97  SSIM 0.9461  LPIPS-R18 0.7445  LPIPS-Alex 0.0659  cc-PSNR  31.21
+c5439f4607  3dgut                     PSNR  31.62  SSIM 0.9515  LPIPS-R18 0.6074  LPIPS-Alex 0.0618  cc-PSNR  31.93
+c5439f4607  3dgut_mcmc                PSNR  31.92  SSIM 0.9545  LPIPS-R18 0.5854  LPIPS-Alex 0.0621  cc-PSNR  32.15
+c5439f4607  3dgut_mcmc_ppisp          PSNR  31.50  SSIM 0.9517  LPIPS-R18 0.6042  LPIPS-Alex 0.0665  cc-PSNR  31.81
+c5439f4607  3dgut_mcmc_ppisp:noppisp  PSNR  23.36  SSIM 0.9255  LPIPS-R18 0.6455  LPIPS-Alex 0.0794  cc-PSNR  30.19
+c5439f4607  3dgut_ppisp               PSNR  31.60  SSIM 0.9511  LPIPS-R18 0.6161  LPIPS-Alex 0.0633  cc-PSNR  31.89
+c5439f4607  3dgut_ppisp:noppisp       PSNR  20.31  SSIM 0.8752  LPIPS-R18 0.7198  LPIPS-Alex 0.0934  cc-PSNR  28.39
+c5439f4607  gof                       PSNR  31.05  SSIM 0.9483  LPIPS-R18 0.6153  LPIPS-Alex 0.0636  cc-PSNR  31.41
+09c1414f1b  2dgs              AbsRel 0.151  RMSE 0.596  d1 0.749  cov 0.999  normal 40.6 deg
+09c1414f1b  3dgrt             AbsRel 0.091  RMSE 0.382  d1 0.882  cov 0.997  normal 52.1 deg
+09c1414f1b  3dgrt_mcmc        AbsRel 0.083  RMSE 0.327  d1 0.905  cov 1.000  normal 52.2 deg
+09c1414f1b  3dgut             AbsRel 0.077  RMSE 0.350  d1 0.924  cov 0.998  normal 52.0 deg
+09c1414f1b  3dgut_mcmc        AbsRel 0.100  RMSE 0.377  d1 0.895  cov 1.000  normal 55.5 deg
+09c1414f1b  3dgut_mcmc_ppisp  AbsRel 0.095  RMSE 0.355  d1 0.910  cov 1.000  normal 54.5 deg
+09c1414f1b  3dgut_ppisp       AbsRel 0.066  RMSE 0.313  d1 0.940  cov 0.996  normal 50.1 deg
+09c1414f1b  gof               AbsRel 0.095  RMSE 0.414  d1 0.869  cov 0.999  normal 44.0 deg
+21d970d8de  2dgs              AbsRel 0.362  RMSE 1.507  d1 0.479  cov 1.000  normal 48.0 deg
+21d970d8de  3dgrt             AbsRel 0.101  RMSE 0.499  d1 0.835  cov 0.998  normal 47.4 deg
+21d970d8de  3dgrt_mcmc        AbsRel 0.064  RMSE 0.323  d1 0.900  cov 1.000  normal 37.2 deg
+21d970d8de  3dgut             AbsRel 0.107  RMSE 0.612  d1 0.866  cov 0.999  normal 48.8 deg
+21d970d8de  3dgut_mcmc        AbsRel 0.060  RMSE 0.311  d1 0.948  cov 1.000  normal 40.8 deg
+21d970d8de  3dgut_mcmc_ppisp  AbsRel 0.053  RMSE 0.284  d1 0.963  cov 1.000  normal 40.8 deg
+21d970d8de  3dgut_ppisp       AbsRel 0.089  RMSE 0.639  d1 0.890  cov 0.995  normal 45.6 deg
+21d970d8de  gof               AbsRel 0.081  RMSE 0.454  d1 0.863  cov 0.999  normal 37.9 deg
+286b55a2bf  2dgs              AbsRel 0.337  RMSE 0.484  d1 0.438  cov 1.000  normal 50.2 deg
+286b55a2bf  3dgrt             AbsRel 0.179  RMSE 0.291  d1 0.660  cov 0.999  normal 65.2 deg
+286b55a2bf  3dgrt_mcmc        AbsRel 0.192  RMSE 0.290  d1 0.636  cov 0.999  normal 62.0 deg
+286b55a2bf  3dgut             AbsRel 0.201  RMSE 0.315  d1 0.788  cov 1.000  normal 61.2 deg
+286b55a2bf  3dgut_mcmc        AbsRel 0.133  RMSE 0.210  d1 0.814  cov 1.000  normal 56.9 deg
+286b55a2bf  3dgut_mcmc_ppisp  AbsRel 0.095  RMSE 0.160  d1 0.857  cov 1.000  normal 52.2 deg
+286b55a2bf  3dgut_ppisp       AbsRel 0.114  RMSE 0.205  d1 0.885  cov 0.999  normal 54.9 deg
+286b55a2bf  gof               AbsRel 0.242  RMSE 0.387  d1 0.563  cov 1.000  normal 59.1 deg
+40aec5fffa  2dgs              AbsRel 0.185  RMSE 0.371  d1 0.654  cov 0.999  normal 38.1 deg
+40aec5fffa  3dgrt             AbsRel 0.125  RMSE 0.266  d1 0.796  cov 0.997  normal 52.6 deg
+40aec5fffa  3dgrt_mcmc        AbsRel 0.127  RMSE 0.267  d1 0.786  cov 1.000  normal 45.6 deg
+40aec5fffa  3dgut             AbsRel 0.114  RMSE 0.270  d1 0.850  cov 0.998  normal 51.4 deg
+40aec5fffa  3dgut_mcmc        AbsRel 0.086  RMSE 0.172  d1 0.914  cov 1.000  normal 45.0 deg
+40aec5fffa  3dgut_mcmc_ppisp  AbsRel 0.063  RMSE 0.135  d1 0.949  cov 1.000  normal 43.5 deg
+40aec5fffa  3dgut_ppisp       AbsRel 0.079  RMSE 0.201  d1 0.919  cov 0.995  normal 46.7 deg
+40aec5fffa  gof               AbsRel 0.140  RMSE 0.347  d1 0.799  cov 0.998  normal 44.7 deg
+5f99900f09  2dgs              AbsRel 0.175  RMSE 0.954  d1 0.702  cov 0.999  normal 36.7 deg
+5f99900f09  3dgrt             AbsRel 0.115  RMSE 0.649  d1 0.818  cov 0.998  normal 51.7 deg
+5f99900f09  3dgrt_mcmc        AbsRel 0.107  RMSE 0.536  d1 0.836  cov 1.000  normal 53.7 deg
+5f99900f09  3dgut             AbsRel 0.093  RMSE 0.537  d1 0.871  cov 0.999  normal 51.8 deg
+5f99900f09  3dgut_mcmc        AbsRel 0.167  RMSE 0.733  d1 0.781  cov 1.000  normal 57.5 deg
+5f99900f09  3dgut_mcmc_ppisp  AbsRel 0.130  RMSE 0.525  d1 0.853  cov 1.000  normal 54.9 deg
+5f99900f09  3dgut_ppisp       AbsRel 0.056  RMSE 0.328  d1 0.949  cov 0.995  normal 45.0 deg
+5f99900f09  gof               AbsRel 0.097  RMSE 0.533  d1 0.861  cov 1.000  normal 44.2 deg
+7831862f02  2dgs              AbsRel 0.258  RMSE 1.380  d1 0.648  cov 1.000  normal 38.0 deg
+7831862f02  3dgrt             AbsRel 0.138  RMSE 0.834  d1 0.746  cov 0.999  normal 53.7 deg
+7831862f02  3dgrt_mcmc        AbsRel 0.101  RMSE 0.530  d1 0.841  cov 1.000  normal 48.0 deg
+7831862f02  3dgut             AbsRel 0.114  RMSE 0.664  d1 0.820  cov 1.000  normal 53.3 deg
+7831862f02  3dgut_mcmc        AbsRel 0.094  RMSE 0.495  d1 0.902  cov 1.000  normal 47.7 deg
+7831862f02  3dgut_mcmc_ppisp  AbsRel 0.092  RMSE 0.495  d1 0.916  cov 1.000  normal 46.3 deg
+7831862f02  3dgut_ppisp       AbsRel 0.053  RMSE 0.363  d1 0.957  cov 1.000  normal 46.0 deg
+7831862f02  gof               AbsRel 0.112  RMSE 0.652  d1 0.864  cov 1.000  normal 42.8 deg
+9071e139d9  2dgs              AbsRel 0.167  RMSE 0.859  d1 0.727  cov 1.000  normal 43.5 deg
+9071e139d9  3dgrt             AbsRel 0.147  RMSE 0.706  d1 0.747  cov 0.999  normal 61.9 deg
+9071e139d9  3dgrt_mcmc        AbsRel 0.163  RMSE 0.843  d1 0.844  cov 1.000  normal 62.2 deg
+9071e139d9  3dgut             AbsRel 0.197  RMSE 1.067  d1 0.828  cov 0.999  normal 59.9 deg
+9071e139d9  3dgut_mcmc        AbsRel 0.246  RMSE 1.071  d1 0.744  cov 1.000  normal 63.3 deg
+9071e139d9  3dgut_mcmc_ppisp  AbsRel 0.238  RMSE 1.072  d1 0.757  cov 1.000  normal 61.9 deg
+9071e139d9  3dgut_ppisp       AbsRel 0.209  RMSE 1.136  d1 0.853  cov 0.999  normal 59.9 deg
+9071e139d9  gof               AbsRel 0.157  RMSE 0.942  d1 0.818  cov 1.000  normal 49.6 deg
+c5439f4607  2dgs              AbsRel 0.123  RMSE 0.500  d1 0.817  cov 1.000  normal 36.7 deg
+c5439f4607  3dgrt             AbsRel 0.078  RMSE 0.369  d1 0.902  cov 0.998  normal 52.6 deg
+c5439f4607  3dgrt_mcmc        AbsRel 0.065  RMSE 0.323  d1 0.934  cov 1.000  normal 51.4 deg
+c5439f4607  3dgut             AbsRel 0.071  RMSE 0.354  d1 0.923  cov 0.999  normal 51.5 deg
+c5439f4607  3dgut_mcmc        AbsRel 0.075  RMSE 0.330  d1 0.940  cov 1.000  normal 53.4 deg
+c5439f4607  3dgut_mcmc_ppisp  AbsRel 0.066  RMSE 0.329  d1 0.943  cov 1.000  normal 52.8 deg
+c5439f4607  3dgut_ppisp       AbsRel 0.057  RMSE 0.309  d1 0.944  cov 0.995  normal 49.1 deg
+c5439f4607  gof               AbsRel 0.055  RMSE 0.344  d1 0.936  cov 1.000  normal 38.4 deg

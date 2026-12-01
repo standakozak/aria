@@ -1,0 +1,15 @@
+# 2DGS with gsplat (examples/simple_trainer_2dgs.py); gsplat itself is built by install_2dgs.sh
+# conda env create -f evaluation/envs/environment-2dgs.yml && evaluation/envs/install_2dgs.sh
+name: eval-2dgs
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.8.0
+      - torchvision==0.23.0
+      - numpy<2
+      - ninja

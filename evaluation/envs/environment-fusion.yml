@@ -1,0 +1,29 @@
+# Evaluation environment: data checks/preparation, TSDF fusion (VDBFusion + Open3D CPU/CUDA) and metrics
+# (PyTorch for SSIM/LPIPS).
+# VDBFusion only provides wheels up to Python 3.10 and needs numpy 1.x.
+# Open3D >= 0.17 pip wheels for Linux are built with CUDA (needed for the tensor VoxelBlockGrid backend).
+# conda env create -f evaluation/envs/environment-fusion.yml
+name: eval-fusion
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - numpy==1.26.4
+      - torch==2.8.0
+      - torchvision==0.23.0
+      - lpips==0.1.4
+      - vdbfusion==0.1.6
+      - open3d==0.19.0  # 0.20.0: legacy ScalableTSDFVolume returns empty meshes
+      - scipy
+      - opencv-python-headless<4.11  # newer releases require numpy 2
+      - pillow
+      - pyyaml
+      - tqdm
+      - matplotlib
+      - psutil         # peak RAM of the CPU fusion backends
+      - nvidia-ml-py   # GPU memory polling (NVML) for non-PyTorch tools
+      - reportlab      # PDF report (make_report_pdf.py)

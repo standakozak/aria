@@ -1,0 +1,4442 @@
+[
+ {
+  "scene": "09c1414f1b",
+  "n_iphone_images": 397,
+  "n_posed_iphone": 397,
+  "n_depth": 397,
+  "n_posed_with_depth": 397,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 444,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1435.55087,
+     1437.5357,
+     960.0,
+     720.0,
+     0.06631,
+     -0.07753,
+     -0.00062,
+     0.00018
+    ]
+   }
+  },
+  "n_points3D": 153918,
+  "n_points3D_min2_iphone": 70985,
+  "mesh": {
+   "n_vertices": 3383834,
+   "n_triangles": 6905073,
+   "bbox_min": [
+    0.00869616586714983,
+    0.012310035526752472,
+    0.0
+   ],
+   "bbox_max": [
+    10.94879150390625,
+    9.178089141845703,
+    2.868342161178589
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 5159,
+    "valid_frac": 0.9133608217592593,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.012800336837768711,
+      "inlier_1cm": 0.3786168414201465,
+      "median_ratio_gt_over_ray": 0.996188868249503
+     },
+     "border": {
+      "median_abs_err_m": 0.016173370361328043,
+      "inlier_1cm": 0.13615365134442015,
+      "median_ratio_gt_over_ray": 0.9944073589621747
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0010855350494387572,
+      "inlier_1cm": 0.9919475489232759,
+      "median_ratio_gt_over_ray": 1.0000182610829371
+     },
+     "border": {
+      "median_abs_err_m": 0.0009614057540894283,
+      "inlier_1cm": 0.9967609380183808,
+      "median_ratio_gt_over_ray": 1.000011778558836
+     }
+    }
+   },
+   {
+    "frame": "frame_004984",
+    "dtype": "uint16",
+    "max_raw": 5311,
+    "valid_frac": 0.9994516782407408,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0036613616943359517,
+      "inlier_1cm": 0.6642412500380103,
+      "median_ratio_gt_over_ray": 0.9986589997443597
+     },
+     "border": {
+      "median_abs_err_m": 0.006997864246368224,
+      "inlier_1cm": 0.5337916901957817,
+      "median_ratio_gt_over_ray": 0.9954561632545246
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0009759025573731206,
+      "inlier_1cm": 0.9910910496463347,
+      "median_ratio_gt_over_ray": 0.9998264133216435
+     },
+     "border": {
+      "median_abs_err_m": 0.000873943328857596,
+      "inlier_1cm": 0.9908334570089133,
+      "median_ratio_gt_over_ray": 0.9996789303373278
+     }
+    }
+   },
+   {
+    "frame": "frame_006962",
+    "dtype": "uint16",
+    "max_raw": 2471,
+    "valid_frac": 0.9974692563657407,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0037647218704224272,
+      "inlier_1cm": 0.9221242613604184,
+      "median_ratio_gt_over_ray": 0.9982603907169442
+     },
+     "border": {
+      "median_abs_err_m": 0.006255921840667811,
+      "inlier_1cm": 0.8750866745523515,
+      "median_ratio_gt_over_ray": 0.9966030124883821
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006023807525634695,
+      "inlier_1cm": 0.9962325572623733,
+      "median_ratio_gt_over_ray": 0.9997744784447101
+     },
+     "border": {
+      "median_abs_err_m": 0.0005386686325072887,
+      "inlier_1cm": 0.9972167958799263,
+      "median_ratio_gt_over_ray": 0.9998294484164598
+     }
+    }
+   },
+   {
+    "frame": "frame_008425",
+    "dtype": "uint16",
+    "max_raw": 3380,
+    "valid_frac": 0.9229633246527778,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0050586051940917365,
+      "inlier_1cm": 0.7205292253981558,
+      "median_ratio_gt_over_ray": 0.9978800769313405
+     },
+     "border": {
+      "median_abs_err_m": 0.009275858879089327,
+      "inlier_1cm": 0.5330870056857093,
+      "median_ratio_gt_over_ray": 0.99458190359819
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007723255157472408,
+      "inlier_1cm": 0.9921096612709597,
+      "median_ratio_gt_over_ray": 0.9998190198573628
+     },
+     "border": {
+      "median_abs_err_m": 0.0006316871643066158,
+      "inlier_1cm": 0.9956061374587877,
+      "median_ratio_gt_over_ray": 0.9998037898938603
+     }
+    }
+   },
+   {
+    "frame": "frame_010876",
+    "dtype": "uint16",
+    "max_raw": 5939,
+    "valid_frac": 0.9507414641203704,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004249755859374815,
+      "inlier_1cm": 0.7644175145764261,
+      "median_ratio_gt_over_ray": 0.9983946525571461
+     },
+     "border": {
+      "median_abs_err_m": 0.008347109794616614,
+      "inlier_1cm": 0.5904932201778303,
+      "median_ratio_gt_over_ray": 0.9962577231222189
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007297515869140181,
+      "inlier_1cm": 0.9808912833987696,
+      "median_ratio_gt_over_ray": 0.9999011096518319
+     },
+     "border": {
+      "median_abs_err_m": 0.0006415977478029244,
+      "inlier_1cm": 0.9888621515212745,
+      "median_ratio_gt_over_ray": 0.9999041721812543
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.004249755859374815,
+    "inlier_1cm": 0.7205292253981558,
+    "median_ratio_gt_over_ray": 0.9982603907169442
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.008347109794616614,
+    "inlier_1cm": 0.5337916901957817,
+    "median_ratio_gt_over_ray": 0.9954561632545246
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0007723255157472408,
+    "inlier_1cm": 0.9919475489232759,
+    "median_ratio_gt_over_ray": 0.9998264133216435
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0006415977478029244,
+    "inlier_1cm": 0.9956061374587877,
+    "median_ratio_gt_over_ray": 0.9998294484164598
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "1ada7a0617",
+  "n_iphone_images": 195,
+  "n_posed_iphone": 100,
+  "n_depth": 100,
+  "n_posed_with_depth": 100,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 104,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1434.46165,
+     1432.7844,
+     960.0,
+     720.0,
+     0.06275,
+     -0.07785,
+     -0.00027,
+     0.00093
+    ]
+   }
+  },
+  "n_points3D": 17176,
+  "n_points3D_min2_iphone": 5892,
+  "mesh": {
+   "n_vertices": 1224287,
+   "n_triangles": 2481550,
+   "bbox_min": [
+    0.045063555240631104,
+    0.011200498789548874,
+    0.03620553016662598
+   ],
+   "bbox_max": [
+    5.476101398468018,
+    4.462864398956299,
+    3.474609375
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 2192,
+    "valid_frac": 0.976888744212963,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0015259962081908274,
+      "inlier_1cm": 0.8889397912573199,
+      "median_ratio_gt_over_ray": 0.9993401701618623
+     },
+     "border": {
+      "median_abs_err_m": 0.0026212663650512225,
+      "inlier_1cm": 0.8020345873894926,
+      "median_ratio_gt_over_ray": 0.9985918122522882
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006875104904174867,
+      "inlier_1cm": 0.9979868776442614,
+      "median_ratio_gt_over_ray": 0.999592657681853
+     },
+     "border": {
+      "median_abs_err_m": 0.0006455130577087687,
+      "inlier_1cm": 0.998164566345441,
+      "median_ratio_gt_over_ray": 0.9996201521531172
+     }
+    }
+   },
+   {
+    "frame": "frame_000960",
+    "dtype": "uint16",
+    "max_raw": 4626,
+    "valid_frac": 0.9941688368055556,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.010135894775390453,
+      "inlier_1cm": 0.49417045451236524,
+      "median_ratio_gt_over_ray": 0.9969502572034514
+     },
+     "border": {
+      "median_abs_err_m": 0.0130429420471192,
+      "inlier_1cm": 0.1805153487610459,
+      "median_ratio_gt_over_ray": 0.9955111978678353
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0009852695465086825,
+      "inlier_1cm": 0.995557489894454,
+      "median_ratio_gt_over_ray": 0.9997327928813756
+     },
+     "border": {
+      "median_abs_err_m": 0.0009518880844117117,
+      "inlier_1cm": 0.9958752820944563,
+      "median_ratio_gt_over_ray": 0.9996899756118052
+     }
+    }
+   },
+   {
+    "frame": "frame_004626",
+    "dtype": "uint16",
+    "max_raw": 3385,
+    "valid_frac": 0.972879050925926,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0021197321414947456,
+      "inlier_1cm": 0.8595653262139162,
+      "median_ratio_gt_over_ray": 0.999312258004043
+     },
+     "border": {
+      "median_abs_err_m": 0.0034455738067626918,
+      "inlier_1cm": 0.7583706716196748,
+      "median_ratio_gt_over_ray": 0.9977067816295995
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.00039803743362426536,
+      "inlier_1cm": 0.9952153252418373,
+      "median_ratio_gt_over_ray": 0.9997197576604093
+     },
+     "border": {
+      "median_abs_err_m": 0.0004440350532531334,
+      "inlier_1cm": 0.995493225186366,
+      "median_ratio_gt_over_ray": 0.9996885121254859
+     }
+    }
+   },
+   {
+    "frame": "frame_005247",
+    "dtype": "uint16",
+    "max_raw": 3646,
+    "valid_frac": 0.9998589409722223,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0027862071990966686,
+      "inlier_1cm": 0.7939526369483898,
+      "median_ratio_gt_over_ray": 0.9977652529741068
+     },
+     "border": {
+      "median_abs_err_m": 0.00353507351875304,
+      "inlier_1cm": 0.7086097532588455,
+      "median_ratio_gt_over_ray": 0.9966168308466506
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.000512468218803408,
+      "inlier_1cm": 0.9971045906924384,
+      "median_ratio_gt_over_ray": 0.9997844025711863
+     },
+     "border": {
+      "median_abs_err_m": 0.0006484794616699041,
+      "inlier_1cm": 0.9967678025421189,
+      "median_ratio_gt_over_ray": 0.9996810580380214
+     }
+    }
+   },
+   {
+    "frame": "frame_005509",
+    "dtype": "uint16",
+    "max_raw": 4536,
+    "valid_frac": 0.9942270688657407,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0052971315383911755,
+      "inlier_1cm": 0.6892069990057237,
+      "median_ratio_gt_over_ray": 0.9978546973088718
+     },
+     "border": {
+      "median_abs_err_m": 0.010079405784607087,
+      "inlier_1cm": 0.49489554557506876,
+      "median_ratio_gt_over_ray": 0.9957475027124214
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005534601211547585,
+      "inlier_1cm": 0.9942810065079206,
+      "median_ratio_gt_over_ray": 0.9999280967905058
+     },
+     "border": {
+      "median_abs_err_m": 0.0007188038825988174,
+      "inlier_1cm": 0.9929711379173569,
+      "median_ratio_gt_over_ray": 0.999883002374323
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.0027862071990966686,
+    "inlier_1cm": 0.7939526369483898,
+    "median_ratio_gt_over_ray": 0.9978546973088718
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.00353507351875304,
+    "inlier_1cm": 0.7086097532588455,
+    "median_ratio_gt_over_ray": 0.9966168308466506
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0005534601211547585,
+    "inlier_1cm": 0.995557489894454,
+    "median_ratio_gt_over_ray": 0.9997327928813756
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0006484794616699041,
+    "inlier_1cm": 0.9958752820944563,
+    "median_ratio_gt_over_ray": 0.9996885121254859
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "21d970d8de",
+  "n_iphone_images": 327,
+  "n_posed_iphone": 315,
+  "n_depth": 315,
+  "n_posed_with_depth": 315,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 312,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1434.47616,
+     1434.57192,
+     960.0,
+     720.0,
+     0.06774,
+     -0.07846,
+     -0.00034,
+     0.00099
+    ]
+   }
+  },
+  "n_points3D": 62713,
+  "n_points3D_min2_iphone": 23864,
+  "mesh": {
+   "n_vertices": 2814833,
+   "n_triangles": 5621642,
+   "bbox_min": [
+    0.00026783972862176597,
+    0.35822394490242004,
+    0.11400149017572403
+   ],
+   "bbox_max": [
+    8.953664779663086,
+    9.446889877319336,
+    3.465320348739624
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000210",
+    "dtype": "uint16",
+    "max_raw": 7291,
+    "valid_frac": 0.8796129918981481,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.008350488662719702,
+      "inlier_1cm": 0.5869047599239264,
+      "median_ratio_gt_over_ray": 0.9980826129537399
+     },
+     "border": {
+      "median_abs_err_m": 0.010724876880645828,
+      "inlier_1cm": 0.4157360020443542,
+      "median_ratio_gt_over_ray": 0.9946090430410377
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0010339198112487846,
+      "inlier_1cm": 0.9850277380159238,
+      "median_ratio_gt_over_ray": 1.000255823645225
+     },
+     "border": {
+      "median_abs_err_m": 0.000833784103393409,
+      "inlier_1cm": 0.9869716854485272,
+      "median_ratio_gt_over_ray": 1.0000600598287466
+     }
+    }
+   },
+   {
+    "frame": "frame_002774",
+    "dtype": "uint16",
+    "max_raw": 7651,
+    "valid_frac": 0.9420023148148148,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.012274846553802399,
+      "inlier_1cm": 0.4144513697188765,
+      "median_ratio_gt_over_ray": 0.9967694822471826
+     },
+     "border": {
+      "median_abs_err_m": 0.021299503326416058,
+      "inlier_1cm": 0.13349575193129076,
+      "median_ratio_gt_over_ray": 0.9935435298454309
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0012726011276245064,
+      "inlier_1cm": 0.9833791605922482,
+      "median_ratio_gt_over_ray": 1.0000865820976275
+     },
+     "border": {
+      "median_abs_err_m": 0.0009317665100097017,
+      "inlier_1cm": 0.9796336124712092,
+      "median_ratio_gt_over_ray": 1.000047785832872
+     }
+    }
+   },
+   {
+    "frame": "frame_005693",
+    "dtype": "uint16",
+    "max_raw": 4869,
+    "valid_frac": 0.9246256510416667,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.00745999813079834,
+      "inlier_1cm": 0.5963380737570333,
+      "median_ratio_gt_over_ray": 0.9972093318143543
+     },
+     "border": {
+      "median_abs_err_m": 0.013740793228149473,
+      "inlier_1cm": 0.2825255304681592,
+      "median_ratio_gt_over_ray": 0.994466472312822
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005847187042236079,
+      "inlier_1cm": 0.995053031192517,
+      "median_ratio_gt_over_ray": 0.9999794947086644
+     },
+     "border": {
+      "median_abs_err_m": 0.000642495632171558,
+      "inlier_1cm": 0.9965227021040974,
+      "median_ratio_gt_over_ray": 0.9999407579076596
+     }
+    }
+   },
+   {
+    "frame": "frame_007590",
+    "dtype": "uint16",
+    "max_raw": 7303,
+    "valid_frac": 0.9908752893518519,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.009944521903991643,
+      "inlier_1cm": 0.5040102451518478,
+      "median_ratio_gt_over_ray": 0.9965274959320765
+     },
+     "border": {
+      "median_abs_err_m": 0.01796834659576385,
+      "inlier_1cm": 0.31468652988613405,
+      "median_ratio_gt_over_ray": 0.9944586345450968
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0008191280364990838,
+      "inlier_1cm": 0.9858687029681129,
+      "median_ratio_gt_over_ray": 1.0000028476617921
+     },
+     "border": {
+      "median_abs_err_m": 0.0005574264526366779,
+      "inlier_1cm": 0.9875678391664487,
+      "median_ratio_gt_over_ray": 0.9999676179576716
+     }
+    }
+   },
+   {
+    "frame": "frame_009134",
+    "dtype": "uint16",
+    "max_raw": 7349,
+    "valid_frac": 0.9511165364583334,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.011222974777221673,
+      "inlier_1cm": 0.46453190880005635,
+      "median_ratio_gt_over_ray": 0.9978837312405144
+     },
+     "border": {
+      "median_abs_err_m": 0.01722036981582642,
+      "inlier_1cm": 0.16993462086719074,
+      "median_ratio_gt_over_ray": 0.9917861056265489
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0014099731445309516,
+      "inlier_1cm": 0.9770904123025187,
+      "median_ratio_gt_over_ray": 0.9998090577407024
+     },
+     "border": {
+      "median_abs_err_m": 0.0013061294555667402,
+      "inlier_1cm": 0.9706896706171114,
+      "median_ratio_gt_over_ray": 0.9998497504493787
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.009944521903991643,
+    "inlier_1cm": 0.5040102451518478,
+    "median_ratio_gt_over_ray": 0.9972093318143543
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.01722036981582642,
+    "inlier_1cm": 0.2825255304681592,
+    "median_ratio_gt_over_ray": 0.9944586345450968
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0010339198112487846,
+    "inlier_1cm": 0.9850277380159238,
+    "median_ratio_gt_over_ray": 1.0000028476617921
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.000833784103393409,
+    "inlier_1cm": 0.9869716854485272,
+    "median_ratio_gt_over_ray": 0.9999676179576716
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "286b55a2bf",
+  "n_iphone_images": 196,
+  "n_posed_iphone": 159,
+  "n_depth": 159,
+  "n_posed_with_depth": 159,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 194,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1444.46064,
+     1443.56272,
+     960.0,
+     720.0,
+     0.05175,
+     -0.06612,
+     -0.00017,
+     0.00097
+    ]
+   }
+  },
+  "n_points3D": 32593,
+  "n_points3D_min2_iphone": 19206,
+  "mesh": {
+   "n_vertices": 349825,
+   "n_triangles": 710749,
+   "bbox_min": [
+    0.0,
+    0.0,
+    0.0029637969564646482
+   ],
+   "bbox_max": [
+    2.694706678390503,
+    1.4378913640975952,
+    2.6112537384033203
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 1802,
+    "valid_frac": 0.9076779513888888,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0033351092338562704,
+      "inlier_1cm": 0.8441935742328339,
+      "median_ratio_gt_over_ray": 0.9976893029083025
+     },
+     "border": {
+      "median_abs_err_m": 0.004737093925476055,
+      "inlier_1cm": 0.7440511202609487,
+      "median_ratio_gt_over_ray": 0.9961864877278361
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005934524536133079,
+      "inlier_1cm": 0.9982921084566944,
+      "median_ratio_gt_over_ray": 0.9995304952195302
+     },
+     "border": {
+      "median_abs_err_m": 0.0006415998935699885,
+      "inlier_1cm": 0.9984055213381687,
+      "median_ratio_gt_over_ray": 0.9994005230192957
+     }
+    }
+   },
+   {
+    "frame": "frame_000870",
+    "dtype": "uint16",
+    "max_raw": 1570,
+    "valid_frac": 0.7186291956018519,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0012252397537231285,
+      "inlier_1cm": 0.9790820467051593,
+      "median_ratio_gt_over_ray": 0.9988596759091763
+     },
+     "border": {
+      "median_abs_err_m": 0.002497378230094882,
+      "inlier_1cm": 0.9714475225557202,
+      "median_ratio_gt_over_ray": 0.9975042570702481
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005036242008208958,
+      "inlier_1cm": 0.9975601795514437,
+      "median_ratio_gt_over_ray": 0.9992797154498719
+     },
+     "border": {
+      "median_abs_err_m": 0.0005308372974395792,
+      "inlier_1cm": 0.9976571591513367,
+      "median_ratio_gt_over_ray": 0.9992670605442902
+     }
+    }
+   },
+   {
+    "frame": "frame_002913",
+    "dtype": "uint16",
+    "max_raw": 2333,
+    "valid_frac": 0.8002180989583333,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0033338537216186515,
+      "inlier_1cm": 0.8672070436597985,
+      "median_ratio_gt_over_ray": 0.997415638990573
+     },
+     "border": {
+      "median_abs_err_m": 0.005641576766967749,
+      "inlier_1cm": 0.829371218609277,
+      "median_ratio_gt_over_ray": 0.9953324663434282
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.000731925964355451,
+      "inlier_1cm": 0.9987209106681839,
+      "median_ratio_gt_over_ray": 0.9991752834292399
+     },
+     "border": {
+      "median_abs_err_m": 0.0008831906318664817,
+      "inlier_1cm": 0.9983297419348187,
+      "median_ratio_gt_over_ray": 0.9989093987048518
+     }
+    }
+   },
+   {
+    "frame": "frame_004318",
+    "dtype": "uint16",
+    "max_raw": 1196,
+    "valid_frac": 0.8034859664351852,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0015080425739288361,
+      "inlier_1cm": 0.981956422234977,
+      "median_ratio_gt_over_ray": 0.9989665723709931
+     },
+     "border": {
+      "median_abs_err_m": 0.002809347391128536,
+      "inlier_1cm": 0.9710410364576687,
+      "median_ratio_gt_over_ray": 0.9975291120967762
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005843348503112855,
+      "inlier_1cm": 0.9986023873028239,
+      "median_ratio_gt_over_ray": 0.9993646072174778
+     },
+     "border": {
+      "median_abs_err_m": 0.0006333312988281437,
+      "inlier_1cm": 0.9987318209123474,
+      "median_ratio_gt_over_ray": 0.9993021594362345
+     }
+    }
+   },
+   {
+    "frame": "frame_005460",
+    "dtype": "uint16",
+    "max_raw": 2185,
+    "valid_frac": 0.9623213252314815,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0024686498641968146,
+      "inlier_1cm": 0.9906570599377438,
+      "median_ratio_gt_over_ray": 0.9976193646199523
+     },
+     "border": {
+      "median_abs_err_m": 0.003734011650085467,
+      "inlier_1cm": 0.9849791359575177,
+      "median_ratio_gt_over_ray": 0.9958837325542385
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.000389248847961432,
+      "inlier_1cm": 0.9993790174040522,
+      "median_ratio_gt_over_ray": 0.9996707180842291
+     },
+     "border": {
+      "median_abs_err_m": 0.00042885613441467907,
+      "inlier_1cm": 0.9990569296992446,
+      "median_ratio_gt_over_ray": 0.9994925338421293
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.0024686498641968146,
+    "inlier_1cm": 0.9790820467051593,
+    "median_ratio_gt_over_ray": 0.9976893029083025
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.003734011650085467,
+    "inlier_1cm": 0.9710410364576687,
+    "median_ratio_gt_over_ray": 0.9961864877278361
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0005843348503112855,
+    "inlier_1cm": 0.9986023873028239,
+    "median_ratio_gt_over_ray": 0.9993646072174778
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0006333312988281437,
+    "inlier_1cm": 0.9984055213381687,
+    "median_ratio_gt_over_ray": 0.9993021594362345
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "38d58a7a31",
+  "n_iphone_images": 461,
+  "n_posed_iphone": 435,
+  "n_depth": 435,
+  "n_posed_with_depth": 435,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 491,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1437.25755,
+     1435.57273,
+     960.0,
+     720.0,
+     0.06513,
+     -0.07466,
+     3e-05,
+     0.00078
+    ]
+   }
+  },
+  "n_points3D": 98773,
+  "n_points3D_min2_iphone": 32005,
+  "mesh": {
+   "n_vertices": 2429626,
+   "n_triangles": 4865592,
+   "bbox_min": [
+    0.001337474212050438,
+    0.003974762745201588,
+    0.060427453368902206
+   ],
+   "bbox_max": [
+    8.710466384887695,
+    8.015074729919434,
+    3.4592623710632324
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 6088,
+    "valid_frac": 0.9281854021990741,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.007453657150268578,
+      "inlier_1cm": 0.6056452439726492,
+      "median_ratio_gt_over_ray": 0.998217182762128
+     },
+     "border": {
+      "median_abs_err_m": 0.014332551956176776,
+      "inlier_1cm": 0.4653709662232583,
+      "median_ratio_gt_over_ray": 0.995382697842467
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0009121809005737669,
+      "inlier_1cm": 0.9937995629097721,
+      "median_ratio_gt_over_ray": 1.0000466387634028
+     },
+     "border": {
+      "median_abs_err_m": 0.000948421478271122,
+      "inlier_1cm": 0.9927554947595315,
+      "median_ratio_gt_over_ray": 0.9998259433892619
+     }
+    }
+   },
+   {
+    "frame": "frame_002823",
+    "dtype": "uint16",
+    "max_raw": 6175,
+    "valid_frac": 0.7841286892361111,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005331031799316377,
+      "inlier_1cm": 0.7370765260331518,
+      "median_ratio_gt_over_ray": 0.9998883822453715
+     },
+     "border": {
+      "median_abs_err_m": 0.009369063377380416,
+      "inlier_1cm": 0.5725240036287658,
+      "median_ratio_gt_over_ray": 0.9963511419935929
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0008437976837157857,
+      "inlier_1cm": 0.9923452317134037,
+      "median_ratio_gt_over_ray": 1.0002343869669883
+     },
+     "border": {
+      "median_abs_err_m": 0.0007757725715638042,
+      "inlier_1cm": 0.9933203473744014,
+      "median_ratio_gt_over_ray": 1.0000539015944832
+     }
+    }
+   },
+   {
+    "frame": "frame_006810",
+    "dtype": "uint16",
+    "max_raw": 5005,
+    "valid_frac": 0.5939919704861111,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005759596347808871,
+      "inlier_1cm": 0.7298687018950909,
+      "median_ratio_gt_over_ray": 0.9979429490346198
+     },
+     "border": {
+      "median_abs_err_m": 0.009677871704101726,
+      "inlier_1cm": 0.5141081057815872,
+      "median_ratio_gt_over_ray": 0.9947170374470422
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007710456848144531,
+      "inlier_1cm": 0.9948284002534427,
+      "median_ratio_gt_over_ray": 1.000258594742622
+     },
+     "border": {
+      "median_abs_err_m": 0.0004906597137450674,
+      "inlier_1cm": 0.9973848464719365,
+      "median_ratio_gt_over_ray": 1.000113910732942
+     }
+    }
+   },
+   {
+    "frame": "frame_010448",
+    "dtype": "uint16",
+    "max_raw": 6224,
+    "valid_frac": 0.7128407118055555,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005660785675048796,
+      "inlier_1cm": 0.8294533067635489,
+      "median_ratio_gt_over_ray": 0.9969871361154927
+     },
+     "border": {
+      "median_abs_err_m": 0.00680577993392939,
+      "inlier_1cm": 0.750033774812841,
+      "median_ratio_gt_over_ray": 0.9941278313259426
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006643891334533469,
+      "inlier_1cm": 0.9902285039305935,
+      "median_ratio_gt_over_ray": 0.9999009838933963
+     },
+     "border": {
+      "median_abs_err_m": 0.0004201669692993626,
+      "inlier_1cm": 0.99643287804386,
+      "median_ratio_gt_over_ray": 0.9998459152043342
+     }
+    }
+   },
+   {
+    "frame": "frame_012999",
+    "dtype": "uint16",
+    "max_raw": 4539,
+    "valid_frac": 0.44009476273148146,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.006181298255920398,
+      "inlier_1cm": 0.7787826365743369,
+      "median_ratio_gt_over_ray": 0.998237521456274
+     },
+     "border": {
+      "median_abs_err_m": 0.007915929794311438,
+      "inlier_1cm": 0.6630627842930965,
+      "median_ratio_gt_over_ray": 0.9961924652822194
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0004539871215820668,
+      "inlier_1cm": 0.9936801294963554,
+      "median_ratio_gt_over_ray": 1.0001059515238864
+     },
+     "border": {
+      "median_abs_err_m": 0.0004317235946655895,
+      "inlier_1cm": 0.9928375262246851,
+      "median_ratio_gt_over_ray": 1.0000139060188742
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.005759596347808871,
+    "inlier_1cm": 0.7370765260331518,
+    "median_ratio_gt_over_ray": 0.998217182762128
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.009369063377380416,
+    "inlier_1cm": 0.5725240036287658,
+    "median_ratio_gt_over_ray": 0.995382697842467
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0007710456848144531,
+    "inlier_1cm": 0.9936801294963554,
+    "median_ratio_gt_over_ray": 1.0001059515238864
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0004906597137450674,
+    "inlier_1cm": 0.9933203473744014,
+    "median_ratio_gt_over_ray": 1.0000139060188742
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "3e8bba0176",
+  "n_iphone_images": 252,
+  "n_posed_iphone": 230,
+  "n_depth": 230,
+  "n_posed_with_depth": 230,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 278,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1437.80345,
+     1436.07018,
+     960.0,
+     720.0,
+     0.06655,
+     -0.08348,
+     -0.00034,
+     0.00119
+    ]
+   }
+  },
+  "n_points3D": 50328,
+  "n_points3D_min2_iphone": 15174,
+  "mesh": {
+   "n_vertices": 1276390,
+   "n_triangles": 2595122,
+   "bbox_min": [
+    0.002212346764281392,
+    0.056450773030519485,
+    0.06076560169458389
+   ],
+   "bbox_max": [
+    5.3125,
+    4.232590675354004,
+    3.453582763671875
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000001",
+    "dtype": "uint16",
+    "max_raw": 4041,
+    "valid_frac": 0.9190187355324074,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005554234504699718,
+      "inlier_1cm": 0.7892421796771106,
+      "median_ratio_gt_over_ray": 0.9973897486086456
+     },
+     "border": {
+      "median_abs_err_m": 0.008932230949401765,
+      "inlier_1cm": 0.6062894060870242,
+      "median_ratio_gt_over_ray": 0.9947761105581452
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0003804101943969407,
+      "inlier_1cm": 0.9972810376795248,
+      "median_ratio_gt_over_ray": 1.0000578997162655
+     },
+     "border": {
+      "median_abs_err_m": 0.00035282373428335845,
+      "inlier_1cm": 0.9973131329476651,
+      "median_ratio_gt_over_ray": 1.000013528785677
+     }
+    }
+   },
+   {
+    "frame": "frame_001440",
+    "dtype": "uint16",
+    "max_raw": 4526,
+    "valid_frac": 0.9967274305555556,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.007331636428832944,
+      "inlier_1cm": 0.634305961483402,
+      "median_ratio_gt_over_ray": 0.9966669882437478
+     },
+     "border": {
+      "median_abs_err_m": 0.011654411315917823,
+      "inlier_1cm": 0.412587147178008,
+      "median_ratio_gt_over_ray": 0.9947294051395816
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005402963161468266,
+      "inlier_1cm": 0.9928574954197964,
+      "median_ratio_gt_over_ray": 0.9998749261512602
+     },
+     "border": {
+      "median_abs_err_m": 0.0005478644371032515,
+      "inlier_1cm": 0.994630618018491,
+      "median_ratio_gt_over_ray": 0.9998696137189591
+     }
+    }
+   },
+   {
+    "frame": "frame_003990",
+    "dtype": "uint16",
+    "max_raw": 3087,
+    "valid_frac": 0.991695240162037,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.006602461814880445,
+      "inlier_1cm": 0.8443310329507157,
+      "median_ratio_gt_over_ray": 0.9969049945201519
+     },
+     "border": {
+      "median_abs_err_m": 0.008783559799194318,
+      "inlier_1cm": 0.7148550566537214,
+      "median_ratio_gt_over_ray": 0.9950381259357793
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005593433380126633,
+      "inlier_1cm": 0.9953502151948429,
+      "median_ratio_gt_over_ray": 0.9999687339811908
+     },
+     "border": {
+      "median_abs_err_m": 0.0004892034530640244,
+      "inlier_1cm": 0.997876586015719,
+      "median_ratio_gt_over_ray": 0.9998507306379183
+     }
+    }
+   },
+   {
+    "frame": "frame_005625",
+    "dtype": "uint16",
+    "max_raw": 3782,
+    "valid_frac": 0.9374725115740741,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0034025540351867445,
+      "inlier_1cm": 0.8658824475803583,
+      "median_ratio_gt_over_ray": 0.9991651564580102
+     },
+     "border": {
+      "median_abs_err_m": 0.005081399440765466,
+      "inlier_1cm": 0.7610873913952169,
+      "median_ratio_gt_over_ray": 0.9969687752986904
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0003390493392945171,
+      "inlier_1cm": 0.9970976053700475,
+      "median_ratio_gt_over_ray": 0.9998645222581973
+     },
+     "border": {
+      "median_abs_err_m": 0.0003932466506957333,
+      "inlier_1cm": 0.9958313358484274,
+      "median_ratio_gt_over_ray": 0.999855838018834
+     }
+    }
+   },
+   {
+    "frame": "frame_007207",
+    "dtype": "uint16",
+    "max_raw": 3770,
+    "valid_frac": 0.8313903356481481,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0036436271667481535,
+      "inlier_1cm": 0.8309503342968038,
+      "median_ratio_gt_over_ray": 0.9978134465261616
+     },
+     "border": {
+      "median_abs_err_m": 0.005836160182952854,
+      "inlier_1cm": 0.6717584719281566,
+      "median_ratio_gt_over_ray": 0.9951154654721527
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.00037727785110475143,
+      "inlier_1cm": 0.9946165184031444,
+      "median_ratio_gt_over_ray": 0.999882407237582
+     },
+     "border": {
+      "median_abs_err_m": 0.00033402442932128906,
+      "inlier_1cm": 0.996108393462101,
+      "median_ratio_gt_over_ray": 0.99985069316913
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.005554234504699718,
+    "inlier_1cm": 0.8309503342968038,
+    "median_ratio_gt_over_ray": 0.9973897486086456
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.008783559799194318,
+    "inlier_1cm": 0.6717584719281566,
+    "median_ratio_gt_over_ray": 0.9950381259357793
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0003804101943969407,
+    "inlier_1cm": 0.9953502151948429,
+    "median_ratio_gt_over_ray": 0.999882407237582
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0003932466506957333,
+    "inlier_1cm": 0.996108393462101,
+    "median_ratio_gt_over_ray": 0.999855838018834
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "40aec5fffa",
+  "n_iphone_images": 241,
+  "n_posed_iphone": 235,
+  "n_depth": 235,
+  "n_posed_with_depth": 235,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 264,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1431.72388,
+     1432.80248,
+     960.0,
+     720.0,
+     0.06484,
+     -0.08285,
+     -0.00074,
+     0.00127
+    ]
+   }
+  },
+  "n_points3D": 40740,
+  "n_points3D_min2_iphone": 19555,
+  "mesh": {
+   "n_vertices": 762893,
+   "n_triangles": 1539281,
+   "bbox_min": [
+    0.02964211441576481,
+    0.001769338734447956,
+    0.016683993861079216
+   ],
+   "bbox_max": [
+    5.208929538726807,
+    2.069913864135742,
+    3.578871488571167
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 2199,
+    "valid_frac": 0.9992509403935185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.00488395071029657,
+      "inlier_1cm": 0.7258297592604928,
+      "median_ratio_gt_over_ray": 0.9968398192830469
+     },
+     "border": {
+      "median_abs_err_m": 0.008092033386230435,
+      "inlier_1cm": 0.5842124122741852,
+      "median_ratio_gt_over_ray": 0.9944935700397082
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005981578826903533,
+      "inlier_1cm": 0.9988561880948003,
+      "median_ratio_gt_over_ray": 0.9996401895396938
+     },
+     "border": {
+      "median_abs_err_m": 0.0005895900726318182,
+      "inlier_1cm": 0.9988814708658115,
+      "median_ratio_gt_over_ray": 0.9995837402586847
+     }
+    }
+   },
+   {
+    "frame": "frame_002820",
+    "dtype": "uint16",
+    "max_raw": 4195,
+    "valid_frac": 0.9610572193287037,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0031386966705322372,
+      "inlier_1cm": 0.8083350725794987,
+      "median_ratio_gt_over_ray": 0.9996493329428372
+     },
+     "border": {
+      "median_abs_err_m": 0.004447119712829628,
+      "inlier_1cm": 0.7044793758859899,
+      "median_ratio_gt_over_ray": 0.996259820140823
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005945112705230682,
+      "inlier_1cm": 0.9974952782304585,
+      "median_ratio_gt_over_ray": 0.9994124821912813
+     },
+     "border": {
+      "median_abs_err_m": 0.000701994895935032,
+      "inlier_1cm": 0.9967306791569087,
+      "median_ratio_gt_over_ray": 0.9993635829894121
+     }
+    }
+   },
+   {
+    "frame": "frame_004132",
+    "dtype": "uint16",
+    "max_raw": 1703,
+    "valid_frac": 0.9450408709490741,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0024014148712158123,
+      "inlier_1cm": 0.9608582090700172,
+      "median_ratio_gt_over_ray": 0.9971558393499385
+     },
+     "border": {
+      "median_abs_err_m": 0.0032909669876098335,
+      "inlier_1cm": 0.9508578423833808,
+      "median_ratio_gt_over_ray": 0.9957127141187172
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005665882825851287,
+      "inlier_1cm": 0.997645361039534,
+      "median_ratio_gt_over_ray": 0.9992841906302878
+     },
+     "border": {
+      "median_abs_err_m": 0.000533241033554066,
+      "inlier_1cm": 0.9983165137755087,
+      "median_ratio_gt_over_ray": 0.999224357148978
+     }
+    }
+   },
+   {
+    "frame": "frame_005328",
+    "dtype": "uint16",
+    "max_raw": 1062,
+    "valid_frac": 0.8379155815972222,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0014915914535522656,
+      "inlier_1cm": 0.9631477699430212,
+      "median_ratio_gt_over_ray": 0.9979523360979702
+     },
+     "border": {
+      "median_abs_err_m": 0.0020835194587707773,
+      "inlier_1cm": 0.9438553588967508,
+      "median_ratio_gt_over_ray": 0.9965224097730884
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0004746358394622785,
+      "inlier_1cm": 0.9967394160684896,
+      "median_ratio_gt_over_ray": 0.9993661531886677
+     },
+     "border": {
+      "median_abs_err_m": 0.00042639875411987216,
+      "inlier_1cm": 0.9981993310860634,
+      "median_ratio_gt_over_ray": 0.9993719477990841
+     }
+    }
+   },
+   {
+    "frame": "frame_006768",
+    "dtype": "uint16",
+    "max_raw": 4350,
+    "valid_frac": 0.9746701388888889,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.009543415069580119,
+      "inlier_1cm": 0.5214797830750146,
+      "median_ratio_gt_over_ray": 0.9942321927227669
+     },
+     "border": {
+      "median_abs_err_m": 0.012989154815673865,
+      "inlier_1cm": 0.3893727418769119,
+      "median_ratio_gt_over_ray": 0.9897966674839431
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0008466777801512393,
+      "inlier_1cm": 0.9931099451856541,
+      "median_ratio_gt_over_ray": 1.00004873635617
+     },
+     "border": {
+      "median_abs_err_m": 0.0005812721252441699,
+      "inlier_1cm": 0.9930577594414471,
+      "median_ratio_gt_over_ray": 0.9999180611005913
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.0031386966705322372,
+    "inlier_1cm": 0.8083350725794987,
+    "median_ratio_gt_over_ray": 0.9971558393499385
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.004447119712829628,
+    "inlier_1cm": 0.7044793758859899,
+    "median_ratio_gt_over_ray": 0.9957127141187172
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0005945112705230682,
+    "inlier_1cm": 0.9974952782304585,
+    "median_ratio_gt_over_ray": 0.9994124821912813
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0005812721252441699,
+    "inlier_1cm": 0.9981993310860634,
+    "median_ratio_gt_over_ray": 0.9993719477990841
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "578511c8a9",
+  "n_iphone_images": 539,
+  "n_posed_iphone": 534,
+  "n_depth": 534,
+  "n_posed_with_depth": 534,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 370,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1437.57347,
+     1438.38205,
+     960.0,
+     720.0,
+     0.06452,
+     -0.07415,
+     -0.00046,
+     0.00058
+    ]
+   }
+  },
+  "n_points3D": 135035,
+  "n_points3D_min2_iphone": 87313,
+  "mesh": {
+   "n_vertices": 4775139,
+   "n_triangles": 9812944,
+   "bbox_min": [
+    0.012039233930408955,
+    0.14067131280899048,
+    0.144242525100708
+   ],
+   "bbox_max": [
+    12.987930297851562,
+    11.806112289428711,
+    3.3268043994903564
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 3354,
+    "valid_frac": 0.9842661313657407,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005323780059814265,
+      "inlier_1cm": 0.7915980558508011,
+      "median_ratio_gt_over_ray": 0.9977080687328179
+     },
+     "border": {
+      "median_abs_err_m": 0.006988883972168125,
+      "inlier_1cm": 0.7023266885904975,
+      "median_ratio_gt_over_ray": 0.9959803011270756
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005763835906982262,
+      "inlier_1cm": 0.9960993288551119,
+      "median_ratio_gt_over_ray": 1.0000727124683977
+     },
+     "border": {
+      "median_abs_err_m": 0.0004664072990416823,
+      "inlier_1cm": 0.9962869401104247,
+      "median_ratio_gt_over_ray": 1.0000166586112318
+     }
+    }
+   },
+   {
+    "frame": "frame_004200",
+    "dtype": "uint16",
+    "max_raw": 7686,
+    "valid_frac": 0.968587962962963,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.00542796564102177,
+      "inlier_1cm": 0.7650499829414908,
+      "median_ratio_gt_over_ray": 0.9987799550541628
+     },
+     "border": {
+      "median_abs_err_m": 0.00754015541076658,
+      "inlier_1cm": 0.6419158155369854,
+      "median_ratio_gt_over_ray": 0.9962595845910074
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005775079727172727,
+      "inlier_1cm": 0.9906902523577217,
+      "median_ratio_gt_over_ray": 1.0001642134900526
+     },
+     "border": {
+      "median_abs_err_m": 0.0005081396102906144,
+      "inlier_1cm": 0.9855304926951096,
+      "median_ratio_gt_over_ray": 1.0000736251542193
+     }
+    }
+   },
+   {
+    "frame": "frame_006312",
+    "dtype": "uint16",
+    "max_raw": 9272,
+    "valid_frac": 0.9814789496527778,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004928901672363262,
+      "inlier_1cm": 0.6661405781544953,
+      "median_ratio_gt_over_ray": 0.9980345515038771
+     },
+     "border": {
+      "median_abs_err_m": 0.007813415527343714,
+      "inlier_1cm": 0.5488674339772799,
+      "median_ratio_gt_over_ray": 0.9954201029760043
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005841608047485458,
+      "inlier_1cm": 0.9687045757401802,
+      "median_ratio_gt_over_ray": 0.9999973883037845
+     },
+     "border": {
+      "median_abs_err_m": 0.0004995336532591654,
+      "inlier_1cm": 0.9769495842831041,
+      "median_ratio_gt_over_ray": 0.9999237540596325
+     }
+    }
+   },
+   {
+    "frame": "frame_010566",
+    "dtype": "uint16",
+    "max_raw": 8106,
+    "valid_frac": 0.990711082175926,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.008277898788452198,
+      "inlier_1cm": 0.5771460233569176,
+      "median_ratio_gt_over_ray": 0.9976721225858254
+     },
+     "border": {
+      "median_abs_err_m": 0.013070093154907259,
+      "inlier_1cm": 0.3503392804827164,
+      "median_ratio_gt_over_ray": 0.9952995359368626
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0012594413757323064,
+      "inlier_1cm": 0.9803960847733713,
+      "median_ratio_gt_over_ray": 1.0001658650823089
+     },
+     "border": {
+      "median_abs_err_m": 0.001009878158569344,
+      "inlier_1cm": 0.9899641851082974,
+      "median_ratio_gt_over_ray": 1.0000652243247234
+     }
+    }
+   },
+   {
+    "frame": "frame_015318",
+    "dtype": "uint16",
+    "max_raw": 8383,
+    "valid_frac": 0.9516974103009259,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0088671984672547,
+      "inlier_1cm": 0.5429915091385735,
+      "median_ratio_gt_over_ray": 0.997956957711076
+     },
+     "border": {
+      "median_abs_err_m": 0.014598855972290048,
+      "inlier_1cm": 0.3492480723889632,
+      "median_ratio_gt_over_ray": 0.9942699734402412
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0011940536499022159,
+      "inlier_1cm": 0.9535494565432678,
+      "median_ratio_gt_over_ray": 1.000098047059527
+     },
+     "border": {
+      "median_abs_err_m": 0.0010057239532472728,
+      "inlier_1cm": 0.9485974069495775,
+      "median_ratio_gt_over_ray": 1.0000332898081645
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.00542796564102177,
+    "inlier_1cm": 0.6661405781544953,
+    "median_ratio_gt_over_ray": 0.997956957711076
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.007813415527343714,
+    "inlier_1cm": 0.5488674339772799,
+    "median_ratio_gt_over_ray": 0.9954201029760043
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0005841608047485458,
+    "inlier_1cm": 0.9803960847733713,
+    "median_ratio_gt_over_ray": 1.000098047059527
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0005081396102906144,
+    "inlier_1cm": 0.9855304926951096,
+    "median_ratio_gt_over_ray": 1.0000332898081645
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "5f99900f09",
+  "n_iphone_images": 298,
+  "n_posed_iphone": 298,
+  "n_depth": 298,
+  "n_posed_with_depth": 298,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 302,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1429.79684,
+     1430.13656,
+     960.0,
+     720.0,
+     0.07114,
+     -0.08279,
+     -0.00054,
+     0.00075
+    ]
+   }
+  },
+  "n_points3D": 99140,
+  "n_points3D_min2_iphone": 46631,
+  "mesh": {
+   "n_vertices": 2990203,
+   "n_triangles": 6096156,
+   "bbox_min": [
+    0.03067983314394951,
+    0.040673211216926575,
+    0.15566812455654144
+   ],
+   "bbox_max": [
+    11.103313446044922,
+    5.73240852355957,
+    3.9499032497406006
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000032",
+    "dtype": "uint16",
+    "max_raw": 4550,
+    "valid_frac": 0.9943323206018518,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.009555826187133798,
+      "inlier_1cm": 0.5204544493548796,
+      "median_ratio_gt_over_ray": 0.9966289995574414
+     },
+     "border": {
+      "median_abs_err_m": 0.012415597438812265,
+      "inlier_1cm": 0.16312102395430364,
+      "median_ratio_gt_over_ray": 0.9936616185394485
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007618112564087287,
+      "inlier_1cm": 0.9931029563541452,
+      "median_ratio_gt_over_ray": 1.000081165783667
+     },
+     "border": {
+      "median_abs_err_m": 0.0006102390289306481,
+      "inlier_1cm": 0.995325056064287,
+      "median_ratio_gt_over_ray": 0.9999791508253018
+     }
+    }
+   },
+   {
+    "frame": "frame_003978",
+    "dtype": "uint16",
+    "max_raw": 7476,
+    "valid_frac": 0.9259150752314815,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.011790240764617987,
+      "inlier_1cm": 0.4443711860619546,
+      "median_ratio_gt_over_ray": 0.9959328906856033
+     },
+     "border": {
+      "median_abs_err_m": 0.01843516302108772,
+      "inlier_1cm": 0.15284892234962416,
+      "median_ratio_gt_over_ray": 0.9924383969957837
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0014846181869507813,
+      "inlier_1cm": 0.9865143021597137,
+      "median_ratio_gt_over_ray": 0.9994819760309455
+     },
+     "border": {
+      "median_abs_err_m": 0.0013591089248656818,
+      "inlier_1cm": 0.9895149061376086,
+      "median_ratio_gt_over_ray": 0.9995488639451491
+     }
+    }
+   },
+   {
+    "frame": "frame_005503",
+    "dtype": "uint16",
+    "max_raw": 4164,
+    "valid_frac": 0.9964181857638889,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.007635654449462903,
+      "inlier_1cm": 0.630533360868642,
+      "median_ratio_gt_over_ray": 0.9976914629256708
+     },
+     "border": {
+      "median_abs_err_m": 0.011053791522979695,
+      "inlier_1cm": 0.36735660410454307,
+      "median_ratio_gt_over_ray": 0.9951830721614924
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005931291580199005,
+      "inlier_1cm": 0.9944291311710152,
+      "median_ratio_gt_over_ray": 1.0000024597055033
+     },
+     "border": {
+      "median_abs_err_m": 0.0004444160461426483,
+      "inlier_1cm": 0.9981929223277729,
+      "median_ratio_gt_over_ray": 0.9999755794365421
+     }
+    }
+   },
+   {
+    "frame": "frame_006537",
+    "dtype": "uint16",
+    "max_raw": 4134,
+    "valid_frac": 0.8985977285879629,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0068711509704590945,
+      "inlier_1cm": 0.5871174540181637,
+      "median_ratio_gt_over_ray": 0.9980066284545009
+     },
+     "border": {
+      "median_abs_err_m": 0.01638945770263689,
+      "inlier_1cm": 0.298092870417941,
+      "median_ratio_gt_over_ray": 0.9931009878035468
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.000975882530212413,
+      "inlier_1cm": 0.994143420899911,
+      "median_ratio_gt_over_ray": 0.9999963059132478
+     },
+     "border": {
+      "median_abs_err_m": 0.0007812194824219354,
+      "inlier_1cm": 0.9975358262159382,
+      "median_ratio_gt_over_ray": 1.000141447955753
+     }
+    }
+   },
+   {
+    "frame": "frame_008257",
+    "dtype": "uint16",
+    "max_raw": 8871,
+    "valid_frac": 0.9603117766203704,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.026425883293151875,
+      "inlier_1cm": 0.2023570947099879,
+      "median_ratio_gt_over_ray": 0.9932415354007894
+     },
+     "border": {
+      "median_abs_err_m": 0.03525583457946779,
+      "inlier_1cm": 0.07539691852755841,
+      "median_ratio_gt_over_ray": 0.9893508403222321
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0025109796524047656,
+      "inlier_1cm": 0.9701701846607617,
+      "median_ratio_gt_over_ray": 0.9994476671924932
+     },
+     "border": {
+      "median_abs_err_m": 0.002325969696044705,
+      "inlier_1cm": 0.9870439872575318,
+      "median_ratio_gt_over_ray": 0.9995010906064301
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.009555826187133798,
+    "inlier_1cm": 0.5204544493548796,
+    "median_ratio_gt_over_ray": 0.9966289995574414
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.01638945770263689,
+    "inlier_1cm": 0.16312102395430364,
+    "median_ratio_gt_over_ray": 0.9931009878035468
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.000975882530212413,
+    "inlier_1cm": 0.9931029563541452,
+    "median_ratio_gt_over_ray": 0.9999963059132478
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0007812194824219354,
+    "inlier_1cm": 0.995325056064287,
+    "median_ratio_gt_over_ray": 0.9999755794365421
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "7831862f02",
+  "n_iphone_images": 290,
+  "n_posed_iphone": 288,
+  "n_depth": 288,
+  "n_posed_with_depth": 288,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 301,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1434.39907,
+     1434.47543,
+     960.0,
+     720.0,
+     0.06511,
+     -0.07396,
+     -0.00013,
+     0.00059
+    ]
+   }
+  },
+  "n_points3D": 67427,
+  "n_points3D_min2_iphone": 42964,
+  "mesh": {
+   "n_vertices": 2184428,
+   "n_triangles": 4498722,
+   "bbox_min": [
+    0.0,
+    -7.062603981466964e-05,
+    0.042810868471860886
+   ],
+   "bbox_max": [
+    7.720703125,
+    6.277830123901367,
+    3.339630603790283
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 5414,
+    "valid_frac": 0.9133383969907407,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005497739791870071,
+      "inlier_1cm": 0.7098536638064569,
+      "median_ratio_gt_over_ray": 0.9988937140425511
+     },
+     "border": {
+      "median_abs_err_m": 0.00839531183242792,
+      "inlier_1cm": 0.5203893958362911,
+      "median_ratio_gt_over_ray": 0.9961299854231791
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006262168884276775,
+      "inlier_1cm": 0.9950964932160761,
+      "median_ratio_gt_over_ray": 1.0000853383954231
+     },
+     "border": {
+      "median_abs_err_m": 0.0007048630714416859,
+      "inlier_1cm": 0.9953545043625865,
+      "median_ratio_gt_over_ray": 0.9999424749480674
+     }
+    }
+   },
+   {
+    "frame": "frame_000869",
+    "dtype": "uint16",
+    "max_raw": 6224,
+    "valid_frac": 0.9051276765046297,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.007131913661956646,
+      "inlier_1cm": 0.6959969593898165,
+      "median_ratio_gt_over_ray": 0.9983097372465579
+     },
+     "border": {
+      "median_abs_err_m": 0.009999677658081074,
+      "inlier_1cm": 0.5000285882451863,
+      "median_ratio_gt_over_ray": 0.9961460095540723
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0010881519317624821,
+      "inlier_1cm": 0.9933311883002854,
+      "median_ratio_gt_over_ray": 0.9999705943406614
+     },
+     "border": {
+      "median_abs_err_m": 0.0009037227630614986,
+      "inlier_1cm": 0.9958820957929969,
+      "median_ratio_gt_over_ray": 0.9998231667311693
+     }
+    }
+   },
+   {
+    "frame": "frame_003330",
+    "dtype": "uint16",
+    "max_raw": 7970,
+    "valid_frac": 0.9637138310185185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.015001972198486424,
+      "inlier_1cm": 0.33210535287843745,
+      "median_ratio_gt_over_ray": 0.9963809135190426
+     },
+     "border": {
+      "median_abs_err_m": 0.022553112030029077,
+      "inlier_1cm": 0.09048469777087505,
+      "median_ratio_gt_over_ray": 0.9942873533707576
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0012309265136718484,
+      "inlier_1cm": 0.9860399416953431,
+      "median_ratio_gt_over_ray": 1.0000951395216047
+     },
+     "border": {
+      "median_abs_err_m": 0.0009546241760252094,
+      "inlier_1cm": 0.9872526347431926,
+      "median_ratio_gt_over_ray": 1.0000566422848618
+     }
+    }
+   },
+   {
+    "frame": "frame_005409",
+    "dtype": "uint16",
+    "max_raw": 5560,
+    "valid_frac": 0.7407201244212963,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.021289011001587088,
+      "inlier_1cm": 0.3084216330959567,
+      "median_ratio_gt_over_ray": 0.9937515819976757
+     },
+     "border": {
+      "median_abs_err_m": 0.026569513320922944,
+      "inlier_1cm": 0.2351272961650016,
+      "median_ratio_gt_over_ray": 0.9907428504623581
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0018022708892821981,
+      "inlier_1cm": 0.9904395535588497,
+      "median_ratio_gt_over_ray": 0.9998119966352572
+     },
+     "border": {
+      "median_abs_err_m": 0.0016036033630371094,
+      "inlier_1cm": 0.9938981326210583,
+      "median_ratio_gt_over_ray": 0.9995678198908119
+     }
+    }
+   },
+   {
+    "frame": "frame_008357",
+    "dtype": "uint16",
+    "max_raw": 6080,
+    "valid_frac": 0.9312818287037037,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.008530877113342328,
+      "inlier_1cm": 0.5714830108762877,
+      "median_ratio_gt_over_ray": 0.9969987401435032
+     },
+     "border": {
+      "median_abs_err_m": 0.012372148513793757,
+      "inlier_1cm": 0.2734711812949596,
+      "median_ratio_gt_over_ray": 0.9947014278104931
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007106990814209624,
+      "inlier_1cm": 0.9932346979570312,
+      "median_ratio_gt_over_ray": 1.000051118973088
+     },
+     "border": {
+      "median_abs_err_m": 0.0006133804321288849,
+      "inlier_1cm": 0.9959899672712813,
+      "median_ratio_gt_over_ray": 0.9999927944787718
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.008530877113342328,
+    "inlier_1cm": 0.5714830108762877,
+    "median_ratio_gt_over_ray": 0.9969987401435032
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.012372148513793757,
+    "inlier_1cm": 0.2734711812949596,
+    "median_ratio_gt_over_ray": 0.9947014278104931
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0010881519317624821,
+    "inlier_1cm": 0.9932346979570312,
+    "median_ratio_gt_over_ray": 1.000051118973088
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0009037227630614986,
+    "inlier_1cm": 0.9953545043625865,
+    "median_ratio_gt_over_ray": 0.9999424749480674
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "7bc286c1b6",
+  "n_iphone_images": 164,
+  "n_posed_iphone": 135,
+  "n_depth": 135,
+  "n_posed_with_depth": 135,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 164,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1434.56536,
+     1432.48232,
+     960.0,
+     720.0,
+     0.05131,
+     -0.06703,
+     0.00019,
+     0.00124
+    ]
+   }
+  },
+  "n_points3D": 22135,
+  "n_points3D_min2_iphone": 12773,
+  "mesh": {
+   "n_vertices": 341471,
+   "n_triangles": 687460,
+   "bbox_min": [
+    0.0,
+    -4.8935587983578444e-05,
+    0.0
+   ],
+   "bbox_max": [
+    2.869602918624878,
+    1.4244647026062012,
+    2.6126701831817627
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 2079,
+    "valid_frac": 0.9568612557870371,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0023964617252349996,
+      "inlier_1cm": 0.8764059615197746,
+      "median_ratio_gt_over_ray": 0.9982754688817403
+     },
+     "border": {
+      "median_abs_err_m": 0.003425083160400355,
+      "inlier_1cm": 0.8481370718884529,
+      "median_ratio_gt_over_ray": 0.997383652157805
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007448644638061719,
+      "inlier_1cm": 0.9981923327680907,
+      "median_ratio_gt_over_ray": 0.9994841995721674
+     },
+     "border": {
+      "median_abs_err_m": 0.00067099380493163,
+      "inlier_1cm": 0.9984804204380299,
+      "median_ratio_gt_over_ray": 0.9993863979990483
+     }
+    }
+   },
+   {
+    "frame": "frame_000485",
+    "dtype": "uint16",
+    "max_raw": 1358,
+    "valid_frac": 0.8192697482638889,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.002086307048797642,
+      "inlier_1cm": 0.9840166980169327,
+      "median_ratio_gt_over_ray": 0.9981688405302361
+     },
+     "border": {
+      "median_abs_err_m": 0.003957465171813945,
+      "inlier_1cm": 0.9730221256012807,
+      "median_ratio_gt_over_ray": 0.9954402888217592
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.000612226009368888,
+      "inlier_1cm": 0.9989250581670828,
+      "median_ratio_gt_over_ray": 0.9992478431923193
+     },
+     "border": {
+      "median_abs_err_m": 0.0006587164402008239,
+      "inlier_1cm": 0.9988708528471181,
+      "median_ratio_gt_over_ray": 0.999162920863379
+     }
+    }
+   },
+   {
+    "frame": "frame_002814",
+    "dtype": "uint16",
+    "max_raw": 1841,
+    "valid_frac": 0.8596849681712962,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.00202015280723572,
+      "inlier_1cm": 0.9873623020301916,
+      "median_ratio_gt_over_ray": 0.9979466000069332
+     },
+     "border": {
+      "median_abs_err_m": 0.0025201437473297006,
+      "inlier_1cm": 0.9751964227403888,
+      "median_ratio_gt_over_ray": 0.9970528518818584
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007760367393493395,
+      "inlier_1cm": 0.9995590465306892,
+      "median_ratio_gt_over_ray": 0.9989299522763765
+     },
+     "border": {
+      "median_abs_err_m": 0.0006966097354889067,
+      "inlier_1cm": 0.9992888853443922,
+      "median_ratio_gt_over_ray": 0.9990029507248017
+     }
+    }
+   },
+   {
+    "frame": "frame_004127",
+    "dtype": "uint16",
+    "max_raw": 1115,
+    "valid_frac": 0.7023799189814814,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0011646084785461586,
+      "inlier_1cm": 0.9695300837886464,
+      "median_ratio_gt_over_ray": 0.9987601797575199
+     },
+     "border": {
+      "median_abs_err_m": 0.0017158519029617236,
+      "inlier_1cm": 0.9396665303711781,
+      "median_ratio_gt_over_ray": 0.9980894605471018
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006234931945801048,
+      "inlier_1cm": 0.9980407563917745,
+      "median_ratio_gt_over_ray": 0.9990107149369035
+     },
+     "border": {
+      "median_abs_err_m": 0.0006314740180969336,
+      "inlier_1cm": 0.9985964627250286,
+      "median_ratio_gt_over_ray": 0.998951950725317
+     }
+    }
+   },
+   {
+    "frame": "frame_004536",
+    "dtype": "uint16",
+    "max_raw": 1309,
+    "valid_frac": 0.7002944155092593,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0012730510234832404,
+      "inlier_1cm": 0.9739088138820409,
+      "median_ratio_gt_over_ray": 0.9989806886408296
+     },
+     "border": {
+      "median_abs_err_m": 0.0028882632255554097,
+      "inlier_1cm": 0.9426003903765598,
+      "median_ratio_gt_over_ray": 0.9974313243836578
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006350841522216877,
+      "inlier_1cm": 0.9983595332220381,
+      "median_ratio_gt_over_ray": 0.999193447955772
+     },
+     "border": {
+      "median_abs_err_m": 0.0005945510864258097,
+      "inlier_1cm": 0.9992620526872676,
+      "median_ratio_gt_over_ray": 0.9992111123097956
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.00202015280723572,
+    "inlier_1cm": 0.9739088138820409,
+    "median_ratio_gt_over_ray": 0.9982754688817403
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.0028882632255554097,
+    "inlier_1cm": 0.9426003903765598,
+    "median_ratio_gt_over_ray": 0.997383652157805
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0006350841522216877,
+    "inlier_1cm": 0.9983595332220381,
+    "median_ratio_gt_over_ray": 0.999193447955772
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0006587164402008239,
+    "inlier_1cm": 0.9988708528471181,
+    "median_ratio_gt_over_ray": 0.999162920863379
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "9071e139d9",
+  "n_iphone_images": 238,
+  "n_posed_iphone": 235,
+  "n_depth": 235,
+  "n_posed_with_depth": 235,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 223,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1430.27992,
+     1432.50556,
+     960.0,
+     720.0,
+     0.06911,
+     -0.07855,
+     -0.00057,
+     0.00057
+    ]
+   }
+  },
+  "n_points3D": 100630,
+  "n_points3D_min2_iphone": 45863,
+  "mesh": {
+   "n_vertices": 2046982,
+   "n_triangles": 4282420,
+   "bbox_min": [
+    0.10425001382827759,
+    0.0739234983921051,
+    0.11673374474048615
+   ],
+   "bbox_max": [
+    10.129793167114258,
+    5.033040523529053,
+    2.901787519454956
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 5848,
+    "valid_frac": 0.8946082899305555,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0069039268493651385,
+      "inlier_1cm": 0.6405333879923235,
+      "median_ratio_gt_over_ray": 0.9986472608708318
+     },
+     "border": {
+      "median_abs_err_m": 0.01179487419128411,
+      "inlier_1cm": 0.33555849377062574,
+      "median_ratio_gt_over_ray": 0.9962255200337321
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0010989031791687198,
+      "inlier_1cm": 0.9877555787711455,
+      "median_ratio_gt_over_ray": 1.0000034949565606
+     },
+     "border": {
+      "median_abs_err_m": 0.0009352531433104438,
+      "inlier_1cm": 0.9861915908105765,
+      "median_ratio_gt_over_ray": 0.9999231064433073
+     }
+    }
+   },
+   {
+    "frame": "frame_000801",
+    "dtype": "uint16",
+    "max_raw": 3605,
+    "valid_frac": 0.9447439236111111,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0047621893882751065,
+      "inlier_1cm": 0.8094145945794758,
+      "median_ratio_gt_over_ray": 0.9987000510514328
+     },
+     "border": {
+      "median_abs_err_m": 0.007933959960937598,
+      "inlier_1cm": 0.6726017663834152,
+      "median_ratio_gt_over_ray": 0.9962886494874943
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006154665946960236,
+      "inlier_1cm": 0.9943140661256461,
+      "median_ratio_gt_over_ray": 1.0000290428743221
+     },
+     "border": {
+      "median_abs_err_m": 0.0005897626876831819,
+      "inlier_1cm": 0.9952189428131387,
+      "median_ratio_gt_over_ray": 0.999890788241592
+     }
+    }
+   },
+   {
+    "frame": "frame_002917",
+    "dtype": "uint16",
+    "max_raw": 4443,
+    "valid_frac": 0.9572493489583334,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.009214156150817887,
+      "inlier_1cm": 0.5315505199441254,
+      "median_ratio_gt_over_ray": 0.9973977319567849
+     },
+     "border": {
+      "median_abs_err_m": 0.015087389945983798,
+      "inlier_1cm": 0.25139555689965853,
+      "median_ratio_gt_over_ray": 0.9939661214401088
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.001167933464050419,
+      "inlier_1cm": 0.9853212764794148,
+      "median_ratio_gt_over_ray": 1.0001937309104112
+     },
+     "border": {
+      "median_abs_err_m": 0.000949491500854549,
+      "inlier_1cm": 0.9876241932971507,
+      "median_ratio_gt_over_ray": 1.0001497610976908
+     }
+    }
+   },
+   {
+    "frame": "frame_004436",
+    "dtype": "uint16",
+    "max_raw": 9779,
+    "valid_frac": 0.9135203269675926,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.009581326484680353,
+      "inlier_1cm": 0.5196555429047932,
+      "median_ratio_gt_over_ray": 0.9974407723199035
+     },
+     "border": {
+      "median_abs_err_m": 0.013049837589263924,
+      "inlier_1cm": 0.2935988230866605,
+      "median_ratio_gt_over_ray": 0.9944008585717755
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0009665498733520961,
+      "inlier_1cm": 0.9641101169031923,
+      "median_ratio_gt_over_ray": 1.0001703429299214
+     },
+     "border": {
+      "median_abs_err_m": 0.000630828857421939,
+      "inlier_1cm": 0.9796024066805902,
+      "median_ratio_gt_over_ray": 0.9999470297784395
+     }
+    }
+   },
+   {
+    "frame": "frame_006123",
+    "dtype": "uint16",
+    "max_raw": 7067,
+    "valid_frac": 0.9622685185185185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.008463096618652521,
+      "inlier_1cm": 0.5921906784617745,
+      "median_ratio_gt_over_ray": 0.9983604219680159
+     },
+     "border": {
+      "median_abs_err_m": 0.011473206520080659,
+      "inlier_1cm": 0.31240595976563845,
+      "median_ratio_gt_over_ray": 0.9951599282577612
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006250762939452592,
+      "inlier_1cm": 0.992570026819583,
+      "median_ratio_gt_over_ray": 1.0001155705969262
+     },
+     "border": {
+      "median_abs_err_m": 0.0005474829673767223,
+      "inlier_1cm": 0.9910656991954193,
+      "median_ratio_gt_over_ray": 1.000095629463977
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.008463096618652521,
+    "inlier_1cm": 0.5921906784617745,
+    "median_ratio_gt_over_ray": 0.9983604219680159
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.01179487419128411,
+    "inlier_1cm": 0.31240595976563845,
+    "median_ratio_gt_over_ray": 0.9951599282577612
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0009665498733520961,
+    "inlier_1cm": 0.9877555787711455,
+    "median_ratio_gt_over_ray": 1.0001155705969262
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.000630828857421939,
+    "inlier_1cm": 0.9876241932971507,
+    "median_ratio_gt_over_ray": 0.9999470297784395
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "acd95847c5",
+  "n_iphone_images": 399,
+  "n_posed_iphone": 388,
+  "n_depth": 388,
+  "n_posed_with_depth": 388,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 414,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1438.99823,
+     1439.32371,
+     960.0,
+     720.0,
+     0.06308,
+     -0.07559,
+     -0.00022,
+     0.0005
+    ]
+   }
+  },
+  "n_points3D": 97190,
+  "n_points3D_min2_iphone": 50119,
+  "mesh": {
+   "n_vertices": 1184026,
+   "n_triangles": 2409634,
+   "bbox_min": [
+    0.05741601809859276,
+    0.021224023774266243,
+    0.07985950261354446
+   ],
+   "bbox_max": [
+    5.204086780548096,
+    3.8594040870666504,
+    2.945559024810791
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 3099,
+    "valid_frac": 0.6920988859953704,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0018908257484436253,
+      "inlier_1cm": 0.8681871911966051,
+      "median_ratio_gt_over_ray": 1.0000204434151905
+     },
+     "border": {
+      "median_abs_err_m": 0.004020050525665231,
+      "inlier_1cm": 0.7333659343207736,
+      "median_ratio_gt_over_ray": 0.9988663766965347
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.00043452954292294566,
+      "inlier_1cm": 0.9947028082659659,
+      "median_ratio_gt_over_ray": 0.9997261370427559
+     },
+     "border": {
+      "median_abs_err_m": 0.0005082073211670757,
+      "inlier_1cm": 0.9943350178725502,
+      "median_ratio_gt_over_ray": 0.9996972787568735
+     }
+    }
+   },
+   {
+    "frame": "frame_003870",
+    "dtype": "uint16",
+    "max_raw": 4659,
+    "valid_frac": 0.7759107349537037,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.015028413772583016,
+      "inlier_1cm": 0.387366447843324,
+      "median_ratio_gt_over_ray": 0.9945742482515896
+     },
+     "border": {
+      "median_abs_err_m": 0.023090118408203075,
+      "inlier_1cm": 0.20858619468088982,
+      "median_ratio_gt_over_ray": 0.9915252288341059
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.001049287796020426,
+      "inlier_1cm": 0.9910183782975303,
+      "median_ratio_gt_over_ray": 1.0001100364237954
+     },
+     "border": {
+      "median_abs_err_m": 0.0009039745330809978,
+      "inlier_1cm": 0.9949776147915449,
+      "median_ratio_gt_over_ray": 1.0000768131284266
+     }
+    }
+   },
+   {
+    "frame": "frame_005358",
+    "dtype": "uint16",
+    "max_raw": 4649,
+    "valid_frac": 0.8337894241898148,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.013946601867675712,
+      "inlier_1cm": 0.36815546601714433,
+      "median_ratio_gt_over_ray": 0.9956599724273023
+     },
+     "border": {
+      "median_abs_err_m": 0.016433044433593835,
+      "inlier_1cm": 0.18549549299338686,
+      "median_ratio_gt_over_ray": 0.9938267119012727
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.001524337768554762,
+      "inlier_1cm": 0.990906800788749,
+      "median_ratio_gt_over_ray": 0.9995266919265932
+     },
+     "border": {
+      "median_abs_err_m": 0.0013827161788941833,
+      "inlier_1cm": 0.9905723636453118,
+      "median_ratio_gt_over_ray": 0.9995392152920459
+     }
+    }
+   },
+   {
+    "frame": "frame_009216",
+    "dtype": "uint16",
+    "max_raw": 1531,
+    "valid_frac": 0.7857378472222222,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0012240772247314458,
+      "inlier_1cm": 0.9386095140074119,
+      "median_ratio_gt_over_ray": 0.9997051458002693
+     },
+     "border": {
+      "median_abs_err_m": 0.0040710875988007045,
+      "inlier_1cm": 0.8690092223958071,
+      "median_ratio_gt_over_ray": 0.9974256475110761
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005312163829803707,
+      "inlier_1cm": 0.9986493508407929,
+      "median_ratio_gt_over_ray": 0.9994069197568201
+     },
+     "border": {
+      "median_abs_err_m": 0.0006192874908447221,
+      "inlier_1cm": 0.9975365768404933,
+      "median_ratio_gt_over_ray": 0.9992929327583688
+     }
+    }
+   },
+   {
+    "frame": "frame_011146",
+    "dtype": "uint16",
+    "max_raw": 2985,
+    "valid_frac": 0.9911668113425925,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.002869953632354705,
+      "inlier_1cm": 0.8660550162855946,
+      "median_ratio_gt_over_ray": 0.9982845422303315
+     },
+     "border": {
+      "median_abs_err_m": 0.004839760303497309,
+      "inlier_1cm": 0.7575128606575711,
+      "median_ratio_gt_over_ray": 0.996398034081333
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.00043215632438659,
+      "inlier_1cm": 0.9967792047000835,
+      "median_ratio_gt_over_ray": 0.9998672853518507
+     },
+     "border": {
+      "median_abs_err_m": 0.000490297794342065,
+      "inlier_1cm": 0.9959249624901232,
+      "median_ratio_gt_over_ray": 0.9997084340899833
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.002869953632354705,
+    "inlier_1cm": 0.8660550162855946,
+    "median_ratio_gt_over_ray": 0.9982845422303315
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.004839760303497309,
+    "inlier_1cm": 0.7333659343207736,
+    "median_ratio_gt_over_ray": 0.996398034081333
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0005312163829803707,
+    "inlier_1cm": 0.9947028082659659,
+    "median_ratio_gt_over_ray": 0.9997261370427559
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0006192874908447221,
+    "inlier_1cm": 0.9949776147915449,
+    "median_ratio_gt_over_ray": 0.9996972787568735
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "bcd2436daf",
+  "n_iphone_images": 206,
+  "n_posed_iphone": 150,
+  "n_depth": 150,
+  "n_posed_with_depth": 150,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 209,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1448.09263,
+     1444.47349,
+     960.0,
+     720.0,
+     0.05824,
+     -0.06785,
+     0.00027,
+     0.00046
+    ]
+   }
+  },
+  "n_points3D": 50850,
+  "n_points3D_min2_iphone": 31573,
+  "mesh": {
+   "n_vertices": 782527,
+   "n_triangles": 1581194,
+   "bbox_min": [
+    0.010861416347324848,
+    0.08210151642560959,
+    0.007911118678748608
+   ],
+   "bbox_max": [
+    4.385362148284912,
+    3.6417436599731445,
+    2.45773983001709
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 4077,
+    "valid_frac": 0.9056315104166667,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.018363021850585914,
+      "inlier_1cm": 0.33798421237676457,
+      "median_ratio_gt_over_ray": 0.9919337566118233
+     },
+     "border": {
+      "median_abs_err_m": 0.023749794960022053,
+      "inlier_1cm": 0.1114134313445618,
+      "median_ratio_gt_over_ray": 0.9891563460522389
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0014522314071654385,
+      "inlier_1cm": 0.9926025780639095,
+      "median_ratio_gt_over_ray": 0.9996006339959331
+     },
+     "border": {
+      "median_abs_err_m": 0.0016736049652097407,
+      "inlier_1cm": 0.9969653816661683,
+      "median_ratio_gt_over_ray": 0.9990257449984737
+     }
+    }
+   },
+   {
+    "frame": "frame_000475",
+    "dtype": "uint16",
+    "max_raw": 3038,
+    "valid_frac": 0.8528446903935185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004426064491271919,
+      "inlier_1cm": 0.690518997348413,
+      "median_ratio_gt_over_ray": 0.9968773862352508
+     },
+     "border": {
+      "median_abs_err_m": 0.007956899642944215,
+      "inlier_1cm": 0.5917607841186129,
+      "median_ratio_gt_over_ray": 0.9933902215226519
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006743197441101412,
+      "inlier_1cm": 0.9955888225248724,
+      "median_ratio_gt_over_ray": 0.999683887028423
+     },
+     "border": {
+      "median_abs_err_m": 0.0007161471843720735,
+      "inlier_1cm": 0.9953849097434815,
+      "median_ratio_gt_over_ray": 0.9992915653288226
+     }
+    }
+   },
+   {
+    "frame": "frame_000737",
+    "dtype": "uint16",
+    "max_raw": 2918,
+    "valid_frac": 0.963744212962963,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004795244216918904,
+      "inlier_1cm": 0.8738042477961833,
+      "median_ratio_gt_over_ray": 0.9972481663227605
+     },
+     "border": {
+      "median_abs_err_m": 0.007055089950561477,
+      "inlier_1cm": 0.8303392219770782,
+      "median_ratio_gt_over_ray": 0.995216005858555
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006567401885986257,
+      "inlier_1cm": 0.9906788804438313,
+      "median_ratio_gt_over_ray": 0.9997305540155882
+     },
+     "border": {
+      "median_abs_err_m": 0.0006295831203460556,
+      "inlier_1cm": 0.9944603693905486,
+      "median_ratio_gt_over_ray": 0.9996171916620832
+     }
+    }
+   },
+   {
+    "frame": "frame_004444",
+    "dtype": "uint16",
+    "max_raw": 3648,
+    "valid_frac": 0.9876501012731481,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.001897149801254161,
+      "inlier_1cm": 0.867266807968483,
+      "median_ratio_gt_over_ray": 0.9989327970699127
+     },
+     "border": {
+      "median_abs_err_m": 0.003609498977661163,
+      "inlier_1cm": 0.7636168805318343,
+      "median_ratio_gt_over_ray": 0.9970101729105807
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0004079489707946582,
+      "inlier_1cm": 0.9970183630740017,
+      "median_ratio_gt_over_ray": 0.9996800424930263
+     },
+     "border": {
+      "median_abs_err_m": 0.0004258871078490767,
+      "inlier_1cm": 0.9969132120489114,
+      "median_ratio_gt_over_ray": 0.9996714071889622
+     }
+    }
+   },
+   {
+    "frame": "frame_004921",
+    "dtype": "uint16",
+    "max_raw": 3269,
+    "valid_frac": 0.9968182146990741,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.003511186838150049,
+      "inlier_1cm": 0.8451062939014746,
+      "median_ratio_gt_over_ray": 0.9974390415350513
+     },
+     "border": {
+      "median_abs_err_m": 0.0067253189086913245,
+      "inlier_1cm": 0.7487186825574366,
+      "median_ratio_gt_over_ray": 0.9956321282156998
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006514177322387571,
+      "inlier_1cm": 0.9974518353319366,
+      "median_ratio_gt_over_ray": 0.9997612956748901
+     },
+     "border": {
+      "median_abs_err_m": 0.0005875139236450888,
+      "inlier_1cm": 0.9988915045492069,
+      "median_ratio_gt_over_ray": 0.9996336868964358
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.004426064491271919,
+    "inlier_1cm": 0.8451062939014746,
+    "median_ratio_gt_over_ray": 0.9972481663227605
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.007055089950561477,
+    "inlier_1cm": 0.7487186825574366,
+    "median_ratio_gt_over_ray": 0.995216005858555
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0006567401885986257,
+    "inlier_1cm": 0.9955888225248724,
+    "median_ratio_gt_over_ray": 0.999683887028423
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0006295831203460556,
+    "inlier_1cm": 0.9969132120489114,
+    "median_ratio_gt_over_ray": 0.9996171916620832
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "bde1e479ad",
+  "n_iphone_images": 426,
+  "n_posed_iphone": 373,
+  "n_depth": 373,
+  "n_posed_with_depth": 373,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 414,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1433.35578,
+     1433.9994,
+     960.0,
+     720.0,
+     0.06807,
+     -0.0779,
+     -0.00014,
+     0.00068
+    ]
+   }
+  },
+  "n_points3D": 83518,
+  "n_points3D_min2_iphone": 31877,
+  "mesh": {
+   "n_vertices": 2577673,
+   "n_triangles": 5185027,
+   "bbox_min": [
+    0.017683066427707672,
+    -1.0553027095738798e-05,
+    0.04909748584032059
+   ],
+   "bbox_max": [
+    8.285116195678711,
+    8.784327507019043,
+    3.5211360454559326
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000210",
+    "dtype": "uint16",
+    "max_raw": 6947,
+    "valid_frac": 0.8599175347222222,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.020755449295044137,
+      "inlier_1cm": 0.280590426030561,
+      "median_ratio_gt_over_ray": 0.9937050351075097
+     },
+     "border": {
+      "median_abs_err_m": 0.024548886299133432,
+      "inlier_1cm": 0.0933837835024043,
+      "median_ratio_gt_over_ray": 0.99038433138621
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0014265632629393288,
+      "inlier_1cm": 0.9757972717967052,
+      "median_ratio_gt_over_ray": 1.0000565087614195
+     },
+     "border": {
+      "median_abs_err_m": 0.0011275444030758308,
+      "inlier_1cm": 0.9879272815867002,
+      "median_ratio_gt_over_ray": 1.0000529964610492
+     }
+    }
+   },
+   {
+    "frame": "frame_004367",
+    "dtype": "uint16",
+    "max_raw": 2840,
+    "valid_frac": 0.7951490162037037,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0046947131156921396,
+      "inlier_1cm": 0.7783760056896475,
+      "median_ratio_gt_over_ray": 0.998800369247556
+     },
+     "border": {
+      "median_abs_err_m": 0.007498206138610852,
+      "inlier_1cm": 0.6188579017264276,
+      "median_ratio_gt_over_ray": 0.9962747000871289
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0003866462707519114,
+      "inlier_1cm": 0.9969519424754386,
+      "median_ratio_gt_over_ray": 0.999966605269784
+     },
+     "border": {
+      "median_abs_err_m": 0.00040924453735358135,
+      "inlier_1cm": 0.9976623327892535,
+      "median_ratio_gt_over_ray": 0.9999211136757309
+     }
+    }
+   },
+   {
+    "frame": "frame_007491",
+    "dtype": "uint16",
+    "max_raw": 9179,
+    "valid_frac": 0.8416059027777778,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.007638522148132321,
+      "inlier_1cm": 0.5828692876943137,
+      "median_ratio_gt_over_ray": 0.9975322881461768
+     },
+     "border": {
+      "median_abs_err_m": 0.01185820770263657,
+      "inlier_1cm": 0.41358338331531436,
+      "median_ratio_gt_over_ray": 0.9943771557703269
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006737651824950674,
+      "inlier_1cm": 0.9763528837547019,
+      "median_ratio_gt_over_ray": 1.0001162959940748
+     },
+     "border": {
+      "median_abs_err_m": 0.00044243621826201007,
+      "inlier_1cm": 0.9909960649745435,
+      "median_ratio_gt_over_ray": 1.0000679785742588
+     }
+    }
+   },
+   {
+    "frame": "frame_009643",
+    "dtype": "uint16",
+    "max_raw": 5969,
+    "valid_frac": 0.9817748119212963,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005230175018310579,
+      "inlier_1cm": 0.6095466290954189,
+      "median_ratio_gt_over_ray": 0.9991149114854002
+     },
+     "border": {
+      "median_abs_err_m": 0.015638036251068077,
+      "inlier_1cm": 0.39922663425665583,
+      "median_ratio_gt_over_ray": 0.9933001625033835
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.001111428737640363,
+      "inlier_1cm": 0.9867010607294137,
+      "median_ratio_gt_over_ray": 0.9998880528829643
+     },
+     "border": {
+      "median_abs_err_m": 0.00111530113220204,
+      "inlier_1cm": 0.9870430105910611,
+      "median_ratio_gt_over_ray": 0.9999033149067543
+     }
+    }
+   },
+   {
+    "frame": "frame_011790",
+    "dtype": "uint16",
+    "max_raw": 6408,
+    "valid_frac": 0.9426428674768519,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005007299661636322,
+      "inlier_1cm": 0.733433608702536,
+      "median_ratio_gt_over_ray": 0.9992792578274139
+     },
+     "border": {
+      "median_abs_err_m": 0.008399891853332564,
+      "inlier_1cm": 0.6019295262011857,
+      "median_ratio_gt_over_ray": 0.9959776718856365
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007612903118133785,
+      "inlier_1cm": 0.9907562818550147,
+      "median_ratio_gt_over_ray": 1.0000450793113824
+     },
+     "border": {
+      "median_abs_err_m": 0.0007066035270691939,
+      "inlier_1cm": 0.9906498964933191,
+      "median_ratio_gt_over_ray": 0.999955396760156
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.005230175018310579,
+    "inlier_1cm": 0.6095466290954189,
+    "median_ratio_gt_over_ray": 0.998800369247556
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.01185820770263657,
+    "inlier_1cm": 0.41358338331531436,
+    "median_ratio_gt_over_ray": 0.9943771557703269
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0007612903118133785,
+    "inlier_1cm": 0.9867010607294137,
+    "median_ratio_gt_over_ray": 1.0000450793113824
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0007066035270691939,
+    "inlier_1cm": 0.9906498964933191,
+    "median_ratio_gt_over_ray": 0.999955396760156
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "c4c04e6d6c",
+  "n_iphone_images": 410,
+  "n_posed_iphone": 396,
+  "n_depth": 396,
+  "n_posed_with_depth": 396,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 324,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1436.74608,
+     1437.04791,
+     960.0,
+     720.0,
+     0.06666,
+     -0.0779,
+     -0.00015,
+     0.00058
+    ]
+   }
+  },
+  "n_points3D": 80919,
+  "n_points3D_min2_iphone": 46074,
+  "mesh": {
+   "n_vertices": 3474035,
+   "n_triangles": 7010228,
+   "bbox_min": [
+    0.16340592503547668,
+    0.06386695057153702,
+    0.002344476990401745
+   ],
+   "bbox_max": [
+    9.885103225708008,
+    7.518050193786621,
+    3.3130080699920654
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000001",
+    "dtype": "uint16",
+    "max_raw": 6783,
+    "valid_frac": 0.988255931712963,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.011820136070251452,
+      "inlier_1cm": 0.4174195195829811,
+      "median_ratio_gt_over_ray": 0.9943934622732729
+     },
+     "border": {
+      "median_abs_err_m": 0.013864458560943538,
+      "inlier_1cm": 0.2436861791768692,
+      "median_ratio_gt_over_ray": 0.9905451950359307
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0012495508193970384,
+      "inlier_1cm": 0.9659464678415866,
+      "median_ratio_gt_over_ray": 0.999862001916803
+     },
+     "border": {
+      "median_abs_err_m": 0.0010474309921264524,
+      "inlier_1cm": 0.9868219232615594,
+      "median_ratio_gt_over_ray": 0.9998290032565558
+     }
+    }
+   },
+   {
+    "frame": "frame_001948",
+    "dtype": "uint16",
+    "max_raw": 8541,
+    "valid_frac": 0.9652756076388889,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.011500490188598667,
+      "inlier_1cm": 0.4587172338890343,
+      "median_ratio_gt_over_ray": 0.9954571322085847
+     },
+     "border": {
+      "median_abs_err_m": 0.03890802288055417,
+      "inlier_1cm": 0.1497998908495543,
+      "median_ratio_gt_over_ray": 0.9892483366918268
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0018651618957523652,
+      "inlier_1cm": 0.9531999765707017,
+      "median_ratio_gt_over_ray": 0.999775308990287
+     },
+     "border": {
+      "median_abs_err_m": 0.002186429977417248,
+      "inlier_1cm": 0.9633859519652489,
+      "median_ratio_gt_over_ray": 0.9995861244033915
+     }
+    }
+   },
+   {
+    "frame": "frame_003780",
+    "dtype": "uint16",
+    "max_raw": 3569,
+    "valid_frac": 0.9692889178240741,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.005806493759155318,
+      "inlier_1cm": 0.7853525177700714,
+      "median_ratio_gt_over_ray": 0.9970992614532541
+     },
+     "border": {
+      "median_abs_err_m": 0.009334560394286928,
+      "inlier_1cm": 0.6057331604580993,
+      "median_ratio_gt_over_ray": 0.9949966683878405
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005623950958251189,
+      "inlier_1cm": 0.9953045050159479,
+      "median_ratio_gt_over_ray": 0.9998745337809715
+     },
+     "border": {
+      "median_abs_err_m": 0.000468607425689771,
+      "inlier_1cm": 0.9969787070784577,
+      "median_ratio_gt_over_ray": 0.9998242607947706
+     }
+    }
+   },
+   {
+    "frame": "frame_007486",
+    "dtype": "uint16",
+    "max_raw": 7794,
+    "valid_frac": 0.9650405092592592,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0062606744766235956,
+      "inlier_1cm": 0.671395283641658,
+      "median_ratio_gt_over_ray": 0.9971064747710072
+     },
+     "border": {
+      "median_abs_err_m": 0.009579158306121771,
+      "inlier_1cm": 0.53043955136748,
+      "median_ratio_gt_over_ray": 0.9951666055005096
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.000777000427246044,
+      "inlier_1cm": 0.9830047556051421,
+      "median_ratio_gt_over_ray": 1.000043862706878
+     },
+     "border": {
+      "median_abs_err_m": 0.0005785593986511461,
+      "inlier_1cm": 0.9936317524876426,
+      "median_ratio_gt_over_ray": 1.0000061320694429
+     }
+    }
+   },
+   {
+    "frame": "frame_011113",
+    "dtype": "uint16",
+    "max_raw": 8519,
+    "valid_frac": 0.9870211226851852,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.019039411544799822,
+      "inlier_1cm": 0.3307742416466807,
+      "median_ratio_gt_over_ray": 0.9935695131602623
+     },
+     "border": {
+      "median_abs_err_m": 0.02886265182495107,
+      "inlier_1cm": 0.12475708135660606,
+      "median_ratio_gt_over_ray": 0.9895073790343093
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.001403455734252823,
+      "inlier_1cm": 0.96069388419905,
+      "median_ratio_gt_over_ray": 1.0001833888584497
+     },
+     "border": {
+      "median_abs_err_m": 0.001122085571289233,
+      "inlier_1cm": 0.9832656151121048,
+      "median_ratio_gt_over_ray": 1.0001513114832248
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.011500490188598667,
+    "inlier_1cm": 0.4587172338890343,
+    "median_ratio_gt_over_ray": 0.9954571322085847
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.013864458560943538,
+    "inlier_1cm": 0.2436861791768692,
+    "median_ratio_gt_over_ray": 0.9905451950359307
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0012495508193970384,
+    "inlier_1cm": 0.9659464678415866,
+    "median_ratio_gt_over_ray": 0.9998745337809715
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0010474309921264524,
+    "inlier_1cm": 0.9868219232615594,
+    "median_ratio_gt_over_ray": 0.9998290032565558
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "c5439f4607",
+  "n_iphone_images": 362,
+  "n_posed_iphone": 353,
+  "n_depth": 353,
+  "n_posed_with_depth": 353,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 387,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1438.45023,
+     1442.34547,
+     960.0,
+     720.0,
+     0.06553,
+     -0.07619,
+     -0.00066,
+     0.00049
+    ]
+   }
+  },
+  "n_points3D": 119423,
+  "n_points3D_min2_iphone": 50352,
+  "mesh": {
+   "n_vertices": 1658586,
+   "n_triangles": 3332280,
+   "bbox_min": [
+    0.01846478506922722,
+    -0.00033346531563438475,
+    0.0
+   ],
+   "bbox_max": [
+    6.9912824630737305,
+    3.6289772987365723,
+    3.318652629852295
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000090",
+    "dtype": "uint16",
+    "max_raw": 2295,
+    "valid_frac": 0.9869773582175926,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.00263063526153573,
+      "inlier_1cm": 0.8000002953463748,
+      "median_ratio_gt_over_ray": 0.9986999480174531
+     },
+     "border": {
+      "median_abs_err_m": 0.006284088134765664,
+      "inlier_1cm": 0.6352294106527199,
+      "median_ratio_gt_over_ray": 0.9973129911080526
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006707811355590731,
+      "inlier_1cm": 0.9965759704717796,
+      "median_ratio_gt_over_ray": 0.9996806398826866
+     },
+     "border": {
+      "median_abs_err_m": 0.0006185216903686896,
+      "inlier_1cm": 0.9980779156062575,
+      "median_ratio_gt_over_ray": 0.9997352227454822
+     }
+    }
+   },
+   {
+    "frame": "frame_002130",
+    "dtype": "uint16",
+    "max_raw": 4614,
+    "valid_frac": 0.9939626736111111,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.006836617469787587,
+      "inlier_1cm": 0.6493380281073572,
+      "median_ratio_gt_over_ray": 0.996904706717095
+     },
+     "border": {
+      "median_abs_err_m": 0.010595799446106002,
+      "inlier_1cm": 0.44846453147165993,
+      "median_ratio_gt_over_ray": 0.9931932986431837
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0008065462112427646,
+      "inlier_1cm": 0.9901711386772246,
+      "median_ratio_gt_over_ray": 0.9997624494004415
+     },
+     "border": {
+      "median_abs_err_m": 0.0007637462615965873,
+      "inlier_1cm": 0.992760321750435,
+      "median_ratio_gt_over_ray": 0.9996259336362026
+     }
+    }
+   },
+   {
+    "frame": "frame_005445",
+    "dtype": "uint16",
+    "max_raw": 4512,
+    "valid_frac": 0.9491102430555556,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004387959003448461,
+      "inlier_1cm": 0.8705938097057699,
+      "median_ratio_gt_over_ray": 0.9968228674762575
+     },
+     "border": {
+      "median_abs_err_m": 0.0062149722576141375,
+      "inlier_1cm": 0.7896658796131578,
+      "median_ratio_gt_over_ray": 0.9946597296281883
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005257987976072798,
+      "inlier_1cm": 0.9932633029943078,
+      "median_ratio_gt_over_ray": 0.9998339453108867
+     },
+     "border": {
+      "median_abs_err_m": 0.0004730081558227406,
+      "inlier_1cm": 0.9948722903984282,
+      "median_ratio_gt_over_ray": 0.9996931854120803
+     }
+    }
+   },
+   {
+    "frame": "frame_006080",
+    "dtype": "uint16",
+    "max_raw": 5969,
+    "valid_frac": 0.9798140914351852,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.007019935607909922,
+      "inlier_1cm": 0.5619854624312277,
+      "median_ratio_gt_over_ray": 0.998518459746658
+     },
+     "border": {
+      "median_abs_err_m": 0.02444378471374531,
+      "inlier_1cm": 0.34690786037803845,
+      "median_ratio_gt_over_ray": 0.9912851976005883
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0010173568725582172,
+      "inlier_1cm": 0.9817635782936479,
+      "median_ratio_gt_over_ray": 0.9996417451044745
+     },
+     "border": {
+      "median_abs_err_m": 0.0011929779052732847,
+      "inlier_1cm": 0.9869160739772902,
+      "median_ratio_gt_over_ray": 0.9994796423154279
+     }
+    }
+   },
+   {
+    "frame": "frame_009696",
+    "dtype": "uint16",
+    "max_raw": 4358,
+    "valid_frac": 0.9909704137731481,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.009824975013732917,
+      "inlier_1cm": 0.5118733509234829,
+      "median_ratio_gt_over_ray": 0.9965970595770635
+     },
+     "border": {
+      "median_abs_err_m": 0.01365681743621816,
+      "inlier_1cm": 0.255278576003855,
+      "median_ratio_gt_over_ray": 0.9943458138659631
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0009096069335936541,
+      "inlier_1cm": 0.9941066875141561,
+      "median_ratio_gt_over_ray": 1.0000397277789042
+     },
+     "border": {
+      "median_abs_err_m": 0.0007302942276001811,
+      "inlier_1cm": 0.9972557612921912,
+      "median_ratio_gt_over_ray": 1.0000450430515346
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.006836617469787587,
+    "inlier_1cm": 0.6493380281073572,
+    "median_ratio_gt_over_ray": 0.996904706717095
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.010595799446106002,
+    "inlier_1cm": 0.44846453147165993,
+    "median_ratio_gt_over_ray": 0.9943458138659631
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0008065462112427646,
+    "inlier_1cm": 0.9932633029943078,
+    "median_ratio_gt_over_ray": 0.9997624494004415
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0007302942276001811,
+    "inlier_1cm": 0.9948722903984282,
+    "median_ratio_gt_over_ray": 0.9996931854120803
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "cc5237fd77",
+  "n_iphone_images": 303,
+  "n_posed_iphone": 301,
+  "n_depth": 301,
+  "n_posed_with_depth": 301,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 286,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1433.56745,
+     1434.70326,
+     960.0,
+     720.0,
+     0.06682,
+     -0.07925,
+     -0.00071,
+     0.00098
+    ]
+   }
+  },
+  "n_points3D": 106818,
+  "n_points3D_min2_iphone": 39336,
+  "mesh": {
+   "n_vertices": 859564,
+   "n_triangles": 1742222,
+   "bbox_min": [
+    0.00191624800208956,
+    0.33258333802223206,
+    0.08483003079891205
+   ],
+   "bbox_max": [
+    4.516087055206299,
+    4.054213047027588,
+    2.7521727085113525
+   ]
+  },
+  "cameras_inside_mesh_bbox": 0.9966777408637874,
+  "depth_frames": [
+   {
+    "frame": "frame_000004",
+    "dtype": "uint16",
+    "max_raw": 2752,
+    "valid_frac": 0.8511212384259259,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0037236189842223544,
+      "inlier_1cm": 0.7597140454163163,
+      "median_ratio_gt_over_ray": 0.9986141999612426
+     },
+     "border": {
+      "median_abs_err_m": 0.00492632007598881,
+      "inlier_1cm": 0.648478492378705,
+      "median_ratio_gt_over_ray": 0.9974745741070271
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007583632469176926,
+      "inlier_1cm": 0.9942694238788188,
+      "median_ratio_gt_over_ray": 0.9996875477899683
+     },
+     "border": {
+      "median_abs_err_m": 0.0007149972915649894,
+      "inlier_1cm": 0.9952859947287686,
+      "median_ratio_gt_over_ray": 0.999706933612014
+     }
+    }
+   },
+   {
+    "frame": "frame_001672",
+    "dtype": "uint16",
+    "max_raw": 2426,
+    "valid_frac": 0.7793167679398149,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004566804409027125,
+      "inlier_1cm": 0.762429070685055,
+      "median_ratio_gt_over_ray": 0.9971459304762782
+     },
+     "border": {
+      "median_abs_err_m": 0.006677548885345441,
+      "inlier_1cm": 0.670197014360278,
+      "median_ratio_gt_over_ray": 0.9955801302422308
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006432509422301669,
+      "inlier_1cm": 0.9948167841008385,
+      "median_ratio_gt_over_ray": 0.9996234095212435
+     },
+     "border": {
+      "median_abs_err_m": 0.0005148854255676572,
+      "inlier_1cm": 0.9947995492942722,
+      "median_ratio_gt_over_ray": 0.9997061715516838
+     }
+    }
+   },
+   {
+    "frame": "frame_004962",
+    "dtype": "uint16",
+    "max_raw": 2930,
+    "valid_frac": 0.671265552662037,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004969003200531064,
+      "inlier_1cm": 0.7680515739407103,
+      "median_ratio_gt_over_ray": 0.9975529113996402
+     },
+     "border": {
+      "median_abs_err_m": 0.007897194623947112,
+      "inlier_1cm": 0.5913125689374442,
+      "median_ratio_gt_over_ray": 0.9944848416069465
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006971168518066229,
+      "inlier_1cm": 0.9923099816004362,
+      "median_ratio_gt_over_ray": 0.9997082861393763
+     },
+     "border": {
+      "median_abs_err_m": 0.0006720709800720481,
+      "inlier_1cm": 0.9937387099202167,
+      "median_ratio_gt_over_ray": 0.9997521980546984
+     }
+    }
+   },
+   {
+    "frame": "frame_006982",
+    "dtype": "uint16",
+    "max_raw": 2050,
+    "valid_frac": 0.9886259403935185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0016333847045898464,
+      "inlier_1cm": 0.8022797064027865,
+      "median_ratio_gt_over_ray": 0.9994461409764324
+     },
+     "border": {
+      "median_abs_err_m": 0.004722266674041742,
+      "inlier_1cm": 0.6567634967835183,
+      "median_ratio_gt_over_ray": 0.9976094566542022
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005322422981262065,
+      "inlier_1cm": 0.9958464946465931,
+      "median_ratio_gt_over_ray": 0.9997146435680637
+     },
+     "border": {
+      "median_abs_err_m": 0.0006116218566893927,
+      "inlier_1cm": 0.995526411829109,
+      "median_ratio_gt_over_ray": 0.999677429399888
+     }
+    }
+   },
+   {
+    "frame": "frame_008362",
+    "dtype": "uint16",
+    "max_raw": 3830,
+    "valid_frac": 0.8909306278935185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.006670345306396541,
+      "inlier_1cm": 0.7300666912751789,
+      "median_ratio_gt_over_ray": 0.9970938824220194
+     },
+     "border": {
+      "median_abs_err_m": 0.009403208732605028,
+      "inlier_1cm": 0.5611971672380571,
+      "median_ratio_gt_over_ray": 0.9951439603117052
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007258257865905282,
+      "inlier_1cm": 0.9897858781212532,
+      "median_ratio_gt_over_ray": 0.9999798705645244
+     },
+     "border": {
+      "median_abs_err_m": 0.0005742464065552344,
+      "inlier_1cm": 0.988228166748488,
+      "median_ratio_gt_over_ray": 0.9999029445080856
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.004566804409027125,
+    "inlier_1cm": 0.762429070685055,
+    "median_ratio_gt_over_ray": 0.9975529113996402
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.006677548885345441,
+    "inlier_1cm": 0.648478492378705,
+    "median_ratio_gt_over_ray": 0.9955801302422308
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0006971168518066229,
+    "inlier_1cm": 0.9942694238788188,
+    "median_ratio_gt_over_ray": 0.9997082861393763
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0006116218566893927,
+    "inlier_1cm": 0.9947995492942722,
+    "median_ratio_gt_over_ray": 0.999706933612014
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "f3d64c30f8",
+  "n_iphone_images": 403,
+  "n_posed_iphone": 363,
+  "n_depth": 363,
+  "n_posed_with_depth": 363,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 386,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1439.23548,
+     1439.4667,
+     960.0,
+     720.0,
+     0.06467,
+     -0.07866,
+     -0.00047,
+     0.00076
+    ]
+   }
+  },
+  "n_points3D": 93809,
+  "n_points3D_min2_iphone": 50631,
+  "mesh": {
+   "n_vertices": 1779444,
+   "n_triangles": 3599291,
+   "bbox_min": [
+    -0.0002294971636729315,
+    0.009731926023960114,
+    0.08502339571714401
+   ],
+   "bbox_max": [
+    5.596706390380859,
+    4.734285354614258,
+    4.058587074279785
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000000",
+    "dtype": "uint16",
+    "max_raw": 3499,
+    "valid_frac": 0.9234403935185185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004957153320312546,
+      "inlier_1cm": 0.7083902199792756,
+      "median_ratio_gt_over_ray": 0.9979325217255672
+     },
+     "border": {
+      "median_abs_err_m": 0.008562133789062454,
+      "inlier_1cm": 0.5482300927544974,
+      "median_ratio_gt_over_ray": 0.9962415048969455
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0004917116165160662,
+      "inlier_1cm": 0.9946019655749769,
+      "median_ratio_gt_over_ray": 1.0000751136659656
+     },
+     "border": {
+      "median_abs_err_m": 0.000439116001129114,
+      "inlier_1cm": 0.9962276612770066,
+      "median_ratio_gt_over_ray": 1.0000322443884255
+     }
+    }
+   },
+   {
+    "frame": "frame_002102",
+    "dtype": "uint16",
+    "max_raw": 3149,
+    "valid_frac": 0.9952973090277778,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004379848480224435,
+      "inlier_1cm": 0.9456176902660149,
+      "median_ratio_gt_over_ray": 0.9974820938961434
+     },
+     "border": {
+      "median_abs_err_m": 0.006081795215606645,
+      "inlier_1cm": 0.912952825443614,
+      "median_ratio_gt_over_ray": 0.9963157498315041
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0008159024715423957,
+      "inlier_1cm": 0.9977622812808068,
+      "median_ratio_gt_over_ray": 0.9992276731816444
+     },
+     "border": {
+      "median_abs_err_m": 0.0005972099304201173,
+      "inlier_1cm": 0.9976340763112621,
+      "median_ratio_gt_over_ray": 0.9994458560374005
+     }
+    }
+   },
+   {
+    "frame": "frame_003780",
+    "dtype": "uint16",
+    "max_raw": 4192,
+    "valid_frac": 0.997328197337963,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.006113981246948286,
+      "inlier_1cm": 0.7194952093103644,
+      "median_ratio_gt_over_ray": 0.9968303119541182
+     },
+     "border": {
+      "median_abs_err_m": 0.009803574562072814,
+      "inlier_1cm": 0.518049346403314,
+      "median_ratio_gt_over_ray": 0.994950238780081
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.00056753683090216,
+      "inlier_1cm": 0.9959927224822487,
+      "median_ratio_gt_over_ray": 0.9998523534703064
+     },
+     "border": {
+      "median_abs_err_m": 0.0004321718215942738,
+      "inlier_1cm": 0.9968216095462825,
+      "median_ratio_gt_over_ray": 0.9998376823993642
+     }
+    }
+   },
+   {
+    "frame": "frame_008535",
+    "dtype": "uint16",
+    "max_raw": 3446,
+    "valid_frac": 0.9719911024305555,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0045521919727326,
+      "inlier_1cm": 0.8254871707467311,
+      "median_ratio_gt_over_ray": 0.9974235563158168
+     },
+     "border": {
+      "median_abs_err_m": 0.007193994998931863,
+      "inlier_1cm": 0.7256800228650657,
+      "median_ratio_gt_over_ray": 0.9948734805697699
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007188987731931995,
+      "inlier_1cm": 0.9920992437506985,
+      "median_ratio_gt_over_ray": 0.9996766196673177
+     },
+     "border": {
+      "median_abs_err_m": 0.000612251281738363,
+      "inlier_1cm": 0.9943347317542368,
+      "median_ratio_gt_over_ray": 0.9997502334242876
+     }
+    }
+   },
+   {
+    "frame": "frame_011330",
+    "dtype": "uint16",
+    "max_raw": 4181,
+    "valid_frac": 0.8703638599537037,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.003965979576110834,
+      "inlier_1cm": 0.7893428673290237,
+      "median_ratio_gt_over_ray": 0.9990991757164656
+     },
+     "border": {
+      "median_abs_err_m": 0.005681340217590369,
+      "inlier_1cm": 0.6882446151116203,
+      "median_ratio_gt_over_ray": 0.9966925605430313
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0003914179801941531,
+      "inlier_1cm": 0.9949871850347835,
+      "median_ratio_gt_over_ray": 0.9999720305332588
+     },
+     "border": {
+      "median_abs_err_m": 0.0004272146224975071,
+      "inlier_1cm": 0.9943365049724503,
+      "median_ratio_gt_over_ray": 0.9999272551129136
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.0045521919727326,
+    "inlier_1cm": 0.7893428673290237,
+    "median_ratio_gt_over_ray": 0.9974820938961434
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.007193994998931863,
+    "inlier_1cm": 0.6882446151116203,
+    "median_ratio_gt_over_ray": 0.9962415048969455
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.00056753683090216,
+    "inlier_1cm": 0.9949871850347835,
+    "median_ratio_gt_over_ray": 0.9998523534703064
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.000439116001129114,
+    "inlier_1cm": 0.9962276612770066,
+    "median_ratio_gt_over_ray": 0.9998376823993642
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ },
+ {
+  "scene": "fb5a96b1a2",
+  "n_iphone_images": 298,
+  "n_posed_iphone": 289,
+  "n_depth": 289,
+  "n_posed_with_depth": 289,
+  "n_depth_without_pose": 0,
+  "n_posed_without_image": 0,
+  "n_render_rgb_images": 355,
+  "iphone_cameras": {
+   "2": {
+    "model": "OPENCV",
+    "size": [
+     1920,
+     1440
+    ],
+    "params": [
+     1435.82816,
+     1435.56131,
+     960.0,
+     720.0,
+     0.06524,
+     -0.07709,
+     -0.00045,
+     0.00087
+    ]
+   }
+  },
+  "n_points3D": 84296,
+  "n_points3D_min2_iphone": 37716,
+  "mesh": {
+   "n_vertices": 1893903,
+   "n_triangles": 3861883,
+   "bbox_min": [
+    0.25091877579689026,
+    0.15766337513923645,
+    0.0
+   ],
+   "bbox_max": [
+    7.265860080718994,
+    7.173725128173828,
+    2.8924269676208496
+   ]
+  },
+  "cameras_inside_mesh_bbox": 1.0,
+  "depth_frames": [
+   {
+    "frame": "frame_000004",
+    "dtype": "uint16",
+    "max_raw": 3945,
+    "valid_frac": 0.9292390046296296,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0045044479370117685,
+      "inlier_1cm": 0.8033377117963353,
+      "median_ratio_gt_over_ray": 0.9983127222322962
+     },
+     "border": {
+      "median_abs_err_m": 0.006502962112426847,
+      "inlier_1cm": 0.6680313045148281,
+      "median_ratio_gt_over_ray": 0.9963035145262299
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.000381641387939502,
+      "inlier_1cm": 0.9948377121338703,
+      "median_ratio_gt_over_ray": 1.0000632904013307
+     },
+     "border": {
+      "median_abs_err_m": 0.0003432769775391087,
+      "inlier_1cm": 0.9954742320170603,
+      "median_ratio_gt_over_ray": 0.9999718199159474
+     }
+    }
+   },
+   {
+    "frame": "frame_002814",
+    "dtype": "uint16",
+    "max_raw": 5641,
+    "valid_frac": 0.9070402922453704,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.007298055648803814,
+      "inlier_1cm": 0.6823026790077462,
+      "median_ratio_gt_over_ray": 0.9980700657237971
+     },
+     "border": {
+      "median_abs_err_m": 0.009861314296722434,
+      "inlier_1cm": 0.5153040461656493,
+      "median_ratio_gt_over_ray": 0.9954516319237012
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0006880722045896626,
+      "inlier_1cm": 0.9900300217773723,
+      "median_ratio_gt_over_ray": 1.0001792184076201
+     },
+     "border": {
+      "median_abs_err_m": 0.0005193128585816442,
+      "inlier_1cm": 0.9931354787707105,
+      "median_ratio_gt_over_ray": 1.0000609963571798
+     }
+    }
+   },
+   {
+    "frame": "frame_005294",
+    "dtype": "uint16",
+    "max_raw": 3882,
+    "valid_frac": 0.7203739872685185,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.004829686164855906,
+      "inlier_1cm": 0.8798905060755775,
+      "median_ratio_gt_over_ray": 0.9979184509598384
+     },
+     "border": {
+      "median_abs_err_m": 0.007685370445251527,
+      "inlier_1cm": 0.8000644619614741,
+      "median_ratio_gt_over_ray": 0.9950658198770052
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.00108302927017212,
+      "inlier_1cm": 0.9962372010564782,
+      "median_ratio_gt_over_ray": 0.9992943689740925
+     },
+     "border": {
+      "median_abs_err_m": 0.0009131331443786861,
+      "inlier_1cm": 0.9971945801339973,
+      "median_ratio_gt_over_ray": 0.9993968388176623
+     }
+    }
+   },
+   {
+    "frame": "frame_006943",
+    "dtype": "uint16",
+    "max_raw": 5214,
+    "valid_frac": 0.9549500868055556,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.0055421266555786275,
+      "inlier_1cm": 0.7595276739671502,
+      "median_ratio_gt_over_ray": 0.9986402572750459
+     },
+     "border": {
+      "median_abs_err_m": 0.007500974655151316,
+      "inlier_1cm": 0.6708365835572376,
+      "median_ratio_gt_over_ray": 0.9959800034999691
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0005365543365478675,
+      "inlier_1cm": 0.9889949366090146,
+      "median_ratio_gt_over_ray": 1.000135713005909
+     },
+     "border": {
+      "median_abs_err_m": 0.0004408941268920774,
+      "inlier_1cm": 0.9926164170192061,
+      "median_ratio_gt_over_ray": 1.0000096502924951
+     }
+    }
+   },
+   {
+    "frame": "frame_008460",
+    "dtype": "uint16",
+    "max_raw": 3295,
+    "valid_frac": 0.9787228732638888,
+    "distorted": {
+     "all": {
+      "median_abs_err_m": 0.003696731567382816,
+      "inlier_1cm": 0.9396424388266958,
+      "median_ratio_gt_over_ray": 0.997797185843921
+     },
+     "border": {
+      "median_abs_err_m": 0.0054064240455626855,
+      "inlier_1cm": 0.9084524815701742,
+      "median_ratio_gt_over_ray": 0.9963020645686136
+     }
+    },
+    "pinhole": {
+     "all": {
+      "median_abs_err_m": 0.0007295846939087136,
+      "inlier_1cm": 0.9960744333600661,
+      "median_ratio_gt_over_ray": 0.9995670700038701
+     },
+     "border": {
+      "median_abs_err_m": 0.0007511799335480074,
+      "inlier_1cm": 0.9971971649484536,
+      "median_ratio_gt_over_ray": 0.9995353362229125
+     }
+    }
+   }
+  ],
+  "depth_summary": {
+   "distorted_all": {
+    "median_abs_err_m": 0.004829686164855906,
+    "inlier_1cm": 0.8033377117963353,
+    "median_ratio_gt_over_ray": 0.9980700657237971
+   },
+   "distorted_border": {
+    "median_abs_err_m": 0.007500974655151316,
+    "inlier_1cm": 0.6708365835572376,
+    "median_ratio_gt_over_ray": 0.9959800034999691
+   },
+   "pinhole_all": {
+    "median_abs_err_m": 0.0006880722045896626,
+    "inlier_1cm": 0.9948377121338703,
+    "median_ratio_gt_over_ray": 1.0000632904013307
+   },
+   "pinhole_border": {
+    "median_abs_err_m": 0.0005193128585816442,
+    "inlier_1cm": 0.9954742320170603,
+    "median_ratio_gt_over_ray": 0.9999718199159474
+   }
+  },
+  "render_depth_camera": "pinhole",
+  "depth_scale_ok": true
+ }
+]

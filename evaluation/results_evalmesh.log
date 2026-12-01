@@ -1,0 +1,345 @@
+7831862f02  2dgs/vdb_2cm                      acc  41.57 cm  comp  20.13 cm  F@2cm 0.026  F@5cm 0.115  NC 0.666
+7831862f02  2dgs/vdb_4cm                      acc  45.25 cm  comp  21.17 cm  F@2cm 0.023  F@5cm 0.118  NC 0.675
+7831862f02  2dgs/vdb_carve_2cm                acc  24.73 cm  comp  19.75 cm  F@2cm 0.080  F@5cm 0.229  NC 0.721
+7831862f02  2dgs/vdb_carve_4cm                acc  25.84 cm  comp  20.47 cm  F@2cm 0.071  F@5cm 0.206  NC 0.723
+7831862f02  3dgrt/o3d_cpu_2cm                 acc  11.67 cm  comp  11.67 cm  F@2cm 0.202  F@5cm 0.436  NC 0.680
+7831862f02  3dgrt/o3d_cpu_4cm                 acc  13.74 cm  comp  12.07 cm  F@2cm 0.138  F@5cm 0.338  NC 0.690
+7831862f02  3dgrt/o3d_cuda_2cm                acc  13.62 cm  comp  11.00 cm  F@2cm 0.190  F@5cm 0.414  NC 0.677
+7831862f02  3dgrt/o3d_cuda_4cm                acc  15.04 cm  comp  11.79 cm  F@2cm 0.130  F@5cm 0.323  NC 0.692
+7831862f02  3dgrt/vdb_2cm                     acc  45.13 cm  comp  10.29 cm  F@2cm 0.033  F@5cm 0.099  NC 0.638
+7831862f02  3dgrt/vdb_4cm                     acc  45.07 cm  comp  11.49 cm  F@2cm 0.034  F@5cm 0.113  NC 0.657
+7831862f02  3dgrt/vdb_carve_2cm               acc  11.68 cm  comp   9.46 cm  F@2cm 0.202  F@5cm 0.438  NC 0.700
+7831862f02  3dgrt/vdb_carve_4cm               acc  13.46 cm  comp  10.35 cm  F@2cm 0.145  F@5cm 0.351  NC 0.718
+7831862f02  3dgrt_mcmc/o3d_cpu_2cm            acc  18.61 cm  comp   8.86 cm  F@2cm 0.224  F@5cm 0.445  NC 0.695
+7831862f02  3dgrt_mcmc/o3d_cpu_4cm            acc  15.66 cm  comp   9.46 cm  F@2cm 0.200  F@5cm 0.423  NC 0.713
+7831862f02  3dgrt_mcmc/o3d_cuda_2cm           acc  22.62 cm  comp   8.92 cm  F@2cm 0.203  F@5cm 0.412  NC 0.691
+7831862f02  3dgrt_mcmc/o3d_cuda_4cm           acc  17.96 cm  comp   9.50 cm  F@2cm 0.188  F@5cm 0.405  NC 0.712
+7831862f02  3dgrt_mcmc/vdb_2cm                acc  38.30 cm  comp   8.92 cm  F@2cm 0.056  F@5cm 0.157  NC 0.667
+7831862f02  3dgrt_mcmc/vdb_4cm                acc  38.60 cm  comp   9.79 cm  F@2cm 0.063  F@5cm 0.172  NC 0.687
+7831862f02  3dgrt_mcmc/vdb_carve_2cm          acc  12.40 cm  comp   8.72 cm  F@2cm 0.221  F@5cm 0.460  NC 0.715
+7831862f02  3dgrt_mcmc/vdb_carve_4cm          acc  13.35 cm  comp   9.61 cm  F@2cm 0.193  F@5cm 0.424  NC 0.734
+7831862f02  3dgut/o3d_cpu_2cm                 acc  10.07 cm  comp   9.25 cm  F@2cm 0.259  F@5cm 0.517  NC 0.664
+7831862f02  3dgut/o3d_cpu_4cm                 acc  10.54 cm  comp   9.74 cm  F@2cm 0.201  F@5cm 0.450  NC 0.686
+7831862f02  3dgut/o3d_cuda_2cm                acc  12.17 cm  comp   9.03 cm  F@2cm 0.244  F@5cm 0.497  NC 0.663
+7831862f02  3dgut/o3d_cuda_4cm                acc  11.85 cm  comp   9.73 cm  F@2cm 0.190  F@5cm 0.431  NC 0.686
+7831862f02  3dgut/vdb_2cm                     acc  40.50 cm  comp   8.47 cm  F@2cm 0.051  F@5cm 0.143  NC 0.640
+7831862f02  3dgut/vdb_4cm                     acc  41.59 cm  comp   9.54 cm  F@2cm 0.053  F@5cm 0.158  NC 0.667
+7831862f02  3dgut/vdb_carve_2cm               acc   9.33 cm  comp   8.19 cm  F@2cm 0.242  F@5cm 0.501  NC 0.685
+7831862f02  3dgut/vdb_carve_4cm               acc  10.66 cm  comp   8.92 cm  F@2cm 0.194  F@5cm 0.444  NC 0.716
+7831862f02  3dgut_mcmc/o3d_cpu_2cm            acc  12.99 cm  comp  14.86 cm  F@2cm 0.120  F@5cm 0.313  NC 0.663
+7831862f02  3dgut_mcmc/o3d_cpu_4cm            acc  10.88 cm  comp  15.48 cm  F@2cm 0.136  F@5cm 0.355  NC 0.681
+7831862f02  3dgut_mcmc/o3d_cuda_2cm           acc  14.66 cm  comp  13.32 cm  F@2cm 0.117  F@5cm 0.312  NC 0.663
+7831862f02  3dgut_mcmc/o3d_cuda_4cm           acc  11.59 cm  comp  14.27 cm  F@2cm 0.137  F@5cm 0.359  NC 0.686
+7831862f02  3dgut_mcmc/vdb_2cm                acc  22.23 cm  comp   5.22 cm  F@2cm 0.081  F@5cm 0.273  NC 0.655
+7831862f02  3dgut_mcmc/vdb_4cm                acc  24.23 cm  comp   6.10 cm  F@2cm 0.076  F@5cm 0.261  NC 0.672
+7831862f02  3dgut_mcmc/vdb_carve_2cm          acc  10.82 cm  comp  18.46 cm  F@2cm 0.118  F@5cm 0.324  NC 0.665
+7831862f02  3dgut_mcmc/vdb_carve_4cm          acc  10.81 cm  comp  18.22 cm  F@2cm 0.117  F@5cm 0.342  NC 0.692
+7831862f02  da3/o3d_cpu_2cm                   acc   4.37 cm  comp   3.55 cm  F@2cm 0.493  F@5cm 0.843  NC 0.887
+7831862f02  da3/o3d_cpu_4cm                   acc   4.40 cm  comp   3.77 cm  F@2cm 0.459  F@5cm 0.827  NC 0.896
+7831862f02  da3/o3d_cuda_2cm                  acc   4.67 cm  comp   3.59 cm  F@2cm 0.456  F@5cm 0.831  NC 0.888
+7831862f02  da3/o3d_cuda_4cm                  acc   4.48 cm  comp   3.84 cm  F@2cm 0.431  F@5cm 0.822  NC 0.894
+7831862f02  da3/vdb_2cm                       acc  10.75 cm  comp   2.55 cm  F@2cm 0.348  F@5cm 0.629  NC 0.840
+7831862f02  da3/vdb_4cm                       acc  15.45 cm  comp   2.85 cm  F@2cm 0.310  F@5cm 0.589  NC 0.831
+7831862f02  da3/vdb_carve_2cm                 acc   4.27 cm  comp   3.31 cm  F@2cm 0.547  F@5cm 0.854  NC 0.903
+7831862f02  da3/vdb_carve_4cm                 acc   4.20 cm  comp   3.38 cm  F@2cm 0.502  F@5cm 0.846  NC 0.905
+7831862f02  da3_conf/o3d_cpu_2cm              acc   3.90 cm  comp   3.21 cm  F@2cm 0.520  F@5cm 0.866  NC 0.897
+7831862f02  da3_conf/o3d_cpu_4cm              acc   3.93 cm  comp   3.48 cm  F@2cm 0.486  F@5cm 0.849  NC 0.905
+7831862f02  da3_conf/o3d_cuda_2cm             acc   4.10 cm  comp   3.29 cm  F@2cm 0.486  F@5cm 0.859  NC 0.898
+7831862f02  da3_conf/o3d_cuda_4cm             acc   4.03 cm  comp   3.58 cm  F@2cm 0.459  F@5cm 0.843  NC 0.904
+7831862f02  da3_conf/vdb_2cm                  acc   4.71 cm  comp   2.98 cm  F@2cm 0.521  F@5cm 0.821  NC 0.904
+7831862f02  da3_conf/vdb_4cm                  acc   3.92 cm  comp   3.21 cm  F@2cm 0.515  F@5cm 0.846  NC 0.907
+7831862f02  da3_conf/vdb_carve_2cm            acc   3.83 cm  comp   2.96 cm  F@2cm 0.578  F@5cm 0.872  NC 0.909
+7831862f02  da3_conf/vdb_carve_4cm            acc   3.81 cm  comp   3.07 cm  F@2cm 0.540  F@5cm 0.858  NC 0.911
+7831862f02  gof/o3d_cpu_2cm                   acc  11.59 cm  comp   6.83 cm  F@2cm 0.283  F@5cm 0.522  NC 0.708
+7831862f02  gof/o3d_cpu_4cm                   acc  12.75 cm  comp   7.30 cm  F@2cm 0.250  F@5cm 0.483  NC 0.724
+7831862f02  gof/o3d_cuda_2cm                  acc  12.02 cm  comp   6.82 cm  F@2cm 0.276  F@5cm 0.515  NC 0.707
+7831862f02  gof/o3d_cuda_4cm                  acc  13.20 cm  comp   7.29 cm  F@2cm 0.242  F@5cm 0.471  NC 0.720
+7831862f02  gof/vdb_2cm                       acc  21.50 cm  comp   5.69 cm  F@2cm 0.185  F@5cm 0.380  NC 0.701
+7831862f02  gof/vdb_4cm                       acc  24.94 cm  comp   6.23 cm  F@2cm 0.167  F@5cm 0.347  NC 0.708
+7831862f02  gof/vdb_carve_2cm                 acc  11.52 cm  comp   5.61 cm  F@2cm 0.246  F@5cm 0.485  NC 0.709
+7831862f02  gof/vdb_carve_4cm                 acc  13.41 cm  comp   5.87 cm  F@2cm 0.225  F@5cm 0.451  NC 0.727
+7831862f02  gt/o3d_cpu_1cm                    acc   0.75 cm  comp   0.76 cm  F@2cm 0.979  F@5cm 0.997  NC 0.968
+7831862f02  gt/o3d_cpu_2cm                    acc   0.91 cm  comp   0.82 cm  F@2cm 0.956  F@5cm 0.989  NC 0.957
+7831862f02  gt/o3d_cpu_4cm                    acc   1.28 cm  comp   1.04 cm  F@2cm 0.905  F@5cm 0.965  NC 0.936
+7831862f02  gt/o3d_cuda_1cm                   acc   0.82 cm  comp   0.81 cm  F@2cm 0.977  F@5cm 0.997  NC 0.966
+7831862f02  gt/o3d_cuda_2cm                   acc   1.00 cm  comp   0.87 cm  F@2cm 0.951  F@5cm 0.986  NC 0.955
+7831862f02  gt/o3d_cuda_4cm                   acc   1.41 cm  comp   1.08 cm  F@2cm 0.901  F@5cm 0.961  NC 0.933
+7831862f02  gt/vdb_1cm                        acc   0.72 cm  comp   0.72 cm  F@2cm 0.989  F@5cm 0.999  NC 0.975
+7831862f02  gt/vdb_2cm                        acc   0.86 cm  comp   0.78 cm  F@2cm 0.963  F@5cm 0.995  NC 0.962
+7831862f02  gt/vdb_4cm                        acc   1.42 cm  comp   0.97 cm  F@2cm 0.897  F@5cm 0.961  NC 0.934
+7831862f02  gt/vdb_carve_1cm                  acc   0.77 cm  comp   0.74 cm  F@2cm 0.979  F@5cm 0.998  NC 0.971
+7831862f02  gt/vdb_carve_2cm                  acc   0.98 cm  comp   0.81 cm  F@2cm 0.950  F@5cm 0.985  NC 0.959
+7831862f02  gt/vdb_carve_4cm                  acc   1.47 cm  comp   1.11 cm  F@2cm 0.898  F@5cm 0.956  NC 0.937
+7831862f02  gof/native_mesh                   acc  14.02 cm  comp   6.53 cm  F@2cm 0.202  F@5cm 0.470  NC 0.701
+9071e139d9  2dgs/o3d_cpu_2cm                  acc  24.55 cm  comp  19.12 cm  F@2cm 0.089  F@5cm 0.236  NC 0.657
+9071e139d9  2dgs/o3d_cpu_4cm                  acc  25.45 cm  comp  19.65 cm  F@2cm 0.077  F@5cm 0.210  NC 0.658
+9071e139d9  2dgs/o3d_cuda_2cm                 acc  24.92 cm  comp  18.81 cm  F@2cm 0.091  F@5cm 0.236  NC 0.656
+9071e139d9  2dgs/o3d_cuda_4cm                 acc  25.80 cm  comp  19.59 cm  F@2cm 0.079  F@5cm 0.206  NC 0.657
+9071e139d9  2dgs/vdb_2cm                      acc  31.92 cm  comp  18.04 cm  F@2cm 0.052  F@5cm 0.154  NC 0.626
+9071e139d9  2dgs/vdb_4cm                      acc  31.94 cm  comp  18.82 cm  F@2cm 0.052  F@5cm 0.154  NC 0.640
+9071e139d9  2dgs/vdb_carve_2cm                acc  24.04 cm  comp  17.98 cm  F@2cm 0.090  F@5cm 0.238  NC 0.660
+9071e139d9  2dgs/vdb_carve_4cm                acc  25.96 cm  comp  18.56 cm  F@2cm 0.075  F@5cm 0.200  NC 0.659
+9071e139d9  3dgrt/o3d_cpu_2cm                 acc  16.78 cm  comp  11.97 cm  F@2cm 0.181  F@5cm 0.396  NC 0.620
+9071e139d9  3dgrt/o3d_cpu_4cm                 acc  20.10 cm  comp  13.28 cm  F@2cm 0.121  F@5cm 0.302  NC 0.623
+9071e139d9  3dgrt/o3d_cuda_2cm                acc  18.03 cm  comp  11.69 cm  F@2cm 0.172  F@5cm 0.383  NC 0.620
+9071e139d9  3dgrt/o3d_cuda_4cm                acc  20.75 cm  comp  13.08 cm  F@2cm 0.114  F@5cm 0.293  NC 0.623
+9071e139d9  3dgrt/vdb_2cm                     acc  38.12 cm  comp  10.94 cm  F@2cm 0.054  F@5cm 0.151  NC 0.599
+9071e139d9  3dgrt/vdb_4cm                     acc  39.14 cm  comp  12.58 cm  F@2cm 0.058  F@5cm 0.160  NC 0.620
+9071e139d9  3dgrt/vdb_carve_2cm               acc  16.45 cm  comp  10.83 cm  F@2cm 0.182  F@5cm 0.401  NC 0.629
+9071e139d9  3dgrt/vdb_carve_4cm               acc  18.85 cm  comp  12.32 cm  F@2cm 0.133  F@5cm 0.320  NC 0.641
+9071e139d9  3dgrt_mcmc/o3d_cpu_2cm            acc  12.63 cm  comp   8.70 cm  F@2cm 0.215  F@5cm 0.463  NC 0.618
+9071e139d9  3dgrt_mcmc/o3d_cpu_4cm            acc  12.58 cm  comp   8.90 cm  F@2cm 0.184  F@5cm 0.438  NC 0.618
+9071e139d9  3dgrt_mcmc/o3d_cuda_2cm           acc  13.42 cm  comp   8.51 cm  F@2cm 0.208  F@5cm 0.454  NC 0.620
+9071e139d9  3dgrt_mcmc/o3d_cuda_4cm           acc  12.85 cm  comp   8.86 cm  F@2cm 0.182  F@5cm 0.433  NC 0.618
+9071e139d9  3dgrt_mcmc/vdb_2cm                acc  19.38 cm  comp   7.17 cm  F@2cm 0.109  F@5cm 0.321  NC 0.604
+9071e139d9  3dgrt_mcmc/vdb_4cm                acc  20.49 cm  comp   8.05 cm  F@2cm 0.104  F@5cm 0.309  NC 0.615
+9071e139d9  3dgrt_mcmc/vdb_carve_2cm          acc  11.95 cm  comp   8.71 cm  F@2cm 0.189  F@5cm 0.445  NC 0.615
+9071e139d9  3dgrt_mcmc/vdb_carve_4cm          acc  12.97 cm  comp   9.26 cm  F@2cm 0.157  F@5cm 0.409  NC 0.618
+9071e139d9  3dgut/o3d_cpu_2cm                 acc  11.20 cm  comp   8.51 cm  F@2cm 0.209  F@5cm 0.463  NC 0.627
+9071e139d9  3dgut/o3d_cpu_4cm                 acc  12.53 cm  comp   9.41 cm  F@2cm 0.164  F@5cm 0.391  NC 0.631
+9071e139d9  3dgut/o3d_cuda_2cm                acc  13.92 cm  comp   8.20 cm  F@2cm 0.198  F@5cm 0.442  NC 0.627
+9071e139d9  3dgut/o3d_cuda_4cm                acc  13.03 cm  comp   9.37 cm  F@2cm 0.161  F@5cm 0.384  NC 0.630
+9071e139d9  3dgut/vdb_2cm                     acc  31.77 cm  comp   6.98 cm  F@2cm 0.073  F@5cm 0.217  NC 0.606
+9071e139d9  3dgut/vdb_4cm                     acc  31.93 cm  comp   8.69 cm  F@2cm 0.071  F@5cm 0.218  NC 0.628
+9071e139d9  3dgut/vdb_carve_2cm               acc  10.51 cm  comp   7.95 cm  F@2cm 0.208  F@5cm 0.474  NC 0.632
+9071e139d9  3dgut/vdb_carve_4cm               acc  12.27 cm  comp   9.15 cm  F@2cm 0.158  F@5cm 0.393  NC 0.644
+9071e139d9  3dgut_mcmc/o3d_cpu_2cm            acc  13.76 cm  comp  14.78 cm  F@2cm 0.114  F@5cm 0.295  NC 0.610
+9071e139d9  3dgut_mcmc/o3d_cpu_4cm            acc  12.89 cm  comp  13.68 cm  F@2cm 0.119  F@5cm 0.321  NC 0.615
+9071e139d9  3dgut_mcmc/o3d_cuda_2cm           acc  13.99 cm  comp  13.70 cm  F@2cm 0.118  F@5cm 0.309  NC 0.610
+9071e139d9  3dgut_mcmc/o3d_cuda_4cm           acc  12.83 cm  comp  13.57 cm  F@2cm 0.119  F@5cm 0.323  NC 0.613
+9071e139d9  3dgut_mcmc/vdb_2cm                acc  15.59 cm  comp   6.57 cm  F@2cm 0.105  F@5cm 0.359  NC 0.594
+9071e139d9  3dgut_mcmc/vdb_4cm                acc  16.74 cm  comp   7.04 cm  F@2cm 0.099  F@5cm 0.334  NC 0.603
+9071e139d9  3dgut_mcmc/vdb_carve_2cm          acc  14.57 cm  comp  17.51 cm  F@2cm 0.090  F@5cm 0.263  NC 0.607
+9071e139d9  3dgut_mcmc/vdb_carve_4cm          acc  14.41 cm  comp  18.05 cm  F@2cm 0.085  F@5cm 0.259  NC 0.620
+9071e139d9  da3/o3d_cpu_2cm                   acc   3.30 cm  comp   2.23 cm  F@2cm 0.579  F@5cm 0.877  NC 0.862
+9071e139d9  da3/o3d_cpu_4cm                   acc   3.06 cm  comp   2.52 cm  F@2cm 0.564  F@5cm 0.865  NC 0.859
+9071e139d9  da3/o3d_cuda_2cm                  acc   3.46 cm  comp   2.25 cm  F@2cm 0.560  F@5cm 0.878  NC 0.864
+9071e139d9  da3/o3d_cuda_4cm                  acc   3.16 cm  comp   2.57 cm  F@2cm 0.542  F@5cm 0.857  NC 0.860
+9071e139d9  da3/vdb_2cm                       acc   7.89 cm  comp   2.18 cm  F@2cm 0.459  F@5cm 0.720  NC 0.823
+9071e139d9  da3/vdb_4cm                       acc  10.59 cm  comp   2.52 cm  F@2cm 0.447  F@5cm 0.706  NC 0.813
+9071e139d9  da3/vdb_carve_2cm                 acc   2.92 cm  comp   2.18 cm  F@2cm 0.599  F@5cm 0.896  NC 0.872
+9071e139d9  da3/vdb_carve_4cm                 acc   3.03 cm  comp   2.48 cm  F@2cm 0.570  F@5cm 0.871  NC 0.866
+9071e139d9  da3_conf/o3d_cpu_2cm              acc   2.70 cm  comp   2.14 cm  F@2cm 0.614  F@5cm 0.903  NC 0.869
+9071e139d9  da3_conf/o3d_cpu_4cm              acc   2.75 cm  comp   2.37 cm  F@2cm 0.594  F@5cm 0.887  NC 0.866
+9071e139d9  da3_conf/o3d_cuda_2cm             acc   2.73 cm  comp   2.18 cm  F@2cm 0.597  F@5cm 0.904  NC 0.871
+9071e139d9  da3_conf/o3d_cuda_4cm             acc   2.80 cm  comp   2.40 cm  F@2cm 0.578  F@5cm 0.887  NC 0.868
+9071e139d9  da3_conf/vdb_2cm                  acc   2.93 cm  comp   2.10 cm  F@2cm 0.606  F@5cm 0.897  NC 0.868
+9071e139d9  da3_conf/vdb_4cm                  acc   2.82 cm  comp   2.42 cm  F@2cm 0.585  F@5cm 0.885  NC 0.865
+9071e139d9  da3_conf/vdb_carve_2cm            acc   2.68 cm  comp   2.11 cm  F@2cm 0.619  F@5cm 0.911  NC 0.876
+9071e139d9  da3_conf/vdb_carve_4cm            acc   2.79 cm  comp   2.39 cm  F@2cm 0.592  F@5cm 0.887  NC 0.869
+9071e139d9  gof/o3d_cpu_2cm                   acc  13.82 cm  comp  11.83 cm  F@2cm 0.264  F@5cm 0.509  NC 0.660
+9071e139d9  gof/o3d_cpu_4cm                   acc  15.31 cm  comp  12.69 cm  F@2cm 0.221  F@5cm 0.456  NC 0.660
+9071e139d9  gof/o3d_cuda_2cm                  acc  14.21 cm  comp  11.77 cm  F@2cm 0.259  F@5cm 0.503  NC 0.659
+9071e139d9  gof/o3d_cuda_4cm                  acc  15.74 cm  comp  12.36 cm  F@2cm 0.217  F@5cm 0.448  NC 0.659
+9071e139d9  gof/vdb_2cm                       acc  15.94 cm  comp   9.44 cm  F@2cm 0.215  F@5cm 0.457  NC 0.658
+9071e139d9  gof/vdb_4cm                       acc  18.88 cm  comp   9.76 cm  F@2cm 0.174  F@5cm 0.384  NC 0.659
+9071e139d9  gof/vdb_carve_2cm                 acc  13.59 cm  comp   9.54 cm  F@2cm 0.239  F@5cm 0.502  NC 0.652
+9071e139d9  gof/vdb_carve_4cm                 acc  16.20 cm  comp   9.69 cm  F@2cm 0.185  F@5cm 0.413  NC 0.656
+9071e139d9  gt/o3d_cpu_1cm                    acc   0.75 cm  comp   0.81 cm  F@2cm 0.973  F@5cm 0.994  NC 0.949
+9071e139d9  gt/o3d_cpu_2cm                    acc   0.92 cm  comp   0.93 cm  F@2cm 0.935  F@5cm 0.989  NC 0.933
+9071e139d9  gt/o3d_cpu_4cm                    acc   1.28 cm  comp   1.30 cm  F@2cm 0.863  F@5cm 0.960  NC 0.900
+9071e139d9  gt/o3d_cuda_1cm                   acc   0.83 cm  comp   0.87 cm  F@2cm 0.970  F@5cm 0.995  NC 0.947
+9071e139d9  gt/o3d_cuda_2cm                   acc   1.01 cm  comp   0.97 cm  F@2cm 0.929  F@5cm 0.988  NC 0.930
+9071e139d9  gt/o3d_cuda_4cm                   acc   1.40 cm  comp   1.31 cm  F@2cm 0.855  F@5cm 0.958  NC 0.899
+9071e139d9  gt/vdb_1cm                        acc   0.73 cm  comp   0.76 cm  F@2cm 0.982  F@5cm 0.996  NC 0.954
+9071e139d9  gt/vdb_2cm                        acc   0.92 cm  comp   0.84 cm  F@2cm 0.943  F@5cm 0.995  NC 0.934
+9071e139d9  gt/vdb_4cm                        acc   1.54 cm  comp   1.13 cm  F@2cm 0.854  F@5cm 0.954  NC 0.891
+9071e139d9  gt/vdb_carve_1cm                  acc   0.77 cm  comp   0.76 cm  F@2cm 0.976  F@5cm 0.997  NC 0.952
+9071e139d9  gt/vdb_carve_2cm                  acc   1.00 cm  comp   0.86 cm  F@2cm 0.934  F@5cm 0.991  NC 0.934
+9071e139d9  gt/vdb_carve_4cm                  acc   1.42 cm  comp   1.21 cm  F@2cm 0.860  F@5cm 0.959  NC 0.899
+9071e139d9  gof/native_mesh                   acc  19.33 cm  comp  10.21 cm  F@2cm 0.213  F@5cm 0.438  NC 0.648
+c5439f4607  2dgs/o3d_cpu_2cm                  acc  14.82 cm  comp  16.29 cm  F@2cm 0.110  F@5cm 0.298  NC 0.691
+c5439f4607  2dgs/o3d_cpu_4cm                  acc  15.62 cm  comp  16.66 cm  F@2cm 0.099  F@5cm 0.274  NC 0.690
+c5439f4607  2dgs/o3d_cuda_2cm                 acc  14.91 cm  comp  16.18 cm  F@2cm 0.109  F@5cm 0.298  NC 0.691
+c5439f4607  2dgs/o3d_cuda_4cm                 acc  15.56 cm  comp  16.51 cm  F@2cm 0.097  F@5cm 0.273  NC 0.690
+c5439f4607  2dgs/vdb_2cm                      acc  28.34 cm  comp  14.48 cm  F@2cm 0.050  F@5cm 0.167  NC 0.635
+c5439f4607  2dgs/vdb_4cm                      acc  35.26 cm  comp  15.12 cm  F@2cm 0.048  F@5cm 0.165  NC 0.645
+c5439f4607  2dgs/vdb_carve_2cm                acc  14.89 cm  comp  14.43 cm  F@2cm 0.115  F@5cm 0.305  NC 0.694
+c5439f4607  2dgs/vdb_carve_4cm                acc  15.59 cm  comp  14.71 cm  F@2cm 0.105  F@5cm 0.282  NC 0.696
+c5439f4607  3dgrt/o3d_cpu_2cm                 acc   9.97 cm  comp   8.74 cm  F@2cm 0.203  F@5cm 0.446  NC 0.662
+c5439f4607  3dgrt/o3d_cpu_4cm                 acc  12.30 cm  comp   9.86 cm  F@2cm 0.149  F@5cm 0.350  NC 0.672
+c5439f4607  3dgrt/o3d_cuda_2cm                acc  10.51 cm  comp   8.67 cm  F@2cm 0.193  F@5cm 0.432  NC 0.661
+c5439f4607  3dgrt/o3d_cuda_4cm                acc  12.72 cm  comp  10.07 cm  F@2cm 0.145  F@5cm 0.340  NC 0.669
+c5439f4607  3dgrt/vdb_2cm                     acc  28.15 cm  comp   7.66 cm  F@2cm 0.080  F@5cm 0.211  NC 0.632
+c5439f4607  3dgrt/vdb_4cm                     acc  30.25 cm  comp   9.27 cm  F@2cm 0.083  F@5cm 0.219  NC 0.659
+c5439f4607  3dgrt/vdb_carve_2cm               acc   9.55 cm  comp   7.44 cm  F@2cm 0.221  F@5cm 0.477  NC 0.689
+c5439f4607  3dgrt/vdb_carve_4cm               acc  11.13 cm  comp   8.89 cm  F@2cm 0.173  F@5cm 0.388  NC 0.710
+c5439f4607  3dgrt_mcmc/o3d_cpu_2cm            acc   8.88 cm  comp   6.93 cm  F@2cm 0.266  F@5cm 0.519  NC 0.664
+c5439f4607  3dgrt_mcmc/o3d_cpu_4cm            acc   9.86 cm  comp   7.57 cm  F@2cm 0.220  F@5cm 0.467  NC 0.672
+c5439f4607  3dgrt_mcmc/o3d_cuda_2cm           acc   9.57 cm  comp   6.82 cm  F@2cm 0.256  F@5cm 0.509  NC 0.665
+c5439f4607  3dgrt_mcmc/o3d_cuda_4cm           acc  10.05 cm  comp   7.63 cm  F@2cm 0.216  F@5cm 0.460  NC 0.670
+c5439f4607  3dgrt_mcmc/vdb_2cm                acc  25.90 cm  comp   6.04 cm  F@2cm 0.115  F@5cm 0.275  NC 0.632
+c5439f4607  3dgrt_mcmc/vdb_4cm                acc  29.12 cm  comp   7.35 cm  F@2cm 0.114  F@5cm 0.271  NC 0.658
+c5439f4607  3dgrt_mcmc/vdb_carve_2cm          acc   8.58 cm  comp   6.22 cm  F@2cm 0.271  F@5cm 0.536  NC 0.680
+c5439f4607  3dgrt_mcmc/vdb_carve_4cm          acc   9.16 cm  comp   7.00 cm  F@2cm 0.230  F@5cm 0.495  NC 0.701
+c5439f4607  3dgut/o3d_cpu_2cm                 acc   9.87 cm  comp   7.57 cm  F@2cm 0.244  F@5cm 0.494  NC 0.645
+c5439f4607  3dgut/o3d_cpu_4cm                 acc  10.71 cm  comp   7.89 cm  F@2cm 0.194  F@5cm 0.431  NC 0.657
+c5439f4607  3dgut/o3d_cuda_2cm                acc  10.57 cm  comp   7.34 cm  F@2cm 0.232  F@5cm 0.479  NC 0.644
+c5439f4607  3dgut/o3d_cuda_4cm                acc  11.00 cm  comp   7.99 cm  F@2cm 0.188  F@5cm 0.420  NC 0.654
+c5439f4607  3dgut/vdb_2cm                     acc  25.60 cm  comp   5.39 cm  F@2cm 0.103  F@5cm 0.267  NC 0.620
+c5439f4607  3dgut/vdb_4cm                     acc  27.07 cm  comp   6.76 cm  F@2cm 0.101  F@5cm 0.268  NC 0.644
+c5439f4607  3dgut/vdb_carve_2cm               acc   8.96 cm  comp   5.94 cm  F@2cm 0.253  F@5cm 0.527  NC 0.663
+c5439f4607  3dgut/vdb_carve_4cm               acc   9.91 cm  comp   6.55 cm  F@2cm 0.205  F@5cm 0.457  NC 0.683
+c5439f4607  3dgut_mcmc/o3d_cpu_2cm            acc   8.05 cm  comp   7.35 cm  F@2cm 0.247  F@5cm 0.494  NC 0.630
+c5439f4607  3dgut_mcmc/o3d_cpu_4cm            acc   8.08 cm  comp   7.26 cm  F@2cm 0.225  F@5cm 0.481  NC 0.643
+c5439f4607  3dgut_mcmc/o3d_cuda_2cm           acc   8.29 cm  comp   7.08 cm  F@2cm 0.242  F@5cm 0.492  NC 0.631
+c5439f4607  3dgut_mcmc/o3d_cuda_4cm           acc   8.20 cm  comp   7.19 cm  F@2cm 0.225  F@5cm 0.476  NC 0.643
+c5439f4607  3dgut_mcmc/vdb_2cm                acc  23.20 cm  comp   4.38 cm  F@2cm 0.127  F@5cm 0.315  NC 0.609
+c5439f4607  3dgut_mcmc/vdb_4cm                acc  28.43 cm  comp   5.78 cm  F@2cm 0.118  F@5cm 0.289  NC 0.627
+c5439f4607  3dgut_mcmc/vdb_carve_2cm          acc   8.03 cm  comp   7.16 cm  F@2cm 0.231  F@5cm 0.490  NC 0.641
+c5439f4607  3dgut_mcmc/vdb_carve_4cm          acc   8.30 cm  comp   7.77 cm  F@2cm 0.205  F@5cm 0.460  NC 0.653
+c5439f4607  da3/o3d_cpu_2cm                   acc   5.16 cm  comp   2.95 cm  F@2cm 0.435  F@5cm 0.791  NC 0.822
+c5439f4607  da3/o3d_cpu_4cm                   acc   4.43 cm  comp   2.80 cm  F@2cm 0.457  F@5cm 0.815  NC 0.832
+c5439f4607  da3/o3d_cuda_2cm                  acc   5.61 cm  comp   2.86 cm  F@2cm 0.448  F@5cm 0.778  NC 0.819
+c5439f4607  da3/o3d_cuda_4cm                  acc   4.42 cm  comp   2.77 cm  F@2cm 0.472  F@5cm 0.819  NC 0.831
+c5439f4607  da3/vdb_2cm                       acc  14.99 cm  comp   2.56 cm  F@2cm 0.262  F@5cm 0.564  NC 0.779
+c5439f4607  da3/vdb_4cm                       acc  27.32 cm  comp   2.78 cm  F@2cm 0.245  F@5cm 0.472  NC 0.754
+c5439f4607  da3/vdb_carve_2cm                 acc   4.50 cm  comp   2.68 cm  F@2cm 0.437  F@5cm 0.813  NC 0.839
+c5439f4607  da3/vdb_carve_4cm                 acc   4.34 cm  comp   2.65 cm  F@2cm 0.463  F@5cm 0.826  NC 0.843
+c5439f4607  da3_conf/o3d_cpu_2cm              acc   5.96 cm  comp   3.35 cm  F@2cm 0.450  F@5cm 0.819  NC 0.846
+c5439f4607  da3_conf/o3d_cpu_4cm              acc   4.24 cm  comp   3.43 cm  F@2cm 0.473  F@5cm 0.841  NC 0.853
+c5439f4607  da3_conf/o3d_cuda_2cm             acc   6.10 cm  comp   3.29 cm  F@2cm 0.469  F@5cm 0.811  NC 0.845
+c5439f4607  da3_conf/o3d_cuda_4cm             acc   4.74 cm  comp   3.41 cm  F@2cm 0.488  F@5cm 0.845  NC 0.851
+c5439f4607  da3_conf/vdb_2cm                  acc   6.00 cm  comp   2.98 cm  F@2cm 0.412  F@5cm 0.818  NC 0.857
+c5439f4607  da3_conf/vdb_4cm                  acc   6.25 cm  comp   3.04 cm  F@2cm 0.459  F@5cm 0.827  NC 0.849
+c5439f4607  da3_conf/vdb_carve_2cm            acc   3.25 cm  comp   3.06 cm  F@2cm 0.470  F@5cm 0.860  NC 0.859
+c5439f4607  da3_conf/vdb_carve_4cm            acc   3.33 cm  comp   2.98 cm  F@2cm 0.484  F@5cm 0.861  NC 0.856
+c5439f4607  gof/o3d_cpu_2cm                   acc   9.15 cm  comp   7.12 cm  F@2cm 0.291  F@5cm 0.569  NC 0.697
+c5439f4607  gof/o3d_cpu_4cm                   acc   9.83 cm  comp   7.20 cm  F@2cm 0.256  F@5cm 0.530  NC 0.698
+c5439f4607  gof/o3d_cuda_2cm                  acc   9.44 cm  comp   6.88 cm  F@2cm 0.281  F@5cm 0.560  NC 0.693
+c5439f4607  gof/o3d_cuda_4cm                  acc  10.20 cm  comp   7.02 cm  F@2cm 0.248  F@5cm 0.518  NC 0.694
+c5439f4607  gof/vdb_2cm                       acc  11.09 cm  comp   5.38 cm  F@2cm 0.239  F@5cm 0.513  NC 0.693
+c5439f4607  gof/vdb_4cm                       acc  12.39 cm  comp   5.75 cm  F@2cm 0.213  F@5cm 0.468  NC 0.699
+c5439f4607  gof/vdb_carve_2cm                 acc   8.98 cm  comp   5.08 cm  F@2cm 0.282  F@5cm 0.574  NC 0.694
+c5439f4607  gof/vdb_carve_4cm                 acc  10.05 cm  comp   5.37 cm  F@2cm 0.249  F@5cm 0.523  NC 0.708
+c5439f4607  gt/o3d_cpu_1cm                    acc   0.68 cm  comp   0.68 cm  F@2cm 0.978  F@5cm 0.997  NC 0.924
+c5439f4607  gt/o3d_cpu_2cm                    acc   0.89 cm  comp   0.77 cm  F@2cm 0.945  F@5cm 0.989  NC 0.904
+c5439f4607  gt/o3d_cpu_4cm                    acc   1.34 cm  comp   0.98 cm  F@2cm 0.883  F@5cm 0.961  NC 0.877
+c5439f4607  gt/o3d_cuda_1cm                   acc   0.73 cm  comp   0.71 cm  F@2cm 0.974  F@5cm 0.997  NC 0.922
+c5439f4607  gt/o3d_cuda_2cm                   acc   0.97 cm  comp   0.80 cm  F@2cm 0.939  F@5cm 0.987  NC 0.902
+c5439f4607  gt/o3d_cuda_4cm                   acc   1.52 cm  comp   1.02 cm  F@2cm 0.871  F@5cm 0.953  NC 0.872
+c5439f4607  gt/vdb_1cm                        acc   0.64 cm  comp   0.66 cm  F@2cm 0.987  F@5cm 0.998  NC 0.931
+c5439f4607  gt/vdb_2cm                        acc   0.84 cm  comp   0.73 cm  F@2cm 0.954  F@5cm 0.993  NC 0.909
+c5439f4607  gt/vdb_4cm                        acc   1.38 cm  comp   0.97 cm  F@2cm 0.884  F@5cm 0.962  NC 0.878
+c5439f4607  gt/vdb_carve_1cm                  acc   0.71 cm  comp   0.66 cm  F@2cm 0.974  F@5cm 0.998  NC 0.927
+c5439f4607  gt/vdb_carve_2cm                  acc   1.01 cm  comp   0.76 cm  F@2cm 0.935  F@5cm 0.983  NC 0.906
+c5439f4607  gt/vdb_carve_4cm                  acc   1.63 cm  comp   1.00 cm  F@2cm 0.867  F@5cm 0.948  NC 0.879
+c5439f4607  gof/native_mesh                   acc  12.14 cm  comp   5.13 cm  F@2cm 0.220  F@5cm 0.490  NC 0.672
+Scenes (8): 09c1414f1b, 21d970d8de, 286b55a2bf, 40aec5fffa, 5f99900f09, 7831862f02, 9071e139d9, c5439f4607. Timing/memory from fusions that ran alone: 286b55a2bf, 40aec5fffa.
+
+**Table 1: TSDF backends on ground-truth depth** (quality: mean over scenes; time/memory: timing scene)
+
+| Backend, voxel | Acc. [cm] ↓ | Comp. [cm] ↓ | Chamfer [cm] ↓ | F@2cm ↑ | F@5cm ↑ | NC ↑ | Triangles [M] | Integrate [ms/frame] ↓ | Extract [s] ↓ | Total [s] ↓ | Peak RAM [GB] ↓ | Peak GPU [GB] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| VDBFusion (space carving), 1 cm | 0.73 | 0.72 | 0.73 | 0.973 | 0.996 | 0.952 | 3.50 | 3047.1 | 0.29 | 426.4 | 1.00 | 0.00 |
+| VDBFusion, 1 cm | 0.67 | 0.73 | 0.70 | 0.983 | 0.996 | 0.956 | 3.33 | 272.7 | 0.09 | 40.4 | 0.96 | 0.00 |
+| Open3D CPU (Scalable), 1 cm | 0.71 | 0.76 | 0.73 | 0.973 | 0.995 | 0.950 | 3.48 | 6.3 | 0.16 | 3.5 | 1.02 | 0.00 |
+| Open3D CUDA (VoxelBlockGrid), 1 cm | 0.76 | 0.79 | 0.78 | 0.971 | 0.995 | 0.948 | 3.53 | 0.7 | 0.04 | 2.9 | 0.85 | 2.10 |
+| VDBFusion (space carving), 2 cm | 0.97 | 0.80 | 0.89 | 0.939 | 0.985 | 0.935 | 0.91 | 1582.4 | 0.04 | 222.1 | 0.88 | 0.00 |
+| VDBFusion, 2 cm | 0.84 | 0.77 | 0.81 | 0.954 | 0.993 | 0.939 | 0.86 | 271.4 | 0.02 | 39.9 | 0.84 | 0.00 |
+| Open3D CPU (Scalable), 2 cm | 0.88 | 0.84 | 0.86 | 0.945 | 0.987 | 0.934 | 0.88 | 5.3 | 0.03 | 2.9 | 0.66 | 0.00 |
+| Open3D CUDA (VoxelBlockGrid), 2 cm | 0.96 | 0.88 | 0.92 | 0.940 | 0.985 | 0.931 | 0.89 | 0.7 | 0.04 | 2.5 | 0.83 | 2.01 |
+| VDBFusion (space carving), 4 cm | 1.47 | 1.11 | 1.29 | 0.877 | 0.955 | 0.908 | 0.23 | 871.7 | 0.01 | 123.2 | 0.85 | 0.00 |
+| VDBFusion, 4 cm | 1.38 | 1.02 | 1.20 | 0.883 | 0.962 | 0.906 | 0.23 | 270.5 | 0.01 | 39.7 | 0.84 | 0.00 |
+| Open3D CPU (Scalable), 4 cm | 1.29 | 1.11 | 1.20 | 0.883 | 0.960 | 0.908 | 0.22 | 4.2 | 0.01 | 2.6 | 0.62 | 0.00 |
+| Open3D CUDA (VoxelBlockGrid), 4 cm | 1.42 | 1.18 | 1.30 | 0.875 | 0.955 | 0.905 | 0.23 | 0.7 | 0.03 | 2.3 | 0.85 | 1.98 |
+
+**F-score at 5 cm ↑ per depth source and backend, 2 cm voxels** (mean over scenes; best source per column in bold)
+
+| Depth source | VDBFusion (space carving) | VDBFusion | Open3D CPU (Scalable) | Open3D CUDA (VoxelBlockGrid) | Mean |
+|---|---:|---:|---:|---:|---:|
+| Ground-truth depth | **0.985** | **0.993** | **0.987** | **0.985** | **0.988** |
+| DA3 | 0.866 | 0.671 | 0.853 | 0.847 | 0.809 |
+| DA3 (conf ≥ 6) | 0.885 | 0.848 | 0.871 | 0.867 | 0.868 |
+| 3DGRT | 0.415 | 0.177 | 0.413 | 0.399 | 0.351 |
+| 3DGUT | 0.470 | 0.235 | 0.475 | 0.462 | 0.411 |
+| 3DGRT + MCMC | 0.440 | 0.237 | 0.436 | 0.424 | 0.384 |
+| 3DGUT + MCMC | 0.383 | 0.315 | 0.389 | 0.387 | 0.368 |
+| 2DGS | 0.267 | 0.167 | 0.268 | 0.266 | 0.242 |
+| GOF | 0.462 | 0.397 | 0.470 | 0.463 | 0.448 |
+
+**F-score at 2 cm ↑ per depth source and backend, 2 cm voxels** (mean over scenes; best source per column in bold)
+
+| Depth source | VDBFusion (space carving) | VDBFusion | Open3D CPU (Scalable) | Open3D CUDA (VoxelBlockGrid) | Mean |
+|---|---:|---:|---:|---:|---:|
+| Ground-truth depth | **0.939** | **0.954** | **0.945** | **0.940** | **0.945** |
+| DA3 | 0.590 | 0.435 | 0.570 | 0.560 | 0.539 |
+| DA3 (conf ≥ 6) | 0.620 | 0.585 | 0.600 | 0.590 | 0.599 |
+| 3DGRT | 0.191 | 0.067 | 0.191 | 0.181 | 0.158 |
+| 3DGUT | 0.223 | 0.089 | 0.233 | 0.223 | 0.192 |
+| 3DGRT + MCMC | 0.211 | 0.093 | 0.215 | 0.205 | 0.181 |
+| 3DGUT + MCMC | 0.166 | 0.116 | 0.178 | 0.175 | 0.159 |
+| 2DGS | 0.098 | 0.051 | 0.097 | 0.098 | 0.086 |
+| GOF | 0.231 | 0.192 | 0.251 | 0.245 | 0.230 |
+
+**Chamfer distance [cm] ↓ per depth source and backend, 2 cm voxels** (mean over scenes; best source per column in bold)
+
+| Depth source | VDBFusion (space carving) | VDBFusion | Open3D CPU (Scalable) | Open3D CUDA (VoxelBlockGrid) | Mean |
+|---|---:|---:|---:|---:|---:|
+| Ground-truth depth | **0.89** | **0.81** | **0.86** | **0.92** | **0.87** |
+| DA3 | 3.05 | 5.73 | 3.26 | 3.35 | 3.85 |
+| DA3 (conf ≥ 6) | 2.99 | 3.47 | 3.31 | 3.35 | 3.28 |
+| 3DGRT | 11.79 | 21.29 | 12.54 | 12.93 | 14.64 |
+| 3DGUT | 9.67 | 17.78 | 10.27 | 10.76 | 12.12 |
+| 3DGRT + MCMC | 11.18 | 17.87 | 12.19 | 12.76 | 13.50 |
+| 3DGUT + MCMC | 12.69 | 13.01 | 12.74 | 12.64 | 12.77 |
+| 2DGS | 19.09 | 24.40 | 19.98 | 20.04 | 20.88 |
+| GOF | 11.07 | 13.14 | 12.26 | 12.34 | 12.21 |
+
+**F-score at 5 cm ↑ per depth source and backend, 4 cm voxels** (mean over scenes; best source per column in bold)
+
+| Depth source | VDBFusion (space carving) | VDBFusion | Open3D CPU (Scalable) | Open3D CUDA (VoxelBlockGrid) | Mean |
+|---|---:|---:|---:|---:|---:|
+| Ground-truth depth | **0.955** | **0.962** | **0.960** | **0.955** | **0.958** |
+| DA3 | 0.848 | 0.665 | 0.837 | 0.832 | 0.796 |
+| DA3 (conf ≥ 6) | 0.864 | 0.855 | 0.854 | 0.851 | 0.856 |
+| 3DGRT | 0.342 | 0.190 | 0.325 | 0.315 | 0.293 |
+| 3DGUT | 0.410 | 0.245 | 0.413 | 0.403 | 0.368 |
+| 3DGRT + MCMC | 0.402 | 0.245 | 0.398 | 0.389 | 0.359 |
+| 3DGUT + MCMC | 0.371 | 0.306 | 0.390 | 0.388 | 0.364 |
+| 2DGS | 0.239 | 0.164 | 0.241 | 0.241 | 0.221 |
+| GOF | 0.407 | 0.353 | 0.428 | 0.421 | 0.402 |
+
+**Chamfer distance [cm] ↓ per depth source and backend, 4 cm voxels** (mean over scenes; best source per column in bold)
+
+| Depth source | VDBFusion (space carving) | VDBFusion | Open3D CPU (Scalable) | Open3D CUDA (VoxelBlockGrid) | Mean |
+|---|---:|---:|---:|---:|---:|
+| Ground-truth depth | **1.29** | **1.20** | **1.20** | **1.30** | **1.25** |
+| DA3 | 3.24 | 7.42 | 3.36 | 3.42 | 4.36 |
+| DA3 (conf ≥ 6) | 3.18 | 3.42 | 3.40 | 3.48 | 3.37 |
+| 3DGRT | 13.24 | 22.48 | 14.10 | 14.38 | 16.05 |
+| 3DGUT | 10.79 | 18.92 | 11.00 | 11.27 | 13.00 |
+| 3DGRT + MCMC | 12.20 | 19.12 | 12.65 | 13.01 | 14.25 |
+| 3DGUT + MCMC | 13.05 | 14.58 | 12.43 | 12.39 | 13.11 |
+| 2DGS | 19.97 | 26.15 | 20.77 | 20.75 | 21.91 |
+| GOF | 12.17 | 14.47 | 13.11 | 13.16 | 13.23 |
+
+**Table 4: GOF native mesh vs. TSDF fusion of GOF's rendered depth**
+
+| Mesh | Acc. [cm] ↓ | Comp. [cm] ↓ | Chamfer [cm] ↓ | F@2cm ↑ | F@5cm ↑ | NC ↑ |
+|---|---:|---:|---:|---:|---:|---:|
+| GOF native (marching tetrahedra) | 17.13 | 9.71 | 13.42 | 0.191 | 0.408 | 0.652 |
+| GOF depth + VDBFusion (space carving), 2 cm | 12.92 | **9.22** | **11.07** | 0.231 | 0.462 | 0.659 |
+| GOF depth + VDBFusion, 2 cm | 16.76 | 9.53 | 13.14 | 0.192 | 0.397 | 0.656 |
+| GOF depth + Open3D CPU (Scalable), 2 cm | **12.87** | 11.65 | 12.26 | **0.251** | **0.470** | **0.665** |
+| GOF depth + Open3D CUDA (VoxelBlockGrid), 2 cm | 13.22 | 11.47 | 12.34 | 0.245 | 0.463 | 0.662 |
+
+**Table 5: depth maps vs. laser-scan ground truth** (DA3: raw metric output, per-frame median scale, per-frame least-squares scale + shift, confidence ≥ 6)
+
+| Depth | AbsRel ↓ | RMSE [m] ↓ | RMSE log ↓ | δ<1.25 ↑ | δ<1.25² ↑ | Coverage ↑ |
+|---|---:|---:|---:|---:|---:|---:|
+| DA3 raw (all frames) | 0.027 | 0.144 | 0.065 | 0.982 | 0.993 | 1.000 |
+| DA3 median (all frames) | 0.027 | 0.142 | 0.064 | 0.983 | 0.993 | 1.000 |
+| DA3 lsq (all frames) | 0.027 | 0.138 | 0.063 | 0.983 | 0.994 | 1.000 |
+| DA3 conf (all frames) | 0.020 | 0.082 | 0.044 | 0.991 | 0.996 | 0.873 |
+| DA3 raw (test frames) | 0.027 | 0.144 | 0.064 | 0.981 | 0.994 | 1.000 |
+| DA3 median (test frames) | 0.026 | 0.141 | 0.062 | 0.984 | 0.994 | 1.000 |
+| DA3 lsq (test frames) | 0.025 | 0.137 | 0.061 | 0.985 | 0.994 | 1.000 |
+| DA3 conf (test frames) | 0.020 | 0.082 | 0.043 | 0.990 | 0.996 | 0.873 |
+| 3DGRT rendered (test frames) | 0.122 | 0.500 | - | 0.798 | - | 0.998 |
+| 3DGUT rendered (test frames) | 0.122 | 0.521 | - | 0.859 | - | 0.999 |
+| 3DGRT + MCMC rendered (test frames) | 0.113 | 0.430 | - | 0.835 | - | 1.000 |
+| 3DGUT + MCMC rendered (test frames) | 0.120 | 0.462 | - | 0.867 | - | 1.000 |
+| 2DGS rendered (test frames) | 0.220 | 0.831 | - | 0.652 | - | 1.000 |
+| GOF rendered (test frames) | 0.122 | 0.509 | - | 0.821 | - | 0.999 |
+
